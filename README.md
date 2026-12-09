@@ -75,9 +75,12 @@ No dataset is included. Put the raw files under `data/`, which git ignores.
 
 ADNI data require an approved application and cannot be redistributed. The ADNI loader
 (`consensus_bench/data/adni.py`) reads cleaned visit-level tables with a fixed participant-level
-split. These tables are produced by a separate preprocessing step that is not part of this
-repository. The loader's docstring and `consensus_bench/data/adni_node_mapping.json` list the
-columns it needs.
+split. These tables are built by the preprocessing of our earlier ADNI study, released at
+https://github.com/Prajwal-M-K/Time-then-Graph-vs-Graph-then-Time: run
+`python scripts/prepare_data.py` there on the downloaded ADNI tables, then copy its output
+`data/processed/{train,val,test}.csv` to `data/adni/{train,val,test}_final_biovalid.csv` here.
+The loader's docstring and `consensus_bench/data/adni_node_mapping.json` list the columns it
+needs.
 
 Cite the data sources as follows:
 
