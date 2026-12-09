@@ -151,6 +151,7 @@ python scripts/voting_sim.py
 python scripts/split_audit.py
 python scripts/trust_signal_checks.py
 python scripts/consensus_checks.py        # after aggregator_check, rank_decomposition and gap_driver
+python scripts/admission_ci.py            # after aggregator_check, consensus_checks and gap_driver
 python scripts/make_figures.py            # reads results/ and runs/<cohort>/analysis/
 ```
 
@@ -182,6 +183,7 @@ fresh run instead, pass `--runs-root runs`.
 | Table C10 (displaced groups) | `consensus_checks.py --checks 1` | `results/consensus_checks/displacement_*.csv` |
 | Formula baseline, tie-breaking, top-k sensitivity (text) | `consensus_checks.py --checks 3 7`, `topk_sensitivity.py` | `results/consensus_checks/formula_baseline.csv`, `tie_breaking.csv`, `results/topk_sensitivity/` |
 | Validation-split checks (text) | `split_audit.py` | `results/split_audit/` |
+| 95% cluster-bootstrap intervals for Tables 4, 6 and 8 and Appendix C.6 | `admission_ci.py` | `results/admission_ci/` |
 
 The folder `results/` holds the tables from the paper's runs. Each script that writes there
 reproduces its table from the stored runs.

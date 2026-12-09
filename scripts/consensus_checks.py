@@ -41,14 +41,14 @@ import pandas as pd
 from scipy.stats import rankdata
 
 from consensus_bench.attribution import rank_normalize, seed_mean
-from consensus_bench.design import LINEAGE, RESULTS_ROOT, RUNS_ROOT, SEEDS, SHORTCUT_CONFIGS as CONFIGS, gate_zoo
+from consensus_bench.design import (GAP_WORLD, LINEAGE, MATCHED, RESULTS_ROOT, RUNS_ROOT, SEEDS,
+                                    SHORTCUT_CONFIGS as CONFIGS, gate_zoo)
 from consensus_bench.experiments import ensemble_eval, load_attr
 from consensus_bench.store import RunStore
 from consensus_bench.voting import K, admission, admitted_shared, aggregate, cohort_runs, copeland_admits
 
 RANKED = ['mean rank', 'median rank', 'top-k votes', 'mean score']
 RULES6 = ['mean rank', 'lineage mean', 'median rank', 'top-k votes', 'mean score', 'unanimity']
-MATCHED = {'adni': 'temporal_strong', 'sepsis': 'temporal_medium', 'drought': 'temporal_medium'}
 # answer key: the planted driver groups, plus (ADNI) the near-copies credited by the proxy-aware key
 KEY = {'adni': ['csf', 'genetics', 'pet_composites', 'medial_temporal', 'cingulate_insula', 'frontal',
                 'lateral_temporal', 'parietal', 'subcortical'],
@@ -110,7 +110,7 @@ def check_displacement_and_matched(datasets):
                 matched += sub_rows(ds, 'temporal shortcut', zoo, users, imps, ranks, j)
                 dist.append(rank_dist(ds, 'temporal shortcut', zoo, users, ranks, j))
         # the gap driver
-        g = load_attr(st, 'gapdriver', 'gap_w2', zoo, SEEDS)
+        g = load_attr(st, 'gapdriver', GAP_WORLD, zoo, SEEDS)
         names = g['_groups']
         j = names.index('shortcut_temporal')
         gu = pd.read_csv(os.path.join(runs, 'analysis', 'gapdriver', 'usage.csv'))
@@ -178,7 +178,7 @@ def check_copeland(datasets):
         usage = pd.read_csv(os.path.join(runs, 'analysis', 'usage_test.csv'))
         worlds = [(cid, 'benchmark', cid, set(usage[(usage.config == cid) & usage.uses].model)) for cid in CONFIGS]
         gu = pd.read_csv(os.path.join(runs, 'analysis', 'gapdriver', 'usage.csv'))
-        worlds.append(('gap driver', 'gapdriver', 'gap_w2', set(gu[gu.uses].model)))
+        worlds.append(('gap driver', 'gapdriver', GAP_WORLD, set(gu[gu.uses].model)))
         for name, stage, cid, users in worlds:
             a = load_attr(st, stage, cid, zoo, SEEDS)
             fam = 'temporal' if stage == 'gapdriver' else cid.split('_')[0]
@@ -207,7 +207,7 @@ def check_ties(datasets):
         usage = pd.read_csv(os.path.join(runs, 'analysis', 'usage_test.csv'))
         gu = pd.read_csv(os.path.join(runs, 'analysis', 'gapdriver', 'usage.csv'))
         worlds = [(c, 'benchmark', c, set(usage[(usage.config == c) & usage.uses].model)) for c in CONFIGS]
-        worlds.append(('gap driver', 'gapdriver', 'gap_w2', set(gu[gu.uses].model)))
+        worlds.append(('gap driver', 'gapdriver', GAP_WORLD, set(gu[gu.uses].model)))
         for name, stage, cid, users in worlds:
             a = load_attr(st, stage, cid, zoo, SEEDS)
             fam = 'temporal' if stage == 'gapdriver' else cid.split('_')[0]
@@ -231,7 +231,7 @@ def check_ties(datasets):
 # --- accuracy on the synthetic data -----------------------------------------------------------------
 ACC_WORLDS = [('clean', 'benchmark', 'clean'), ('universal strong', 'benchmark', 'universal_strong'),
               ('high-order strong', 'benchmark', 'highorder_strong'),
-              ('temporal strong', 'benchmark', 'temporal_strong'), ('gap driver', 'gapdriver', 'gap_w2')]
+              ('temporal strong', 'benchmark', 'temporal_strong'), ('gap driver', 'gapdriver', GAP_WORLD)]
 
 
 def check_accuracy(datasets):

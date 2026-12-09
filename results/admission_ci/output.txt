@@ -1,0 +1,89 @@
+point estimates match the stored results
+
+TABLE 4: mean-rank admission, full zoo, % [95% CI]
+dataset                        adni            drought             sepsis
+config                                                                   
+highorder_medium     1.7 [0.6, 3.0]  62.6 [61.1, 64.1]  55.0 [53.5, 56.5]
+highorder_strong     6.1 [3.9, 8.4]  84.7 [83.5, 85.7]  69.0 [67.7, 70.3]
+highorder_weak       0.0 [0.0, 0.0]  26.0 [24.6, 27.3]  41.8 [40.3, 43.2]
+temporal_medium      0.0 [0.0, 0.0]     0.1 [0.0, 0.2]     0.1 [0.0, 0.2]
+temporal_strong      0.0 [0.0, 0.0]     0.2 [0.0, 0.3]     0.0 [0.0, 0.1]
+temporal_weak        0.0 [0.0, 0.0]     0.1 [0.0, 0.2]     0.0 [0.0, 0.1]
+universal_medium  85.3 [82.5, 88.0]  95.1 [94.4, 95.8]  92.0 [91.2, 92.8]
+universal_strong  93.4 [91.4, 95.2]  98.2 [97.7, 98.6]  92.1 [91.2, 92.9]
+universal_weak    64.8 [60.6, 68.9]  83.6 [82.6, 84.7]  87.0 [86.0, 88.0]
+
+TABLE 6: admission % [95% CI]; difference from mean rank, percentage points [95% CI]
+dataset                 cell        rule                ci                 diff
+   adni         3/6 full zoo   mean rank    0.0 [0.0, 0.0]       0.0 [0.0, 0.0]
+   adni         3/6 full zoo median rank    0.0 [0.0, 0.0]       0.0 [0.0, 0.0]
+   adni         3/6 full zoo top-k votes 48.2 [44.7, 51.7]    48.2 [44.7, 51.7]
+   adni         3/6 full zoo  mean score 70.1 [66.8, 73.1]    70.1 [66.8, 73.1]
+   adni         3/6 full zoo   unanimity    0.0 [0.0, 0.0]       0.0 [0.0, 0.0]
+   adni         3/6 full zoo    copeland    0.0 [0.0, 0.0]       0.0 [0.0, 0.0]
+   adni         3/4 sub-zoos   mean rank 63.2 [60.0, 66.0]       0.0 [0.0, 0.0]
+   adni         3/4 sub-zoos median rank 70.9 [67.8, 73.6]       7.7 [6.2, 9.1]
+   adni         3/4 sub-zoos top-k votes 70.2 [67.1, 72.9]       6.9 [5.5, 8.4]
+   adni         3/4 sub-zoos  mean score 73.8 [70.7, 76.4]     10.6 [8.6, 12.6]
+   adni         3/4 sub-zoos   unanimity    0.0 [0.0, 0.0] -63.2 [-66.0, -60.0]
+   adni         3/4 sub-zoos    copeland 70.5 [67.3, 73.2]       7.3 [5.9, 8.7]
+   adni 1/6 full zoo, medium   mean rank    1.7 [0.6, 3.0]       0.0 [0.0, 0.0]
+   adni 1/6 full zoo, medium median rank    0.9 [0.3, 1.7]     -0.8 [-1.7, 0.0]
+   adni 1/6 full zoo, medium top-k votes    0.8 [0.2, 1.7]     -0.9 [-2.0, 0.0]
+   adni 1/6 full zoo, medium  mean score   8.8 [6.2, 11.3]       7.0 [5.0, 9.3]
+   adni 1/6 full zoo, medium   unanimity    0.0 [0.0, 0.0]    -1.7 [-3.0, -0.6]
+   adni 1/6 full zoo, medium    copeland    1.4 [0.5, 2.4]     -0.3 [-0.8, 0.0]
+   adni 1/6 full zoo, strong   mean rank    6.1 [3.9, 8.4]       0.0 [0.0, 0.0]
+   adni 1/6 full zoo, strong median rank    5.3 [3.3, 7.6]     -0.8 [-2.0, 0.3]
+   adni 1/6 full zoo, strong top-k votes    5.2 [3.2, 7.3]    -0.9 [-1.8, -0.1]
+   adni 1/6 full zoo, strong  mean score  10.5 [7.8, 13.2]       4.4 [2.6, 6.4]
+   adni 1/6 full zoo, strong   unanimity    0.0 [0.0, 0.0]    -6.1 [-8.4, -3.9]
+   adni 1/6 full zoo, strong    copeland    6.1 [3.9, 8.4]      0.0 [-0.5, 0.5]
+ sepsis         3/6 full zoo   mean rank    0.0 [0.0, 0.1]       0.0 [0.0, 0.0]
+ sepsis         3/6 full zoo median rank    0.0 [0.0, 0.0]     -0.0 [-0.1, 0.0]
+ sepsis         3/6 full zoo top-k votes 49.7 [48.1, 51.3]    49.7 [48.1, 51.3]
+ sepsis         3/6 full zoo  mean score 90.2 [89.4, 91.0]    90.2 [89.4, 91.0]
+ sepsis         3/6 full zoo   unanimity    0.0 [0.0, 0.0]     -0.0 [-0.1, 0.0]
+ sepsis         3/6 full zoo    copeland    0.2 [0.1, 0.4]       0.2 [0.1, 0.4]
+ sepsis         3/4 sub-zoos   mean rank 89.1 [88.3, 89.9]       0.0 [0.0, 0.0]
+ sepsis         3/4 sub-zoos median rank 94.0 [93.3, 94.7]       4.9 [4.4, 5.4]
+ sepsis         3/4 sub-zoos top-k votes 93.2 [92.6, 93.9]       4.1 [3.7, 4.6]
+ sepsis         3/4 sub-zoos  mean score 93.7 [93.0, 94.3]       4.6 [4.1, 5.1]
+ sepsis         3/4 sub-zoos   unanimity    0.0 [0.0, 0.0] -89.1 [-89.9, -88.3]
+ sepsis         3/4 sub-zoos    copeland 93.2 [92.5, 93.9]       4.1 [3.6, 4.6]
+drought         3/6 full zoo   mean rank    0.2 [0.0, 0.3]       0.0 [0.0, 0.0]
+drought         3/6 full zoo median rank    0.4 [0.2, 0.6]       0.2 [0.0, 0.4]
+drought         3/6 full zoo top-k votes 46.1 [44.4, 47.9]    46.0 [44.3, 47.7]
+drought         3/6 full zoo  mean score 98.0 [97.6, 98.4]    97.8 [97.4, 98.2]
+drought         3/6 full zoo   unanimity    0.0 [0.0, 0.0]    -0.2 [-0.3, -0.0]
+drought         3/6 full zoo    copeland    0.4 [0.2, 0.6]       0.2 [0.0, 0.4]
+drought         3/4 sub-zoos   mean rank 98.0 [97.6, 98.3]       0.0 [0.0, 0.0]
+drought         3/4 sub-zoos median rank 99.1 [98.8, 99.4]       1.1 [0.9, 1.4]
+drought         3/4 sub-zoos top-k votes 98.8 [98.5, 99.1]       0.8 [0.6, 1.0]
+drought         3/4 sub-zoos  mean score 98.8 [98.5, 99.1]       0.8 [0.6, 1.0]
+drought         3/4 sub-zoos   unanimity    0.0 [0.0, 0.0] -98.0 [-98.3, -97.6]
+drought         3/4 sub-zoos    copeland 99.0 [98.7, 99.3]       1.0 [0.8, 1.2]
+
+TABLE 8: gap driver vs matched shortcut, mean rank, % [95% CI]
+dataset     coverage         driver_ci       shortcut_ci            diff_ci
+   adni 3/6 full zoo    0.0 [0.0, 0.0]    0.0 [0.0, 0.0]     0.0 [0.0, 0.0]
+   adni        0.667 17.6 [15.3, 19.8] 18.3 [16.6, 19.9]   -0.6 [-2.8, 1.6]
+   adni         0.75 55.4 [51.3, 58.9] 63.2 [60.0, 66.0] -7.8 [-11.2, -4.5]
+   adni          1.0 69.6 [65.9, 72.9] 72.9 [70.0, 75.5]  -3.3 [-6.0, -0.7]
+ sepsis 3/6 full zoo    0.0 [0.0, 0.1]    0.1 [0.0, 0.2]   -0.0 [-0.1, 0.0]
+ sepsis        0.667 52.4 [51.3, 53.4] 60.8 [59.8, 61.8]  -8.4 [-9.8, -7.1]
+ sepsis         0.75 86.7 [85.8, 87.7] 89.1 [88.2, 89.9]  -2.3 [-3.6, -1.0]
+ sepsis          1.0 95.1 [94.5, 95.7] 95.0 [94.3, 95.6]    0.1 [-0.7, 1.1]
+drought 3/6 full zoo    0.1 [0.0, 0.2]    0.1 [0.0, 0.2]   -0.0 [-0.2, 0.1]
+drought        0.667 44.5 [43.4, 45.6] 43.3 [42.1, 44.5]    1.1 [-0.2, 2.5]
+drought         0.75 81.2 [80.2, 82.3] 80.7 [79.5, 81.8]    0.5 [-0.9, 2.0]
+drought          1.0 93.4 [92.6, 94.1] 92.9 [92.1, 93.7]    0.4 [-0.6, 1.5]
+
+C.6: driver minus shortcut over all rules and coverages
+  largest point difference +0.0114; largest upper bound +0.0258; smallest point difference -0.2061
+dataset         rule  coverage  driver  shortcut    diff  diff_lo  diff_hi
+   adni lineage mean     0.750  0.2217    0.2264 -0.0047  -0.0345   0.0258
+drought lineage mean     0.750  0.4766    0.4658  0.0108  -0.0041   0.0258
+drought    mean rank     0.667  0.4448    0.4334  0.0114  -0.0018   0.0255
+   adni    mean rank     0.600  0.0219    0.0110  0.0110   0.0005   0.0223
+drought    mean rank     0.750  0.8123    0.8069  0.0053  -0.0092   0.0205

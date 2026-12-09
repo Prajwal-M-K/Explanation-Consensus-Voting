@@ -30,6 +30,12 @@ PROXY_THRESHOLD = 0.8
 # Size of the consensus top k: the three planted drivers span four groups.
 TOP_K = 4
 
+# Gap-driver experiment: the driver's weight, the name of its benchmark world, and the strength of
+# the temporal shortcut whose users rank it like the gap driver's readers do (matched comparison).
+GAP_WEIGHT = 2.0
+GAP_WORLD = f'gap_w{GAP_WEIGHT:g}'
+MATCHED = {'adni': 'temporal_strong', 'sepsis': 'temporal_medium', 'drought': 'temporal_medium'}
+
 FAMILIES = ('universal', 'highorder', 'temporal')
 STRENGTH_NAMES = ('weak', 'medium', 'strong')
 SHORTCUT_CONFIGS = [f'{f}_{s}' for f in FAMILIES for s in STRENGTH_NAMES]

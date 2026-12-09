@@ -55,13 +55,12 @@ import pandas as pd
 from consensus_bench.analysis import shortcut_usage_test
 from consensus_bench.attribution import rank_normalize, seed_mean
 from consensus_bench.data.registry import COHORTS
-from consensus_bench.design import CACHE_DIR, RESULTS_ROOT, RUNS_ROOT, ZOO_ORDER
+from consensus_bench.design import CACHE_DIR, GAP_WEIGHT, RESULTS_ROOT, RUNS_ROOT, ZOO_ORDER
 from consensus_bench.experiments import load_attr, run_sweep
 from consensus_bench.pipeline import pipeline_for
 from consensus_bench.synth import CARRIER_GROUP, PlantedTruth, outcome_signal
 from consensus_bench.voting import AGGS, K, admission
 
-GAP_WEIGHT = 2.0
 STAGE = 'gapdriver'
 GROUP = CARRIER_GROUP['temporal']                   # the gaps group: shortcut carrier in the main world
 RULES = [a for a in AGGS if a != 'lineage mean']
