@@ -1,0 +1,505 @@
+dataset,config,size,coverage,copeland
+adni,temporal_weak,3,0.667,0.30203442879499215
+adni,temporal_weak,3,0.333,0.0
+adni,temporal_weak,3,0.333,0.0
+adni,temporal_weak,3,0.667,0.19405320813771518
+adni,temporal_weak,3,0.667,0.30985915492957744
+adni,temporal_weak,3,0.667,0.3004694835680751
+adni,temporal_weak,3,1.0,0.3755868544600939
+adni,temporal_weak,3,0.333,0.0
+adni,temporal_weak,3,0.667,0.19561815336463223
+adni,temporal_weak,3,0.667,0.20500782472613457
+adni,temporal_weak,3,0.333,0.0
+adni,temporal_weak,3,0.333,0.0
+adni,temporal_weak,3,0.667,0.23161189358372458
+adni,temporal_weak,3,0.0,0.0
+adni,temporal_weak,3,0.333,0.0
+adni,temporal_weak,3,0.333,0.0
+adni,temporal_weak,3,0.333,0.0
+adni,temporal_weak,3,0.667,0.2347417840375587
+adni,temporal_weak,3,0.667,0.23317683881064163
+adni,temporal_weak,3,0.333,0.0
+adni,temporal_weak,4,0.5,0.0
+adni,temporal_weak,4,0.5,0.0
+adni,temporal_weak,4,0.75,0.26917057902973396
+adni,temporal_weak,4,0.25,0.0
+adni,temporal_weak,4,0.5,0.0
+adni,temporal_weak,4,0.5,0.0
+adni,temporal_weak,4,0.5,0.0
+adni,temporal_weak,4,0.75,0.27073552425665104
+adni,temporal_weak,4,0.75,0.2597809076682316
+adni,temporal_weak,4,0.5,0.0
+adni,temporal_weak,4,0.25,0.0
+adni,temporal_weak,4,0.5,0.0
+adni,temporal_weak,4,0.5,0.0
+adni,temporal_weak,4,0.25,0.0
+adni,temporal_weak,4,0.5,0.0
+adni,temporal_weak,5,0.4,0.0
+adni,temporal_weak,5,0.6,0.18779342723004694
+adni,temporal_weak,5,0.6,0.19092331768388107
+adni,temporal_weak,5,0.4,0.0
+adni,temporal_weak,5,0.6,0.18622848200312989
+adni,temporal_weak,5,0.4,0.0
+adni,temporal_weak,6,0.5,0.0
+adni,temporal_medium,3,0.667,0.5305164319248826
+adni,temporal_medium,3,0.333,0.0
+adni,temporal_medium,3,0.333,0.0
+adni,temporal_medium,3,0.667,0.5101721439749609
+adni,temporal_medium,3,0.667,0.5289514866979655
+adni,temporal_medium,3,0.667,0.5273865414710485
+adni,temporal_medium,3,1.0,0.6666666666666666
+adni,temporal_medium,3,0.333,0.0
+adni,temporal_medium,3,0.667,0.5054773082942097
+adni,temporal_medium,3,0.667,0.5039123630672926
+adni,temporal_medium,3,0.333,0.0
+adni,temporal_medium,3,0.333,0.0
+adni,temporal_medium,3,0.667,0.622848200312989
+adni,temporal_medium,3,0.0,0.0
+adni,temporal_medium,3,0.333,0.0
+adni,temporal_medium,3,0.333,0.0
+adni,temporal_medium,3,0.333,0.0
+adni,temporal_medium,3,0.667,0.621283255086072
+adni,temporal_medium,3,0.667,0.621283255086072
+adni,temporal_medium,3,0.333,0.0
+adni,temporal_medium,4,0.5,0.0
+adni,temporal_medium,4,0.5,0.0
+adni,temporal_medium,4,0.75,0.5868544600938967
+adni,temporal_medium,4,0.25,0.0
+adni,temporal_medium,4,0.5,0.0
+adni,temporal_medium,4,0.5,0.0
+adni,temporal_medium,4,0.5,0.0
+adni,temporal_medium,4,0.75,0.5821596244131455
+adni,temporal_medium,4,0.75,0.5899843505477308
+adni,temporal_medium,4,0.5,0.0
+adni,temporal_medium,4,0.25,0.0
+adni,temporal_medium,4,0.5,0.0
+adni,temporal_medium,4,0.5,0.0
+adni,temporal_medium,4,0.25,0.0
+adni,temporal_medium,4,0.5,0.0
+adni,temporal_medium,5,0.4,0.0
+adni,temporal_medium,5,0.6,0.4945226917057903
+adni,temporal_medium,5,0.6,0.49765258215962443
+adni,temporal_medium,5,0.4,0.0
+adni,temporal_medium,5,0.6,0.49765258215962443
+adni,temporal_medium,5,0.4,0.0
+adni,temporal_medium,6,0.5,0.0
+adni,temporal_strong,3,0.667,0.6917057902973396
+adni,temporal_strong,3,0.333,0.0
+adni,temporal_strong,3,0.333,0.0
+adni,temporal_strong,3,0.667,0.676056338028169
+adni,temporal_strong,3,0.667,0.6932707355242567
+adni,temporal_strong,3,0.667,0.6932707355242567
+adni,temporal_strong,3,1.0,0.7370892018779343
+adni,temporal_strong,3,0.333,0.0
+adni,temporal_strong,3,0.667,0.6807511737089202
+adni,temporal_strong,3,0.667,0.6791862284820032
+adni,temporal_strong,3,0.333,0.0
+adni,temporal_strong,3,0.333,0.0
+adni,temporal_strong,3,0.667,0.702660406885759
+adni,temporal_strong,3,0.0,0.0
+adni,temporal_strong,3,0.333,0.0
+adni,temporal_strong,3,0.333,0.0
+adni,temporal_strong,3,0.333,0.0
+adni,temporal_strong,3,0.667,0.7073552425665102
+adni,temporal_strong,3,0.667,0.7057902973395931
+adni,temporal_strong,3,0.333,0.0
+adni,temporal_strong,4,0.5,0.0
+adni,temporal_strong,4,0.5,0.0
+adni,temporal_strong,4,0.75,0.7073552425665102
+adni,temporal_strong,4,0.25,0.0
+adni,temporal_strong,4,0.5,0.0
+adni,temporal_strong,4,0.5,0.0
+adni,temporal_strong,4,0.5,0.0
+adni,temporal_strong,4,0.75,0.701095461658842
+adni,temporal_strong,4,0.75,0.7057902973395931
+adni,temporal_strong,4,0.5,0.0
+adni,temporal_strong,4,0.25,0.0
+adni,temporal_strong,4,0.5,0.0
+adni,temporal_strong,4,0.5,0.0
+adni,temporal_strong,4,0.25,0.0
+adni,temporal_strong,4,0.5,0.0
+adni,temporal_strong,5,0.4,0.0
+adni,temporal_strong,5,0.6,0.6713615023474179
+adni,temporal_strong,5,0.6,0.6697965571205008
+adni,temporal_strong,5,0.4,0.0
+adni,temporal_strong,5,0.6,0.6697965571205008
+adni,temporal_strong,5,0.4,0.0
+adni,temporal_strong,6,0.5,0.0
+adni,gap driver,3,0.667,0.6322378716744914
+adni,gap driver,3,0.333,0.0
+adni,gap driver,3,0.333,0.0
+adni,gap driver,3,0.667,0.6134585289514867
+adni,gap driver,3,0.667,0.6291079812206573
+adni,gap driver,3,0.667,0.6291079812206573
+adni,gap driver,3,1.0,0.702660406885759
+adni,gap driver,3,0.333,0.0
+adni,gap driver,3,0.667,0.6181533646322379
+adni,gap driver,3,0.667,0.6244131455399061
+adni,gap driver,3,0.333,0.0
+adni,gap driver,3,0.333,0.0
+adni,gap driver,3,0.667,0.676056338028169
+adni,gap driver,3,0.0,0.0
+adni,gap driver,3,0.333,0.0
+adni,gap driver,3,0.333,0.0
+adni,gap driver,3,0.333,0.0
+adni,gap driver,3,0.667,0.6697965571205008
+adni,gap driver,3,0.667,0.6697965571205008
+adni,gap driver,3,0.333,0.0
+adni,gap driver,4,0.5,0.0
+adni,gap driver,4,0.5,0.0
+adni,gap driver,4,0.75,0.6572769953051644
+adni,gap driver,4,0.25,0.0
+adni,gap driver,4,0.5,0.0
+adni,gap driver,4,0.5,0.0
+adni,gap driver,4,0.5,0.001564945226917058
+adni,gap driver,4,0.75,0.6604068857589984
+adni,gap driver,4,0.75,0.6494522691705791
+adni,gap driver,4,0.5,0.001564945226917058
+adni,gap driver,4,0.25,0.0
+adni,gap driver,4,0.5,0.0
+adni,gap driver,4,0.5,0.0
+adni,gap driver,4,0.25,0.0
+adni,gap driver,4,0.5,0.0
+adni,gap driver,5,0.4,0.0
+adni,gap driver,5,0.6,0.6087636932707355
+adni,gap driver,5,0.6,0.6134585289514867
+adni,gap driver,5,0.4,0.0
+adni,gap driver,5,0.6,0.6118935837245696
+adni,gap driver,5,0.4,0.0
+adni,gap driver,6,0.5,0.001564945226917058
+sepsis,temporal_weak,3,0.667,0.8513904338153504
+sepsis,temporal_weak,3,0.333,0.0
+sepsis,temporal_weak,3,0.333,0.0
+sepsis,temporal_weak,3,0.667,0.8956618464961068
+sepsis,temporal_weak,3,0.667,0.8527252502780868
+sepsis,temporal_weak,3,0.667,0.8507230255839822
+sepsis,temporal_weak,3,1.0,0.9161290322580645
+sepsis,temporal_weak,3,0.333,0.0
+sepsis,temporal_weak,3,0.667,0.8972191323692992
+sepsis,temporal_weak,3,0.667,0.8958843159065628
+sepsis,temporal_weak,3,0.333,0.0
+sepsis,temporal_weak,3,0.333,0.0
+sepsis,temporal_weak,3,0.667,0.8545050055617353
+sepsis,temporal_weak,3,0.0,0.0
+sepsis,temporal_weak,3,0.333,0.0
+sepsis,temporal_weak,3,0.333,0.0
+sepsis,temporal_weak,3,0.333,0.0
+sepsis,temporal_weak,3,0.667,0.8558398220244716
+sepsis,temporal_weak,3,0.667,0.8553948832035595
+sepsis,temporal_weak,3,0.333,0.0
+sepsis,temporal_weak,4,0.5,0.003114571746384872
+sepsis,temporal_weak,4,0.5,0.0004449388209121246
+sepsis,temporal_weak,4,0.75,0.889210233592881
+sepsis,temporal_weak,4,0.25,0.0
+sepsis,temporal_weak,4,0.5,0.006006674082313682
+sepsis,temporal_weak,4,0.5,0.0011123470522803114
+sepsis,temporal_weak,4,0.5,0.0033370411568409346
+sepsis,temporal_weak,4,0.75,0.8901001112347052
+sepsis,temporal_weak,4,0.75,0.889210233592881
+sepsis,temporal_weak,4,0.5,0.00489432703003337
+sepsis,temporal_weak,4,0.25,0.0
+sepsis,temporal_weak,4,0.5,0.004004449388209121
+sepsis,temporal_weak,4,0.5,0.0011123470522803114
+sepsis,temporal_weak,4,0.25,0.0
+sepsis,temporal_weak,4,0.5,0.003114571746384872
+sepsis,temporal_weak,5,0.4,0.0
+sepsis,temporal_weak,5,0.6,0.8433815350389321
+sepsis,temporal_weak,5,0.6,0.8460511679644049
+sepsis,temporal_weak,5,0.4,0.0
+sepsis,temporal_weak,5,0.6,0.8433815350389321
+sepsis,temporal_weak,5,0.4,0.0
+sepsis,temporal_weak,6,0.5,0.003559510567296997
+sepsis,temporal_medium,3,0.667,0.9090100111234706
+sepsis,temporal_medium,3,0.333,0.0
+sepsis,temporal_medium,3,0.333,0.0
+sepsis,temporal_medium,3,0.667,0.910567296996663
+sepsis,temporal_medium,3,0.667,0.9092324805339266
+sepsis,temporal_medium,3,0.667,0.9090100111234706
+sepsis,temporal_medium,3,1.0,0.9461624026696329
+sepsis,temporal_medium,3,0.333,0.0
+sepsis,temporal_medium,3,0.667,0.9107897664071191
+sepsis,temporal_medium,3,0.667,0.910567296996663
+sepsis,temporal_medium,3,0.333,0.0
+sepsis,temporal_medium,3,0.333,0.0
+sepsis,temporal_medium,3,0.667,0.9361512791991101
+sepsis,temporal_medium,3,0.0,0.0
+sepsis,temporal_medium,3,0.333,0.0
+sepsis,temporal_medium,3,0.333,0.0
+sepsis,temporal_medium,3,0.333,0.0
+sepsis,temporal_medium,3,0.667,0.9359288097886541
+sepsis,temporal_medium,3,0.667,0.9363737486095662
+sepsis,temporal_medium,3,0.333,0.0
+sepsis,temporal_medium,4,0.5,0.00489432703003337
+sepsis,temporal_medium,4,0.5,0.0008898776418242492
+sepsis,temporal_medium,4,0.75,0.92880978865406
+sepsis,temporal_medium,4,0.25,0.0
+sepsis,temporal_medium,4,0.5,0.005784204671857619
+sepsis,temporal_medium,4,0.5,0.0020022246941045607
+sepsis,temporal_medium,4,0.5,0.002447163515016685
+sepsis,temporal_medium,4,0.75,0.9303670745272525
+sepsis,temporal_medium,4,0.75,0.9279199110122358
+sepsis,temporal_medium,4,0.5,0.004449388209121246
+sepsis,temporal_medium,4,0.25,0.0
+sepsis,temporal_medium,4,0.5,0.006674082313681869
+sepsis,temporal_medium,4,0.5,0.0020022246941045607
+sepsis,temporal_medium,4,0.25,0.0
+sepsis,temporal_medium,4,0.5,0.003781979977753059
+sepsis,temporal_medium,5,0.4,0.0
+sepsis,temporal_medium,5,0.6,0.9045606229143492
+sepsis,temporal_medium,5,0.6,0.9043381535038932
+sepsis,temporal_medium,5,0.4,0.0
+sepsis,temporal_medium,5,0.6,0.9050055617352614
+sepsis,temporal_medium,5,0.4,0.0
+sepsis,temporal_medium,6,0.5,0.0026696329254727474
+sepsis,temporal_strong,3,0.667,0.903670745272525
+sepsis,temporal_strong,3,0.333,0.0
+sepsis,temporal_strong,3,0.333,0.0
+sepsis,temporal_strong,3,0.667,0.9410456062291435
+sepsis,temporal_strong,3,0.667,0.8987764182424917
+sepsis,temporal_strong,3,0.667,0.9041156840934371
+sepsis,temporal_strong,3,1.0,0.9559510567296997
+sepsis,temporal_strong,3,0.333,0.0
+sepsis,temporal_strong,3,0.667,0.9412680756395996
+sepsis,temporal_strong,3,0.667,0.9408231368186875
+sepsis,temporal_strong,3,0.333,0.0
+sepsis,temporal_strong,3,0.333,0.0
+sepsis,temporal_strong,3,0.667,0.9041156840934371
+sepsis,temporal_strong,3,0.0,0.0
+sepsis,temporal_strong,3,0.333,0.0
+sepsis,temporal_strong,3,0.333,0.0
+sepsis,temporal_strong,3,0.333,0.0
+sepsis,temporal_strong,3,0.667,0.9032258064516129
+sepsis,temporal_strong,3,0.667,0.9018909899888765
+sepsis,temporal_strong,3,0.333,0.0
+sepsis,temporal_strong,4,0.5,0.003114571746384872
+sepsis,temporal_strong,4,0.5,0.001557285873192436
+sepsis,temporal_strong,4,0.75,0.9312569521690768
+sepsis,temporal_strong,4,0.25,0.0
+sepsis,temporal_strong,4,0.5,0.0055617352614015575
+sepsis,temporal_strong,4,0.5,0.0006674082313681868
+sepsis,temporal_strong,4,0.5,0.006006674082313682
+sepsis,temporal_strong,4,0.75,0.9337041156840934
+sepsis,temporal_strong,4,0.75,0.9305895439377085
+sepsis,temporal_strong,4,0.5,0.005784204671857619
+sepsis,temporal_strong,4,0.25,0.0
+sepsis,temporal_strong,4,0.5,0.00489432703003337
+sepsis,temporal_strong,4,0.5,0.0006674082313681868
+sepsis,temporal_strong,4,0.25,0.0
+sepsis,temporal_strong,4,0.5,0.00489432703003337
+sepsis,temporal_strong,5,0.4,0.0
+sepsis,temporal_strong,5,0.6,0.8963292547274749
+sepsis,temporal_strong,5,0.6,0.8978865406006674
+sepsis,temporal_strong,5,0.4,0.0
+sepsis,temporal_strong,5,0.6,0.8952169076751947
+sepsis,temporal_strong,5,0.4,0.0
+sepsis,temporal_strong,6,0.5,0.002447163515016685
+sepsis,gap driver,3,0.667,0.9067853170189099
+sepsis,gap driver,3,0.333,0.0
+sepsis,gap driver,3,0.333,0.0
+sepsis,gap driver,3,0.667,0.9025583982202448
+sepsis,gap driver,3,0.667,0.9103448275862069
+sepsis,gap driver,3,0.667,0.9078976640711902
+sepsis,gap driver,3,1.0,0.9470522803114572
+sepsis,gap driver,3,0.333,0.0
+sepsis,gap driver,3,0.667,0.9014460511679644
+sepsis,gap driver,3,0.667,0.9014460511679644
+sepsis,gap driver,3,0.333,0.0
+sepsis,gap driver,3,0.333,0.0
+sepsis,gap driver,3,0.667,0.9263626251390433
+sepsis,gap driver,3,0.0,0.0
+sepsis,gap driver,3,0.333,0.0
+sepsis,gap driver,3,0.333,0.0
+sepsis,gap driver,3,0.333,0.0
+sepsis,gap driver,3,0.667,0.9268075639599556
+sepsis,gap driver,3,0.667,0.9272525027808677
+sepsis,gap driver,3,0.333,0.0
+sepsis,gap driver,4,0.5,0.0064516129032258064
+sepsis,gap driver,4,0.5,0.0013348164627363737
+sepsis,gap driver,4,0.75,0.9290322580645162
+sepsis,gap driver,4,0.25,0.0
+sepsis,gap driver,4,0.5,0.008898776418242492
+sepsis,gap driver,4,0.5,0.0002224694104560623
+sepsis,gap driver,4,0.5,0.008453837597330366
+sepsis,gap driver,4,0.75,0.9265850945494994
+sepsis,gap driver,4,0.75,0.9254727474972191
+sepsis,gap driver,4,0.5,0.008898776418242492
+sepsis,gap driver,4,0.25,0.0
+sepsis,gap driver,4,0.5,0.00778642936596218
+sepsis,gap driver,4,0.5,0.0011123470522803114
+sepsis,gap driver,4,0.25,0.0
+sepsis,gap driver,4,0.5,0.007563959955506118
+sepsis,gap driver,5,0.4,0.0
+sepsis,gap driver,5,0.6,0.8945494994438264
+sepsis,gap driver,5,0.6,0.892769744160178
+sepsis,gap driver,5,0.4,0.0
+sepsis,gap driver,5,0.6,0.8958843159065628
+sepsis,gap driver,5,0.4,0.0
+sepsis,gap driver,6,0.5,0.0055617352614015575
+drought,temporal_weak,3,0.667,0.7860780984719864
+drought,temporal_weak,3,0.333,0.0
+drought,temporal_weak,3,0.333,0.0
+drought,temporal_weak,3,0.667,0.7935968954644677
+drought,temporal_weak,3,0.667,0.7855930147950522
+drought,temporal_weak,3,0.667,0.7860780984719864
+drought,temporal_weak,3,1.0,0.8370118845500849
+drought,temporal_weak,3,0.333,0.0
+drought,temporal_weak,3,0.667,0.7909289352413291
+drought,temporal_weak,3,0.667,0.7935968954644677
+drought,temporal_weak,3,0.333,0.0
+drought,temporal_weak,3,0.333,0.0
+drought,temporal_weak,3,0.667,0.7989328159107446
+drought,temporal_weak,3,0.0,0.0
+drought,temporal_weak,3,0.333,0.0
+drought,temporal_weak,3,0.333,0.0
+drought,temporal_weak,3,0.333,0.0
+drought,temporal_weak,3,0.667,0.7972350230414746
+drought,temporal_weak,3,0.667,0.7967499393645404
+drought,temporal_weak,3,0.333,0.0
+drought,temporal_weak,4,0.5,0.00048508367693427115
+drought,temporal_weak,4,0.5,0.00024254183846713557
+drought,temporal_weak,4,0.75,0.8098471986417657
+drought,temporal_weak,4,0.25,0.0
+drought,temporal_weak,4,0.5,0.00048508367693427115
+drought,temporal_weak,4,0.5,0.0
+drought,temporal_weak,4,0.5,0.002425418384671356
+drought,temporal_weak,4,0.75,0.8064516129032258
+drought,temporal_weak,4,0.75,0.8071792384186273
+drought,temporal_weak,4,0.5,0.0009701673538685423
+drought,temporal_weak,4,0.25,0.0
+drought,temporal_weak,4,0.5,0.00024254183846713557
+drought,temporal_weak,4,0.5,0.0
+drought,temporal_weak,4,0.25,0.0
+drought,temporal_weak,4,0.5,0.00048508367693427115
+drought,temporal_weak,5,0.4,0.0
+drought,temporal_weak,5,0.6,0.7700703371331554
+drought,temporal_weak,5,0.6,0.7720106718408926
+drought,temporal_weak,5,0.4,0.0
+drought,temporal_weak,5,0.6,0.7683725442638856
+drought,temporal_weak,5,0.4,0.0
+drought,temporal_weak,6,0.5,0.0
+drought,temporal_medium,3,0.667,0.9073490177055542
+drought,temporal_medium,3,0.333,0.0
+drought,temporal_medium,3,0.333,0.0
+drought,temporal_medium,3,0.667,0.9129274799902983
+drought,temporal_medium,3,0.667,0.9044385156439486
+drought,temporal_medium,3,0.667,0.9041959738054814
+drought,temporal_medium,3,1.0,0.9267523647829251
+drought,temporal_medium,3,0.333,0.0
+drought,temporal_medium,3,0.667,0.9136551055056997
+drought,temporal_medium,3,0.667,0.9126849381518312
+drought,temporal_medium,3,0.333,0.0
+drought,temporal_medium,3,0.333,0.0
+drought,temporal_medium,3,0.667,0.90516614115935
+drought,temporal_medium,3,0.0,0.0
+drought,temporal_medium,3,0.333,0.0
+drought,temporal_medium,3,0.333,0.0
+drought,temporal_medium,3,0.333,0.0
+drought,temporal_medium,3,0.667,0.9032258064516129
+drought,temporal_medium,3,0.667,0.90346834829008
+drought,temporal_medium,3,0.333,0.0
+drought,temporal_medium,4,0.5,0.00218287654620422
+drought,temporal_medium,4,0.5,0.00048508367693427115
+drought,temporal_medium,4,0.75,0.9146252728595683
+drought,temporal_medium,4,0.25,0.0
+drought,temporal_medium,4,0.5,0.003395585738539898
+drought,temporal_medium,4,0.5,0.0
+drought,temporal_medium,4,0.5,0.00218287654620422
+drought,temporal_medium,4,0.75,0.9148678146980355
+drought,temporal_medium,4,0.75,0.9151103565365025
+drought,temporal_medium,4,0.5,0.0041232112539413045
+drought,temporal_medium,4,0.25,0.0
+drought,temporal_medium,4,0.5,0.00436575309240844
+drought,temporal_medium,4,0.5,0.00048508367693427115
+drought,temporal_medium,4,0.25,0.0
+drought,temporal_medium,4,0.5,0.0019403347077370846
+drought,temporal_medium,5,0.4,0.0
+drought,temporal_medium,5,0.6,0.8978898860053359
+drought,temporal_medium,5,0.6,0.8993451370361387
+drought,temporal_medium,5,0.4,0.0
+drought,temporal_medium,5,0.6,0.8974048023284017
+drought,temporal_medium,5,0.4,0.0
+drought,temporal_medium,6,0.5,0.00218287654620422
+drought,temporal_strong,3,0.667,0.987387824399709
+drought,temporal_strong,3,0.333,0.0
+drought,temporal_strong,3,0.333,0.0
+drought,temporal_strong,3,0.667,0.9902983264613145
+drought,temporal_strong,3,0.667,0.9871452825612418
+drought,temporal_strong,3,0.667,0.9871452825612418
+drought,temporal_strong,3,1.0,0.9919961193305845
+drought,temporal_strong,3,0.333,0.0
+drought,temporal_strong,3,0.667,0.9900557846228475
+drought,temporal_strong,3,0.667,0.9902983264613145
+drought,temporal_strong,3,0.333,0.0
+drought,temporal_strong,3,0.333,0.0
+drought,temporal_strong,3,0.667,0.9886005335920446
+drought,temporal_strong,3,0.0,0.0
+drought,temporal_strong,3,0.333,0.0
+drought,temporal_strong,3,0.333,0.0
+drought,temporal_strong,3,0.333,0.0
+drought,temporal_strong,3,0.667,0.9878729080766432
+drought,temporal_strong,3,0.667,0.9883579917535775
+drought,temporal_strong,3,0.333,0.0
+drought,temporal_strong,4,0.5,0.004608294930875576
+drought,temporal_strong,4,0.5,0.00048508367693427115
+drought,temporal_strong,4,0.75,0.9895707009459132
+drought,temporal_strong,4,0.25,0.0
+drought,temporal_strong,4,0.5,0.004850836769342712
+drought,temporal_strong,4,0.5,0.00048508367693427115
+drought,temporal_strong,4,0.5,0.00436575309240844
+drought,temporal_strong,4,0.75,0.9898132427843803
+drought,temporal_strong,4,0.75,0.9902983264613145
+drought,temporal_strong,4,0.5,0.006791171477079796
+drought,temporal_strong,4,0.25,0.0
+drought,temporal_strong,4,0.5,0.004608294930875576
+drought,temporal_strong,4,0.5,0.00048508367693427115
+drought,temporal_strong,4,0.25,0.0
+drought,temporal_strong,4,0.5,0.00436575309240844
+drought,temporal_strong,5,0.4,0.0
+drought,temporal_strong,5,0.6,0.9871452825612418
+drought,temporal_strong,5,0.6,0.9869027407227747
+drought,temporal_strong,5,0.4,0.0
+drought,temporal_strong,5,0.6,0.9866601988843076
+drought,temporal_strong,5,0.4,0.0
+drought,temporal_strong,6,0.5,0.003880669415474169
+drought,gap driver,3,0.667,0.9129274799902983
+drought,gap driver,3,0.333,0.0
+drought,gap driver,3,0.333,0.0
+drought,gap driver,3,0.667,0.9078341013824884
+drought,gap driver,3,0.667,0.9119573126364298
+drought,gap driver,3,0.667,0.9114722289594955
+drought,gap driver,3,1.0,0.9318457433907349
+drought,gap driver,3,0.333,0.0
+drought,gap driver,3,0.667,0.9056512248362842
+drought,gap driver,3,0.667,0.9095318942517584
+drought,gap driver,3,0.333,0.0
+drought,gap driver,3,0.333,0.0
+drought,gap driver,3,0.667,0.9061363085132186
+drought,gap driver,3,0.0,0.0
+drought,gap driver,3,0.333,0.0
+drought,gap driver,3,0.333,0.0
+drought,gap driver,3,0.333,0.0
+drought,gap driver,3,0.667,0.9054086829978171
+drought,gap driver,3,0.667,0.9054086829978171
+drought,gap driver,3,0.333,0.0
+drought,gap driver,4,0.5,0.0019403347077370846
+drought,gap driver,4,0.5,0.0
+drought,gap driver,4,0.75,0.9151103565365025
+drought,gap driver,4,0.25,0.0
+drought,gap driver,4,0.5,0.00218287654620422
+drought,gap driver,4,0.5,0.0
+drought,gap driver,4,0.5,0.0019403347077370846
+drought,gap driver,4,0.75,0.9180208585981082
+drought,gap driver,4,0.75,0.917778316759641
+drought,gap driver,4,0.5,0.004608294930875576
+drought,gap driver,4,0.25,0.0
+drought,gap driver,4,0.5,0.0007276255154014067
+drought,gap driver,4,0.5,0.00024254183846713557
+drought,gap driver,4,0.25,0.0
+drought,gap driver,4,0.5,0.004608294930875576
+drought,gap driver,5,0.4,0.0
+drought,gap driver,5,0.6,0.8971622604899345
+drought,gap driver,5,0.6,0.8991025951976716
+drought,gap driver,5,0.4,0.0
+drought,gap driver,5,0.6,0.8974048023284017
+drought,gap driver,5,0.4,0.0
+drought,gap driver,6,0.5,0.0014552510308028135

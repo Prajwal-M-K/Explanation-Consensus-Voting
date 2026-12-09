@@ -1,0 +1,4 @@
+dataset,zoo_test,zoo_val,same,val_cindex,val_band_lower
+adni,"['additive', 'mamba', 'neural_ode', 'rsf', 'transformer', 'xgb']","['additive', 'mamba', 'neural_ode', 'rsf', 'transformer', 'xgb']",True,"{'mamba': 0.801, 'rsf': 0.799, 'neural_ode': 0.814, 'xgb': 0.814, 'additive': 0.791, 'transformer': 0.812}",0.759
+sepsis,"['additive', 'mamba', 'neural_ode', 'rsf', 'transformer', 'xgb']","['additive', 'mamba', 'neural_ode', 'rsf', 'transformer', 'xgb']",True,"{'mamba': 0.717, 'rsf': 0.704, 'neural_ode': 0.709, 'xgb': 0.711, 'additive': 0.719, 'transformer': 0.715}",0.665
+drought,"['additive', 'mamba', 'neural_ode', 'rsf', 'transformer', 'xgb']","['additive', 'mamba', 'neural_ode', 'rsf', 'transformer', 'xgb']",True,"{'mamba': 0.683, 'rsf': 0.687, 'neural_ode': 0.679, 'xgb': 0.69, 'additive': 0.694, 'transformer': 0.681}",0.674

@@ -1,0 +1,40 @@
+# Data: never commit any dataset, raw or prepared (ADNI cannot be redistributed).
+# Every CSV is ignored except the aggregate result tables under results/.
+/data/
+/cache/
+*.csv
+!results/**/*.csv
+*.csv.gz
+*.xlsx
+*.psv
+*.npz
+*.npy
+*.pt
+*.pkl
+*.zip
+*.tar
+*.tar.gz
+
+# Training runs: per-sample predictions and attributions
+/runs/
+/fixtures_data/
+
+# Generated figures
+/figures/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

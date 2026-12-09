@@ -1,0 +1,163 @@
+dataset,config,aggregator,coverage,admitted
+adni,universal_weak,mean rank,6/6,0.647887323943662
+adni,universal_weak,lineage mean,6/6,0.647887323943662
+adni,universal_weak,mean score,6/6,0.6244131455399061
+adni,universal_weak,median rank,6/6,0.6463223787167449
+adni,universal_weak,top-k votes,6/6,0.6306729264475743
+adni,universal_weak,unanimity,6/6,0.15179968701095461
+adni,universal_medium,mean rank,6/6,0.8528951486697965
+adni,universal_medium,lineage mean,6/6,0.8575899843505478
+adni,universal_medium,mean score,6/6,0.8607198748043818
+adni,universal_medium,median rank,6/6,0.8497652582159625
+adni,universal_medium,top-k votes,6/6,0.8482003129890454
+adni,universal_medium,unanimity,6/6,0.2644757433489828
+adni,universal_strong,mean rank,6/6,0.9342723004694836
+adni,universal_strong,lineage mean,6/6,0.9280125195618153
+adni,universal_strong,mean score,6/6,0.9374021909233177
+adni,universal_strong,median rank,6/6,0.9280125195618153
+adni,universal_strong,top-k votes,6/6,0.9264475743348983
+adni,universal_strong,unanimity,6/6,0.23943661971830985
+adni,highorder_weak,mean rank,0/6,0.0
+adni,highorder_weak,lineage mean,0/6,0.0
+adni,highorder_weak,mean score,0/6,0.0
+adni,highorder_weak,median rank,0/6,0.0
+adni,highorder_weak,top-k votes,0/6,0.0
+adni,highorder_weak,unanimity,0/6,0.0
+adni,highorder_medium,mean rank,1/6,0.017214397496087636
+adni,highorder_medium,lineage mean,1/6,0.01564945226917058
+adni,highorder_medium,mean score,1/6,0.08763693270735524
+adni,highorder_medium,median rank,1/6,0.009389671361502348
+adni,highorder_medium,top-k votes,1/6,0.00782472613458529
+adni,highorder_medium,unanimity,1/6,0.0
+adni,highorder_strong,mean rank,1/6,0.06103286384976526
+adni,highorder_strong,lineage mean,1/6,0.057902973395931145
+adni,highorder_strong,mean score,1/6,0.10485133020344288
+adni,highorder_strong,median rank,1/6,0.053208137715179966
+adni,highorder_strong,top-k votes,1/6,0.051643192488262914
+adni,highorder_strong,unanimity,1/6,0.0
+adni,temporal_weak,mean rank,3/6,0.0
+adni,temporal_weak,lineage mean,3/6,0.0
+adni,temporal_weak,mean score,3/6,0.21439749608763695
+adni,temporal_weak,median rank,3/6,0.0
+adni,temporal_weak,top-k votes,3/6,0.14710485133020346
+adni,temporal_weak,unanimity,3/6,0.0
+adni,temporal_medium,mean rank,3/6,0.0
+adni,temporal_medium,lineage mean,3/6,0.0
+adni,temporal_medium,mean score,3/6,0.5571205007824727
+adni,temporal_medium,median rank,3/6,0.0
+adni,temporal_medium,top-k votes,3/6,0.3411580594679186
+adni,temporal_medium,unanimity,3/6,0.0
+adni,temporal_strong,mean rank,3/6,0.0
+adni,temporal_strong,lineage mean,3/6,0.0
+adni,temporal_strong,mean score,3/6,0.701095461658842
+adni,temporal_strong,median rank,3/6,0.0
+adni,temporal_strong,top-k votes,3/6,0.48200312989045385
+adni,temporal_strong,unanimity,3/6,0.0
+sepsis,universal_weak,mean rank,6/6,0.8700778642936596
+sepsis,universal_weak,lineage mean,6/6,0.8818687430478309
+sepsis,universal_weak,mean score,6/6,0.8716351501668521
+sepsis,universal_weak,median rank,6/6,0.8887652947719689
+sepsis,universal_weak,top-k votes,6/6,0.8905450500556173
+sepsis,universal_weak,unanimity,6/6,0.26852057842046717
+sepsis,universal_medium,mean rank,6/6,0.9199110122358176
+sepsis,universal_medium,lineage mean,6/6,0.9292547274749722
+sepsis,universal_medium,mean score,6/6,0.9219132369299221
+sepsis,universal_medium,median rank,6/6,0.9359288097886541
+sepsis,universal_medium,top-k votes,6/6,0.932146829810901
+sepsis,universal_medium,unanimity,6/6,0.1839822024471635
+sepsis,universal_strong,mean rank,6/6,0.9205784204671857
+sepsis,universal_strong,lineage mean,6/6,0.9406006674082313
+sepsis,universal_strong,mean score,6/6,0.9332591768631813
+sepsis,universal_strong,median rank,6/6,0.9597330367074527
+sepsis,universal_strong,top-k votes,6/6,0.9492769744160178
+sepsis,universal_strong,unanimity,6/6,0.1610678531701891
+sepsis,highorder_weak,mean rank,5/6,0.41802002224694107
+sepsis,highorder_weak,lineage mean,5/6,0.3308120133481646
+sepsis,highorder_weak,mean score,5/6,0.5012235817575084
+sepsis,highorder_weak,median rank,5/6,0.4329254727474972
+sepsis,highorder_weak,top-k votes,5/6,0.45472747497219135
+sepsis,highorder_weak,unanimity,5/6,0.009343715239154617
+sepsis,highorder_medium,mean rank,5/6,0.549944382647386
+sepsis,highorder_medium,lineage mean,5/6,0.39844271412680754
+sepsis,highorder_medium,mean score,5/6,0.6674082313681868
+sepsis,highorder_medium,median rank,5/6,0.5726362625139043
+sepsis,highorder_medium,top-k votes,5/6,0.6040044493882091
+sepsis,highorder_medium,unanimity,5/6,0.0013348164627363737
+sepsis,highorder_strong,mean rank,5/6,0.6896551724137931
+sepsis,highorder_strong,lineage mean,5/6,0.6064516129032258
+sepsis,highorder_strong,mean score,5/6,0.7935483870967742
+sepsis,highorder_strong,median rank,5/6,0.6947719688542825
+sepsis,highorder_strong,top-k votes,5/6,0.7210233592880979
+sepsis,highorder_strong,unanimity,5/6,0.01668520578420467
+sepsis,temporal_weak,mean rank,3/6,0.0002224694104560623
+sepsis,temporal_weak,lineage mean,3/6,0.0002224694104560623
+sepsis,temporal_weak,mean score,3/6,0.7897664071190211
+sepsis,temporal_weak,median rank,3/6,0.0
+sepsis,temporal_weak,top-k votes,3/6,0.500111234705228
+sepsis,temporal_weak,unanimity,3/6,0.0
+sepsis,temporal_medium,mean rank,3/6,0.0006674082313681868
+sepsis,temporal_medium,lineage mean,3/6,0.0004449388209121246
+sepsis,temporal_medium,mean score,3/6,0.8876529477196885
+sepsis,temporal_medium,median rank,3/6,0.0002224694104560623
+sepsis,temporal_medium,top-k votes,3/6,0.5007786429365962
+sepsis,temporal_medium,unanimity,3/6,0.0
+sepsis,temporal_strong,mean rank,3/6,0.0002224694104560623
+sepsis,temporal_strong,lineage mean,3/6,0.0004449388209121246
+sepsis,temporal_strong,mean score,3/6,0.9023359288097886
+sepsis,temporal_strong,median rank,3/6,0.0
+sepsis,temporal_strong,top-k votes,3/6,0.4972191323692992
+sepsis,temporal_strong,unanimity,3/6,0.0
+drought,universal_weak,mean rank,6/6,0.8362842590346835
+drought,universal_weak,lineage mean,6/6,0.845985932573369
+drought,universal_weak,mean score,6/6,0.8040261945185545
+drought,universal_weak,median rank,6/6,0.8045112781954887
+drought,universal_weak,top-k votes,6/6,0.8132427843803056
+drought,universal_weak,unanimity,6/6,0.6555905893766675
+drought,universal_medium,mean rank,6/6,0.9510065486296386
+drought,universal_medium,lineage mean,6/6,0.9527043414989086
+drought,universal_medium,mean score,6/6,0.9398496240601504
+drought,universal_medium,median rank,6/6,0.937424205675479
+drought,universal_medium,top-k votes,6/6,0.9405772495755518
+drought,universal_medium,unanimity,6/6,0.8850351685665777
+drought,universal_strong,mean rank,6/6,0.982051903953432
+drought,universal_strong,lineage mean,6/6,0.9825369876303662
+drought,universal_strong,mean score,6/6,0.9808391947610963
+drought,universal_strong,median rank,6/6,0.9791414018918263
+drought,universal_strong,top-k votes,6/6,0.9808391947610963
+drought,universal_strong,unanimity,6/6,0.5806451612903226
+drought,highorder_weak,mean rank,4/6,0.26000485083676933
+drought,highorder_weak,lineage mean,4/6,0.20494785350472958
+drought,highorder_weak,mean score,4/6,0.2944457918991026
+drought,highorder_weak,median rank,4/6,0.2638855202522435
+drought,highorder_weak,top-k votes,4/6,0.29687121028377395
+drought,highorder_weak,unanimity,4/6,0.0063060878001455255
+drought,highorder_medium,mean rank,5/6,0.6264855687606112
+drought,highorder_medium,lineage mean,5/6,0.540383216104778
+drought,highorder_medium,mean score,5/6,0.742420567547902
+drought,highorder_medium,median rank,5/6,0.728110599078341
+drought,highorder_medium,top-k votes,5/6,0.7276255154014067
+drought,highorder_medium,unanimity,5/6,0.0019403347077370846
+drought,highorder_strong,mean rank,5/6,0.8467135580887704
+drought,highorder_strong,lineage mean,5/6,0.7640067911714771
+drought,highorder_strong,mean score,5/6,0.9706524375454766
+drought,highorder_strong,median rank,5/6,0.9049235993208828
+drought,highorder_strong,top-k votes,5/6,0.9058937666747514
+drought,highorder_strong,unanimity,5/6,0.003880669415474169
+drought,temporal_weak,mean rank,3/6,0.0009701673538685423
+drought,temporal_weak,lineage mean,3/6,0.00048508367693427115
+drought,temporal_weak,mean score,3/6,0.6078098471986417
+drought,temporal_weak,median rank,3/6,0.0009701673538685423
+drought,temporal_weak,top-k votes,3/6,0.4159592529711375
+drought,temporal_weak,unanimity,3/6,0.0
+drought,temporal_medium,mean rank,3/6,0.001212709192335678
+drought,temporal_medium,lineage mean,3/6,0.0009701673538685423
+drought,temporal_medium,mean score,3/6,0.8256124181421295
+drought,temporal_medium,median rank,3/6,0.0009701673538685423
+drought,temporal_medium,top-k votes,3/6,0.4588891583798205
+drought,temporal_medium,unanimity,3/6,0.0
+drought,temporal_strong,mean rank,3/6,0.001697792869269949
+drought,temporal_strong,lineage mean,3/6,0.00218287654620422
+drought,temporal_strong,mean score,3/6,0.9798690274072277
+drought,temporal_strong,median rank,3/6,0.003638127577007034
+drought,temporal_strong,top-k votes,3/6,0.4613145767644919
+drought,temporal_strong,unanimity,3/6,0.0

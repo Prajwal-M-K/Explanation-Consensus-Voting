@@ -1,0 +1,11 @@
+adni     zoo          base  0.194  0.120  0.035  0.047
+adni     zoo          chk1  0.194  0.146  0.087  0.089
+adni     four-member  base  0.122  0.067  -0.003  0.058
+adni     four-member  chk1  0.122  0.091  0.013  0.053
+sepsis   zoo          base  0.208  0.185  0.152  0.066
+sepsis   zoo          chk1  0.200  0.231  0.162  0.069
+sepsis   four-member  base  0.220  0.193  0.132  -0.031
+sepsis   four-member  chk1  0.212  0.245  0.130  -0.031
+drought  zoo          base  0.336  0.259  0.242  0.237
+drought  zoo          chk1  0.333  0.325  0.299  0.268
+columns: clean, universal weak, medium, strong

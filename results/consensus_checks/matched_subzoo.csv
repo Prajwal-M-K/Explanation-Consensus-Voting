@@ -1,0 +1,1513 @@
+dataset,feature,size,coverage,rule,admitted
+adni,temporal shortcut,3,0.667,mean rank,0.20187793427230047
+adni,temporal shortcut,3,0.667,lineage mean,0.20187793427230047
+adni,temporal shortcut,3,0.667,median rank,0.6964006259780907
+adni,temporal shortcut,3,0.667,top-k votes,0.6776212832550861
+adni,temporal shortcut,3,0.667,mean score,0.729264475743349
+adni,temporal shortcut,3,0.667,unanimity,0.0
+adni,temporal shortcut,3,0.333,mean rank,0.0
+adni,temporal shortcut,3,0.333,lineage mean,0.0
+adni,temporal shortcut,3,0.333,median rank,0.0
+adni,temporal shortcut,3,0.333,top-k votes,0.0
+adni,temporal shortcut,3,0.333,mean score,0.5805946791862285
+adni,temporal shortcut,3,0.333,unanimity,0.0
+adni,temporal shortcut,3,0.333,mean rank,0.0
+adni,temporal shortcut,3,0.333,lineage mean,0.0
+adni,temporal shortcut,3,0.333,median rank,0.0
+adni,temporal shortcut,3,0.333,top-k votes,0.0
+adni,temporal shortcut,3,0.333,mean score,0.5868544600938967
+adni,temporal shortcut,3,0.333,unanimity,0.0
+adni,temporal shortcut,3,0.667,mean rank,0.14397496087636932
+adni,temporal shortcut,3,0.667,lineage mean,0.0
+adni,temporal shortcut,3,0.667,median rank,0.6901408450704225
+adni,temporal shortcut,3,0.667,top-k votes,0.6619718309859155
+adni,temporal shortcut,3,0.667,mean score,0.6964006259780907
+adni,temporal shortcut,3,0.667,unanimity,0.0
+adni,temporal shortcut,3,0.667,mean rank,0.29264475743348983
+adni,temporal shortcut,3,0.667,lineage mean,0.29264475743348983
+adni,temporal shortcut,3,0.667,median rank,0.6979655712050078
+adni,temporal shortcut,3,0.667,top-k votes,0.6651017214397497
+adni,temporal shortcut,3,0.667,mean score,0.7339593114241002
+adni,temporal shortcut,3,0.667,unanimity,0.0
+adni,temporal shortcut,3,0.667,mean rank,0.12363067292644757
+adni,temporal shortcut,3,0.667,lineage mean,0.12363067292644757
+adni,temporal shortcut,3,0.667,median rank,0.6948356807511737
+adni,temporal shortcut,3,0.667,top-k votes,0.647887323943662
+adni,temporal shortcut,3,0.667,mean score,0.7323943661971831
+adni,temporal shortcut,3,0.667,unanimity,0.0
+adni,temporal shortcut,3,1.0,mean rank,0.729264475743349
+adni,temporal shortcut,3,1.0,lineage mean,0.7402190923317684
+adni,temporal shortcut,3,1.0,median rank,0.7323943661971831
+adni,temporal shortcut,3,1.0,top-k votes,0.7323943661971831
+adni,temporal shortcut,3,1.0,mean score,0.7496087636932708
+adni,temporal shortcut,3,1.0,unanimity,0.6791862284820032
+adni,temporal shortcut,3,0.333,mean rank,0.0
+adni,temporal shortcut,3,0.333,lineage mean,0.0
+adni,temporal shortcut,3,0.333,median rank,0.0
+adni,temporal shortcut,3,0.333,top-k votes,0.0
+adni,temporal shortcut,3,0.333,mean score,0.5837245696400626
+adni,temporal shortcut,3,0.333,unanimity,0.0
+adni,temporal shortcut,3,0.667,mean rank,0.24726134585289514
+adni,temporal shortcut,3,0.667,lineage mean,0.0
+adni,temporal shortcut,3,0.667,median rank,0.6917057902973396
+adni,temporal shortcut,3,0.667,top-k votes,0.6604068857589984
+adni,temporal shortcut,3,0.667,mean score,0.6964006259780907
+adni,temporal shortcut,3,0.667,unanimity,0.0
+adni,temporal shortcut,3,0.667,mean rank,0.107981220657277
+adni,temporal shortcut,3,0.667,lineage mean,0.0
+adni,temporal shortcut,3,0.667,median rank,0.6901408450704225
+adni,temporal shortcut,3,0.667,top-k votes,0.6463223787167449
+adni,temporal shortcut,3,0.667,mean score,0.6995305164319249
+adni,temporal shortcut,3,0.667,unanimity,0.0
+adni,temporal shortcut,3,0.333,mean rank,0.0
+adni,temporal shortcut,3,0.333,lineage mean,0.0
+adni,temporal shortcut,3,0.333,median rank,0.0
+adni,temporal shortcut,3,0.333,top-k votes,0.0
+adni,temporal shortcut,3,0.333,mean score,0.6995305164319249
+adni,temporal shortcut,3,0.333,unanimity,0.0
+adni,temporal shortcut,3,0.333,mean rank,0.0
+adni,temporal shortcut,3,0.333,lineage mean,0.0
+adni,temporal shortcut,3,0.333,median rank,0.0
+adni,temporal shortcut,3,0.333,top-k votes,0.0
+adni,temporal shortcut,3,0.333,mean score,0.6979655712050078
+adni,temporal shortcut,3,0.333,unanimity,0.0
+adni,temporal shortcut,3,0.667,mean rank,0.15805946791862285
+adni,temporal shortcut,3,0.667,lineage mean,0.15805946791862285
+adni,temporal shortcut,3,0.667,median rank,0.7120500782472613
+adni,temporal shortcut,3,0.667,top-k votes,0.6870109546165885
+adni,temporal shortcut,3,0.667,mean score,0.729264475743349
+adni,temporal shortcut,3,0.667,unanimity,0.0
+adni,temporal shortcut,3,0.0,mean rank,0.0
+adni,temporal shortcut,3,0.0,lineage mean,0.0
+adni,temporal shortcut,3,0.0,median rank,0.0
+adni,temporal shortcut,3,0.0,top-k votes,0.0
+adni,temporal shortcut,3,0.0,mean score,0.0
+adni,temporal shortcut,3,0.0,unanimity,0.0
+adni,temporal shortcut,3,0.333,mean rank,0.0
+adni,temporal shortcut,3,0.333,lineage mean,0.0
+adni,temporal shortcut,3,0.333,median rank,0.0
+adni,temporal shortcut,3,0.333,top-k votes,0.0
+adni,temporal shortcut,3,0.333,mean score,0.6338028169014085
+adni,temporal shortcut,3,0.333,unanimity,0.0
+adni,temporal shortcut,3,0.333,mean rank,0.0
+adni,temporal shortcut,3,0.333,lineage mean,0.0
+adni,temporal shortcut,3,0.333,median rank,0.0
+adni,temporal shortcut,3,0.333,top-k votes,0.0
+adni,temporal shortcut,3,0.333,mean score,0.6400625978090767
+adni,temporal shortcut,3,0.333,unanimity,0.0
+adni,temporal shortcut,3,0.333,mean rank,0.0
+adni,temporal shortcut,3,0.333,lineage mean,0.0
+adni,temporal shortcut,3,0.333,median rank,0.0
+adni,temporal shortcut,3,0.333,top-k votes,0.0
+adni,temporal shortcut,3,0.333,mean score,0.702660406885759
+adni,temporal shortcut,3,0.333,unanimity,0.0
+adni,temporal shortcut,3,0.667,mean rank,0.27073552425665104
+adni,temporal shortcut,3,0.667,lineage mean,0.27073552425665104
+adni,temporal shortcut,3,0.667,median rank,0.7089201877934272
+adni,temporal shortcut,3,0.667,top-k votes,0.6838810641627543
+adni,temporal shortcut,3,0.667,mean score,0.730829420970266
+adni,temporal shortcut,3,0.667,unanimity,0.0
+adni,temporal shortcut,3,0.667,mean rank,0.09859154929577464
+adni,temporal shortcut,3,0.667,lineage mean,0.09859154929577464
+adni,temporal shortcut,3,0.667,median rank,0.7120500782472613
+adni,temporal shortcut,3,0.667,top-k votes,0.6431924882629108
+adni,temporal shortcut,3,0.667,mean score,0.7323943661971831
+adni,temporal shortcut,3,0.667,unanimity,0.0
+adni,temporal shortcut,3,0.333,mean rank,0.0
+adni,temporal shortcut,3,0.333,lineage mean,0.0
+adni,temporal shortcut,3,0.333,median rank,0.0
+adni,temporal shortcut,3,0.333,top-k votes,0.0
+adni,temporal shortcut,3,0.333,mean score,0.6400625978090767
+adni,temporal shortcut,3,0.333,unanimity,0.0
+adni,temporal shortcut,4,0.5,mean rank,0.0
+adni,temporal shortcut,4,0.5,lineage mean,0.297339593114241
+adni,temporal shortcut,4,0.5,median rank,0.0
+adni,temporal shortcut,4,0.5,top-k votes,0.2190923317683881
+adni,temporal shortcut,4,0.5,mean score,0.7057902973395931
+adni,temporal shortcut,4,0.5,unanimity,0.0
+adni,temporal shortcut,4,0.5,mean rank,0.0
+adni,temporal shortcut,4,0.5,lineage mean,0.0
+adni,temporal shortcut,4,0.5,median rank,0.0
+adni,temporal shortcut,4,0.5,top-k votes,0.24100156494522693
+adni,temporal shortcut,4,0.5,mean score,0.7104851330203443
+adni,temporal shortcut,4,0.5,unanimity,0.0
+adni,temporal shortcut,4,0.75,mean rank,0.6338028169014085
+adni,temporal shortcut,4,0.75,lineage mean,0.2190923317683881
+adni,temporal shortcut,4,0.75,median rank,0.7057902973395931
+adni,temporal shortcut,4,0.75,top-k votes,0.701095461658842
+adni,temporal shortcut,4,0.75,mean score,0.7370892018779343
+adni,temporal shortcut,4,0.75,unanimity,0.0
+adni,temporal shortcut,4,0.25,mean rank,0.0
+adni,temporal shortcut,4,0.25,lineage mean,0.0
+adni,temporal shortcut,4,0.25,median rank,0.0
+adni,temporal shortcut,4,0.25,top-k votes,0.0
+adni,temporal shortcut,4,0.25,mean score,0.5117370892018779
+adni,temporal shortcut,4,0.25,unanimity,0.0
+adni,temporal shortcut,4,0.5,mean rank,0.0
+adni,temporal shortcut,4,0.5,lineage mean,0.0
+adni,temporal shortcut,4,0.5,median rank,0.0
+adni,temporal shortcut,4,0.5,top-k votes,0.19874804381846636
+adni,temporal shortcut,4,0.5,mean score,0.6776212832550861
+adni,temporal shortcut,4,0.5,unanimity,0.0
+adni,temporal shortcut,4,0.5,mean rank,0.0
+adni,temporal shortcut,4,0.5,lineage mean,0.0
+adni,temporal shortcut,4,0.5,median rank,0.0
+adni,temporal shortcut,4,0.5,top-k votes,0.27386541471048514
+adni,temporal shortcut,4,0.5,mean score,0.6776212832550861
+adni,temporal shortcut,4,0.5,unanimity,0.0
+adni,temporal shortcut,4,0.5,mean rank,0.0
+adni,temporal shortcut,4,0.5,lineage mean,0.0
+adni,temporal shortcut,4,0.5,median rank,0.0
+adni,temporal shortcut,4,0.5,top-k votes,0.23943661971830985
+adni,temporal shortcut,4,0.5,mean score,0.7104851330203443
+adni,temporal shortcut,4,0.5,unanimity,0.0
+adni,temporal shortcut,4,0.75,mean rank,0.6525821596244131
+adni,temporal shortcut,4,0.75,lineage mean,0.3192488262910798
+adni,temporal shortcut,4,0.75,median rank,0.7120500782472613
+adni,temporal shortcut,4,0.75,top-k votes,0.701095461658842
+adni,temporal shortcut,4,0.75,mean score,0.7386541471048513
+adni,temporal shortcut,4,0.75,unanimity,0.0
+adni,temporal shortcut,4,0.75,mean rank,0.6103286384976526
+adni,temporal shortcut,4,0.75,lineage mean,0.14084507042253522
+adni,temporal shortcut,4,0.75,median rank,0.7089201877934272
+adni,temporal shortcut,4,0.75,top-k votes,0.702660406885759
+adni,temporal shortcut,4,0.75,mean score,0.7386541471048513
+adni,temporal shortcut,4,0.75,unanimity,0.0
+adni,temporal shortcut,4,0.5,mean rank,0.0
+adni,temporal shortcut,4,0.5,lineage mean,0.0
+adni,temporal shortcut,4,0.5,median rank,0.0
+adni,temporal shortcut,4,0.5,top-k votes,0.26134585289514867
+adni,temporal shortcut,4,0.5,mean score,0.6776212832550861
+adni,temporal shortcut,4,0.5,unanimity,0.0
+adni,temporal shortcut,4,0.25,mean rank,0.0
+adni,temporal shortcut,4,0.25,lineage mean,0.0
+adni,temporal shortcut,4,0.25,median rank,0.0
+adni,temporal shortcut,4,0.25,top-k votes,0.0
+adni,temporal shortcut,4,0.25,mean score,0.672926447574335
+adni,temporal shortcut,4,0.25,unanimity,0.0
+adni,temporal shortcut,4,0.5,mean rank,0.0
+adni,temporal shortcut,4,0.5,lineage mean,0.2378716744913928
+adni,temporal shortcut,4,0.5,median rank,0.0
+adni,temporal shortcut,4,0.5,top-k votes,0.2378716744913928
+adni,temporal shortcut,4,0.5,mean score,0.7057902973395931
+adni,temporal shortcut,4,0.5,unanimity,0.0
+adni,temporal shortcut,4,0.5,mean rank,0.0
+adni,temporal shortcut,4,0.5,lineage mean,0.0
+adni,temporal shortcut,4,0.5,median rank,0.0
+adni,temporal shortcut,4,0.5,top-k votes,0.2347417840375587
+adni,temporal shortcut,4,0.5,mean score,0.7073552425665102
+adni,temporal shortcut,4,0.5,unanimity,0.0
+adni,temporal shortcut,4,0.25,mean rank,0.0
+adni,temporal shortcut,4,0.25,lineage mean,0.0
+adni,temporal shortcut,4,0.25,median rank,0.0
+adni,temporal shortcut,4,0.25,top-k votes,0.0
+adni,temporal shortcut,4,0.25,mean score,0.5915492957746479
+adni,temporal shortcut,4,0.25,unanimity,0.0
+adni,temporal shortcut,4,0.5,mean rank,0.0
+adni,temporal shortcut,4,0.5,lineage mean,0.0
+adni,temporal shortcut,4,0.5,median rank,0.0
+adni,temporal shortcut,4,0.5,top-k votes,0.24256651017214398
+adni,temporal shortcut,4,0.5,mean score,0.7151799687010955
+adni,temporal shortcut,4,0.5,unanimity,0.0
+adni,temporal shortcut,5,0.4,mean rank,0.0
+adni,temporal shortcut,5,0.4,lineage mean,0.0
+adni,temporal shortcut,5,0.4,median rank,0.0
+adni,temporal shortcut,5,0.4,top-k votes,0.023474178403755867
+adni,temporal shortcut,5,0.4,mean score,0.6932707355242567
+adni,temporal shortcut,5,0.4,unanimity,0.0
+adni,temporal shortcut,5,0.6,mean rank,0.017214397496087636
+adni,temporal shortcut,5,0.6,lineage mean,0.27856025039123633
+adni,temporal shortcut,5,0.6,median rank,0.6854460093896714
+adni,temporal shortcut,5,0.6,top-k votes,0.6588419405320813
+adni,temporal shortcut,5,0.6,mean score,0.7151799687010955
+adni,temporal shortcut,5,0.6,unanimity,0.0
+adni,temporal shortcut,5,0.6,mean rank,0.006259780907668232
+adni,temporal shortcut,5,0.6,lineage mean,0.0
+adni,temporal shortcut,5,0.6,median rank,0.6854460093896714
+adni,temporal shortcut,5,0.6,top-k votes,0.651017214397496
+adni,temporal shortcut,5,0.6,mean score,0.7230046948356808
+adni,temporal shortcut,5,0.6,unanimity,0.0
+adni,temporal shortcut,5,0.4,mean rank,0.0
+adni,temporal shortcut,5,0.4,lineage mean,0.0
+adni,temporal shortcut,5,0.4,median rank,0.0
+adni,temporal shortcut,5,0.4,top-k votes,0.023474178403755867
+adni,temporal shortcut,5,0.4,mean score,0.6557120500782473
+adni,temporal shortcut,5,0.4,unanimity,0.0
+adni,temporal shortcut,5,0.6,mean rank,0.009389671361502348
+adni,temporal shortcut,5,0.6,lineage mean,0.0
+adni,temporal shortcut,5,0.6,median rank,0.6807511737089202
+adni,temporal shortcut,5,0.6,top-k votes,0.651017214397496
+adni,temporal shortcut,5,0.6,mean score,0.7198748043818466
+adni,temporal shortcut,5,0.6,unanimity,0.0
+adni,temporal shortcut,5,0.4,mean rank,0.0
+adni,temporal shortcut,5,0.4,lineage mean,0.0
+adni,temporal shortcut,5,0.4,median rank,0.0
+adni,temporal shortcut,5,0.4,top-k votes,0.023474178403755867
+adni,temporal shortcut,5,0.4,mean score,0.6932707355242567
+adni,temporal shortcut,5,0.4,unanimity,0.0
+adni,temporal shortcut,6,0.5,mean rank,0.0
+adni,temporal shortcut,6,0.5,lineage mean,0.0
+adni,temporal shortcut,6,0.5,median rank,0.0
+adni,temporal shortcut,6,0.5,top-k votes,0.48200312989045385
+adni,temporal shortcut,6,0.5,mean score,0.701095461658842
+adni,temporal shortcut,6,0.5,unanimity,0.0
+adni,gap driver,3,0.667,mean rank,0.14084507042253522
+adni,gap driver,3,0.667,lineage mean,0.14084507042253522
+adni,gap driver,3,0.667,median rank,0.6322378716744914
+adni,gap driver,3,0.667,top-k votes,0.6071987480438185
+adni,gap driver,3,0.667,mean score,0.6901408450704225
+adni,gap driver,3,0.667,unanimity,0.0
+adni,gap driver,3,0.333,mean rank,0.0
+adni,gap driver,3,0.333,lineage mean,0.0
+adni,gap driver,3,0.333,median rank,0.0
+adni,gap driver,3,0.333,top-k votes,0.0
+adni,gap driver,3,0.333,mean score,0.37245696400625977
+adni,gap driver,3,0.333,unanimity,0.0
+adni,gap driver,3,0.333,mean rank,0.0
+adni,gap driver,3,0.333,lineage mean,0.0
+adni,gap driver,3,0.333,median rank,0.0
+adni,gap driver,3,0.333,top-k votes,0.0
+adni,gap driver,3,0.333,mean score,0.38028169014084506
+adni,gap driver,3,0.333,unanimity,0.0
+adni,gap driver,3,0.667,mean rank,0.107981220657277
+adni,gap driver,3,0.667,lineage mean,0.0
+adni,gap driver,3,0.667,median rank,0.6353677621283255
+adni,gap driver,3,0.667,top-k votes,0.593114241001565
+adni,gap driver,3,0.667,mean score,0.622848200312989
+adni,gap driver,3,0.667,unanimity,0.0
+adni,gap driver,3,0.667,mean rank,0.3411580594679186
+adni,gap driver,3,0.667,lineage mean,0.3411580594679186
+adni,gap driver,3,0.667,median rank,0.6447574334898278
+adni,gap driver,3,0.667,top-k votes,0.621283255086072
+adni,gap driver,3,0.667,mean score,0.6964006259780907
+adni,gap driver,3,0.667,unanimity,0.0
+adni,gap driver,3,0.667,mean rank,0.10172143974960876
+adni,gap driver,3,0.667,lineage mean,0.10172143974960876
+adni,gap driver,3,0.667,median rank,0.6306729264475743
+adni,gap driver,3,0.667,top-k votes,0.5696400625978091
+adni,gap driver,3,0.667,mean score,0.6979655712050078
+adni,gap driver,3,0.667,unanimity,0.0
+adni,gap driver,3,1.0,mean rank,0.6964006259780907
+adni,gap driver,3,1.0,lineage mean,0.7089201877934272
+adni,gap driver,3,1.0,median rank,0.6979655712050078
+adni,gap driver,3,1.0,top-k votes,0.6979655712050078
+adni,gap driver,3,1.0,mean score,0.7230046948356808
+adni,gap driver,3,1.0,unanimity,0.622848200312989
+adni,gap driver,3,0.333,mean rank,0.0
+adni,gap driver,3,0.333,lineage mean,0.0
+adni,gap driver,3,0.333,median rank,0.0
+adni,gap driver,3,0.333,top-k votes,0.0
+adni,gap driver,3,0.333,mean score,0.3677621283255086
+adni,gap driver,3,0.333,unanimity,0.0
+adni,gap driver,3,0.667,mean rank,0.29107981220657275
+adni,gap driver,3,0.667,lineage mean,0.0
+adni,gap driver,3,0.667,median rank,0.6306729264475743
+adni,gap driver,3,0.667,top-k votes,0.6025039123630673
+adni,gap driver,3,0.667,mean score,0.6181533646322379
+adni,gap driver,3,0.667,unanimity,0.0
+adni,gap driver,3,0.667,mean rank,0.06729264475743349
+adni,gap driver,3,0.667,lineage mean,0.0
+adni,gap driver,3,0.667,median rank,0.6338028169014085
+adni,gap driver,3,0.667,top-k votes,0.5758998435054773
+adni,gap driver,3,0.667,mean score,0.6197183098591549
+adni,gap driver,3,0.667,unanimity,0.0
+adni,gap driver,3,0.333,mean rank,0.0
+adni,gap driver,3,0.333,lineage mean,0.0
+adni,gap driver,3,0.333,median rank,0.0
+adni,gap driver,3,0.333,top-k votes,0.0
+adni,gap driver,3,0.333,mean score,0.6322378716744914
+adni,gap driver,3,0.333,unanimity,0.0
+adni,gap driver,3,0.333,mean rank,0.0
+adni,gap driver,3,0.333,lineage mean,0.0
+adni,gap driver,3,0.333,median rank,0.0
+adni,gap driver,3,0.333,top-k votes,0.0
+adni,gap driver,3,0.333,mean score,0.6244131455399061
+adni,gap driver,3,0.333,unanimity,0.0
+adni,gap driver,3,0.667,mean rank,0.10954616588419405
+adni,gap driver,3,0.667,lineage mean,0.10954616588419405
+adni,gap driver,3,0.667,median rank,0.6791862284820032
+adni,gap driver,3,0.667,top-k votes,0.6353677621283255
+adni,gap driver,3,0.667,mean score,0.701095461658842
+adni,gap driver,3,0.667,unanimity,0.0
+adni,gap driver,3,0.0,mean rank,0.0
+adni,gap driver,3,0.0,lineage mean,0.0
+adni,gap driver,3,0.0,median rank,0.0
+adni,gap driver,3,0.0,top-k votes,0.0
+adni,gap driver,3,0.0,mean score,0.0
+adni,gap driver,3,0.0,unanimity,0.0
+adni,gap driver,3,0.333,mean rank,0.0
+adni,gap driver,3,0.333,lineage mean,0.0
+adni,gap driver,3,0.333,median rank,0.0
+adni,gap driver,3,0.333,top-k votes,0.0
+adni,gap driver,3,0.333,mean score,0.4381846635367762
+adni,gap driver,3,0.333,unanimity,0.0
+adni,gap driver,3,0.333,mean rank,0.0
+adni,gap driver,3,0.333,lineage mean,0.0
+adni,gap driver,3,0.333,median rank,0.0
+adni,gap driver,3,0.333,top-k votes,0.0
+adni,gap driver,3,0.333,mean score,0.45539906103286387
+adni,gap driver,3,0.333,unanimity,0.0
+adni,gap driver,3,0.333,mean rank,0.0
+adni,gap driver,3,0.333,lineage mean,0.0
+adni,gap driver,3,0.333,median rank,0.0
+adni,gap driver,3,0.333,top-k votes,0.0
+adni,gap driver,3,0.333,mean score,0.6275430359937402
+adni,gap driver,3,0.333,unanimity,0.0
+adni,gap driver,3,0.667,mean rank,0.3348982785602504
+adni,gap driver,3,0.667,lineage mean,0.3348982785602504
+adni,gap driver,3,0.667,median rank,0.6791862284820032
+adni,gap driver,3,0.667,top-k votes,0.6525821596244131
+adni,gap driver,3,0.667,mean score,0.7089201877934272
+adni,gap driver,3,0.667,unanimity,0.0
+adni,gap driver,3,0.667,mean rank,0.09233176838810642
+adni,gap driver,3,0.667,lineage mean,0.09233176838810642
+adni,gap driver,3,0.667,median rank,0.6838810641627543
+adni,gap driver,3,0.667,top-k votes,0.6275430359937402
+adni,gap driver,3,0.667,mean score,0.7073552425665102
+adni,gap driver,3,0.667,unanimity,0.0
+adni,gap driver,3,0.333,mean rank,0.0
+adni,gap driver,3,0.333,lineage mean,0.0
+adni,gap driver,3,0.333,median rank,0.0
+adni,gap driver,3,0.333,top-k votes,0.0
+adni,gap driver,3,0.333,mean score,0.4444444444444444
+adni,gap driver,3,0.333,unanimity,0.0
+adni,gap driver,4,0.5,mean rank,0.0
+adni,gap driver,4,0.5,lineage mean,0.2597809076682316
+adni,gap driver,4,0.5,median rank,0.0
+adni,gap driver,4,0.5,top-k votes,0.15492957746478872
+adni,gap driver,4,0.5,mean score,0.6588419405320813
+adni,gap driver,4,0.5,unanimity,0.0
+adni,gap driver,4,0.5,mean rank,0.0
+adni,gap driver,4,0.5,lineage mean,0.0
+adni,gap driver,4,0.5,median rank,0.0
+adni,gap driver,4,0.5,top-k votes,0.21283255086071987
+adni,gap driver,4,0.5,mean score,0.6557120500782473
+adni,gap driver,4,0.5,unanimity,0.0
+adni,gap driver,4,0.75,mean rank,0.5414710485133021
+adni,gap driver,4,0.75,lineage mean,0.1486697965571205
+adni,gap driver,4,0.75,median rank,0.6604068857589984
+adni,gap driver,4,0.75,top-k votes,0.6619718309859155
+adni,gap driver,4,0.75,mean score,0.6995305164319249
+adni,gap driver,4,0.75,unanimity,0.0
+adni,gap driver,4,0.25,mean rank,0.0
+adni,gap driver,4,0.25,lineage mean,0.0
+adni,gap driver,4,0.25,median rank,0.0
+adni,gap driver,4,0.25,top-k votes,0.0
+adni,gap driver,4,0.25,mean score,0.25508607198748046
+adni,gap driver,4,0.25,unanimity,0.0
+adni,gap driver,4,0.5,mean rank,0.0
+adni,gap driver,4,0.5,lineage mean,0.0
+adni,gap driver,4,0.5,median rank,0.0
+adni,gap driver,4,0.5,top-k votes,0.13145539906103287
+adni,gap driver,4,0.5,mean score,0.5571205007824727
+adni,gap driver,4,0.5,unanimity,0.0
+adni,gap driver,4,0.5,mean rank,0.0
+adni,gap driver,4,0.5,lineage mean,0.0
+adni,gap driver,4,0.5,median rank,0.0
+adni,gap driver,4,0.5,top-k votes,0.2190923317683881
+adni,gap driver,4,0.5,mean score,0.5618153364632238
+adni,gap driver,4,0.5,unanimity,0.0
+adni,gap driver,4,0.5,mean rank,0.0
+adni,gap driver,4,0.5,lineage mean,0.0
+adni,gap driver,4,0.5,median rank,0.0
+adni,gap driver,4,0.5,top-k votes,0.2644757433489828
+adni,gap driver,4,0.5,mean score,0.6651017214397497
+adni,gap driver,4,0.5,unanimity,0.0
+adni,gap driver,4,0.75,mean rank,0.6025039123630673
+adni,gap driver,4,0.75,lineage mean,0.38497652582159625
+adni,gap driver,4,0.75,median rank,0.6651017214397497
+adni,gap driver,4,0.75,top-k votes,0.6635367762128326
+adni,gap driver,4,0.75,mean score,0.6979655712050078
+adni,gap driver,4,0.75,unanimity,0.0
+adni,gap driver,4,0.75,mean rank,0.5179968701095462
+adni,gap driver,4,0.75,lineage mean,0.13145539906103287
+adni,gap driver,4,0.75,median rank,0.6541471048513302
+adni,gap driver,4,0.75,top-k votes,0.6588419405320813
+adni,gap driver,4,0.75,mean score,0.702660406885759
+adni,gap driver,4,0.75,unanimity,0.0
+adni,gap driver,4,0.5,mean rank,0.0
+adni,gap driver,4,0.5,lineage mean,0.0
+adni,gap driver,4,0.5,median rank,0.0
+adni,gap driver,4,0.5,top-k votes,0.23943661971830985
+adni,gap driver,4,0.5,mean score,0.568075117370892
+adni,gap driver,4,0.5,unanimity,0.0
+adni,gap driver,4,0.25,mean rank,0.0
+adni,gap driver,4,0.25,lineage mean,0.0
+adni,gap driver,4,0.25,median rank,0.0
+adni,gap driver,4,0.25,top-k votes,0.0
+adni,gap driver,4,0.25,mean score,0.5571205007824727
+adni,gap driver,4,0.25,unanimity,0.0
+adni,gap driver,4,0.5,mean rank,0.0
+adni,gap driver,4,0.5,lineage mean,0.2535211267605634
+adni,gap driver,4,0.5,median rank,0.0
+adni,gap driver,4,0.5,top-k votes,0.17214397496087636
+adni,gap driver,4,0.5,mean score,0.6604068857589984
+adni,gap driver,4,0.5,unanimity,0.0
+adni,gap driver,4,0.5,mean rank,0.0
+adni,gap driver,4,0.5,lineage mean,0.0
+adni,gap driver,4,0.5,median rank,0.0
+adni,gap driver,4,0.5,top-k votes,0.20970266040688576
+adni,gap driver,4,0.5,mean score,0.6666666666666666
+adni,gap driver,4,0.5,unanimity,0.0
+adni,gap driver,4,0.25,mean rank,0.0
+adni,gap driver,4,0.25,lineage mean,0.0
+adni,gap driver,4,0.25,median rank,0.0
+adni,gap driver,4,0.25,top-k votes,0.0
+adni,gap driver,4,0.25,mean score,0.3458528951486698
+adni,gap driver,4,0.25,unanimity,0.0
+adni,gap driver,4,0.5,mean rank,0.0
+adni,gap driver,4,0.5,lineage mean,0.0
+adni,gap driver,4,0.5,median rank,0.0
+adni,gap driver,4,0.5,top-k votes,0.3004694835680751
+adni,gap driver,4,0.5,mean score,0.6682316118935837
+adni,gap driver,4,0.5,unanimity,0.0
+adni,gap driver,5,0.4,mean rank,0.0
+adni,gap driver,5,0.4,lineage mean,0.0
+adni,gap driver,5,0.4,median rank,0.0
+adni,gap driver,5,0.4,top-k votes,0.01564945226917058
+adni,gap driver,5,0.4,mean score,0.6118935837245696
+adni,gap driver,5,0.4,unanimity,0.0
+adni,gap driver,5,0.6,mean rank,0.03129890453834116
+adni,gap driver,5,0.6,lineage mean,0.28325508607198746
+adni,gap driver,5,0.6,median rank,0.6353677621283255
+adni,gap driver,5,0.6,top-k votes,0.596244131455399
+adni,gap driver,5,0.6,mean score,0.676056338028169
+adni,gap driver,5,0.6,unanimity,0.0
+adni,gap driver,5,0.6,mean rank,0.001564945226917058
+adni,gap driver,5,0.6,lineage mean,0.0
+adni,gap driver,5,0.6,median rank,0.6275430359937402
+adni,gap driver,5,0.6,top-k votes,0.5884194053208138
+adni,gap driver,5,0.6,mean score,0.6697965571205008
+adni,gap driver,5,0.6,unanimity,0.0
+adni,gap driver,5,0.4,mean rank,0.0
+adni,gap driver,5,0.4,lineage mean,0.0
+adni,gap driver,5,0.4,median rank,0.0
+adni,gap driver,5,0.4,top-k votes,0.009389671361502348
+adni,gap driver,5,0.4,mean score,0.5023474178403756
+adni,gap driver,5,0.4,unanimity,0.0
+adni,gap driver,5,0.6,mean rank,0.03286384976525822
+adni,gap driver,5,0.6,lineage mean,0.0
+adni,gap driver,5,0.6,median rank,0.6322378716744914
+adni,gap driver,5,0.6,top-k votes,0.5993740219092332
+adni,gap driver,5,0.6,mean score,0.676056338028169
+adni,gap driver,5,0.6,unanimity,0.0
+adni,gap driver,5,0.4,mean rank,0.0
+adni,gap driver,5,0.4,lineage mean,0.0
+adni,gap driver,5,0.4,median rank,0.0
+adni,gap driver,5,0.4,top-k votes,0.01564945226917058
+adni,gap driver,5,0.4,mean score,0.6197183098591549
+adni,gap driver,5,0.4,unanimity,0.0
+adni,gap driver,6,0.5,mean rank,0.0
+adni,gap driver,6,0.5,lineage mean,0.0
+adni,gap driver,6,0.5,median rank,0.0
+adni,gap driver,6,0.5,top-k votes,0.41471048513302033
+adni,gap driver,6,0.5,mean score,0.6447574334898278
+adni,gap driver,6,0.5,unanimity,0.0
+sepsis,temporal shortcut,3,0.667,mean rank,0.5953281423804226
+sepsis,temporal shortcut,3,0.667,lineage mean,0.5953281423804226
+sepsis,temporal shortcut,3,0.667,median rank,0.9252502780867631
+sepsis,temporal shortcut,3,0.667,top-k votes,0.8745272525027808
+sepsis,temporal shortcut,3,0.667,mean score,0.9058954393770856
+sepsis,temporal shortcut,3,0.667,unanimity,0.0
+sepsis,temporal shortcut,3,0.333,mean rank,0.0
+sepsis,temporal shortcut,3,0.333,lineage mean,0.0004449388209121246
+sepsis,temporal shortcut,3,0.333,median rank,0.0
+sepsis,temporal shortcut,3,0.333,top-k votes,0.0
+sepsis,temporal shortcut,3,0.333,mean score,0.7399332591768631
+sepsis,temporal shortcut,3,0.333,unanimity,0.0
+sepsis,temporal shortcut,3,0.333,mean rank,0.0
+sepsis,temporal shortcut,3,0.333,lineage mean,0.0
+sepsis,temporal shortcut,3,0.333,median rank,0.0
+sepsis,temporal shortcut,3,0.333,top-k votes,0.0
+sepsis,temporal shortcut,3,0.333,mean score,0.7325917686318131
+sepsis,temporal shortcut,3,0.333,unanimity,0.0
+sepsis,temporal shortcut,3,0.667,mean rank,0.5639599555061179
+sepsis,temporal shortcut,3,0.667,lineage mean,0.0002224694104560623
+sepsis,temporal shortcut,3,0.667,median rank,0.9230255839822025
+sepsis,temporal shortcut,3,0.667,top-k votes,0.8589543937708565
+sepsis,temporal shortcut,3,0.667,mean score,0.9052280311457175
+sepsis,temporal shortcut,3,0.667,unanimity,0.0
+sepsis,temporal shortcut,3,0.667,mean rank,0.6349276974416018
+sepsis,temporal shortcut,3,0.667,lineage mean,0.6349276974416018
+sepsis,temporal shortcut,3,0.667,median rank,0.9254727474972191
+sepsis,temporal shortcut,3,0.667,top-k votes,0.8738598442714127
+sepsis,temporal shortcut,3,0.667,mean score,0.9147942157953282
+sepsis,temporal shortcut,3,0.667,unanimity,0.0
+sepsis,temporal shortcut,3,0.667,mean rank,0.46540600667408233
+sepsis,temporal shortcut,3,0.667,lineage mean,0.46540600667408233
+sepsis,temporal shortcut,3,0.667,median rank,0.9203559510567297
+sepsis,temporal shortcut,3,0.667,top-k votes,0.8253615127919911
+sepsis,temporal shortcut,3,0.667,mean score,0.9085650723025585
+sepsis,temporal shortcut,3,0.667,unanimity,0.0
+sepsis,temporal shortcut,3,1.0,mean rank,0.9497219132369299
+sepsis,temporal shortcut,3,1.0,lineage mean,0.949944382647386
+sepsis,temporal shortcut,3,1.0,median rank,0.9430478309232481
+sepsis,temporal shortcut,3,1.0,top-k votes,0.9459399332591769
+sepsis,temporal shortcut,3,1.0,mean score,0.9443826473859844
+sepsis,temporal shortcut,3,1.0,unanimity,0.9219132369299221
+sepsis,temporal shortcut,3,0.333,mean rank,0.0
+sepsis,temporal shortcut,3,0.333,lineage mean,0.0
+sepsis,temporal shortcut,3,0.333,median rank,0.0
+sepsis,temporal shortcut,3,0.333,top-k votes,0.0
+sepsis,temporal shortcut,3,0.333,mean score,0.7677419354838709
+sepsis,temporal shortcut,3,0.333,unanimity,0.0
+sepsis,temporal shortcut,3,0.667,mean rank,0.6967741935483871
+sepsis,temporal shortcut,3,0.667,lineage mean,0.0006674082313681868
+sepsis,temporal shortcut,3,0.667,median rank,0.9254727474972191
+sepsis,temporal shortcut,3,0.667,top-k votes,0.8976640711902113
+sepsis,temporal shortcut,3,0.667,mean score,0.9136818687430478
+sepsis,temporal shortcut,3,0.667,unanimity,0.0
+sepsis,temporal shortcut,3,0.667,mean rank,0.5488320355951056
+sepsis,temporal shortcut,3,0.667,lineage mean,0.0
+sepsis,temporal shortcut,3,0.667,median rank,0.9221357063403782
+sepsis,temporal shortcut,3,0.667,top-k votes,0.8424916573971079
+sepsis,temporal shortcut,3,0.667,mean score,0.9083426028921023
+sepsis,temporal shortcut,3,0.667,unanimity,0.0
+sepsis,temporal shortcut,3,0.333,mean rank,0.0
+sepsis,temporal shortcut,3,0.333,lineage mean,0.0004449388209121246
+sepsis,temporal shortcut,3,0.333,median rank,0.0
+sepsis,temporal shortcut,3,0.333,top-k votes,0.0
+sepsis,temporal shortcut,3,0.333,mean score,0.8253615127919911
+sepsis,temporal shortcut,3,0.333,unanimity,0.0
+sepsis,temporal shortcut,3,0.333,mean rank,0.0
+sepsis,temporal shortcut,3,0.333,lineage mean,0.0
+sepsis,temporal shortcut,3,0.333,median rank,0.0
+sepsis,temporal shortcut,3,0.333,top-k votes,0.0
+sepsis,temporal shortcut,3,0.333,mean score,0.824916573971079
+sepsis,temporal shortcut,3,0.333,unanimity,0.0
+sepsis,temporal shortcut,3,0.667,mean rank,0.63559510567297
+sepsis,temporal shortcut,3,0.667,lineage mean,0.63559510567297
+sepsis,temporal shortcut,3,0.667,median rank,0.9468298109010012
+sepsis,temporal shortcut,3,0.667,top-k votes,0.9050055617352614
+sepsis,temporal shortcut,3,0.667,mean score,0.9243604004449388
+sepsis,temporal shortcut,3,0.667,unanimity,0.0
+sepsis,temporal shortcut,3,0.0,mean rank,0.0
+sepsis,temporal shortcut,3,0.0,lineage mean,0.0
+sepsis,temporal shortcut,3,0.0,median rank,0.0
+sepsis,temporal shortcut,3,0.0,top-k votes,0.0
+sepsis,temporal shortcut,3,0.0,mean score,0.0
+sepsis,temporal shortcut,3,0.0,unanimity,0.0
+sepsis,temporal shortcut,3,0.333,mean rank,0.0
+sepsis,temporal shortcut,3,0.333,lineage mean,0.0011123470522803114
+sepsis,temporal shortcut,3,0.333,median rank,0.0
+sepsis,temporal shortcut,3,0.333,top-k votes,0.0
+sepsis,temporal shortcut,3,0.333,mean score,0.8175750834260289
+sepsis,temporal shortcut,3,0.333,unanimity,0.0
+sepsis,temporal shortcut,3,0.333,mean rank,0.0
+sepsis,temporal shortcut,3,0.333,lineage mean,0.0
+sepsis,temporal shortcut,3,0.333,median rank,0.0
+sepsis,temporal shortcut,3,0.333,top-k votes,0.0
+sepsis,temporal shortcut,3,0.333,mean score,0.8153503893214683
+sepsis,temporal shortcut,3,0.333,unanimity,0.0
+sepsis,temporal shortcut,3,0.333,mean rank,0.0
+sepsis,temporal shortcut,3,0.333,lineage mean,0.0
+sepsis,temporal shortcut,3,0.333,median rank,0.0
+sepsis,temporal shortcut,3,0.333,top-k votes,0.0
+sepsis,temporal shortcut,3,0.333,mean score,0.839377085650723
+sepsis,temporal shortcut,3,0.333,unanimity,0.0
+sepsis,temporal shortcut,3,0.667,mean rank,0.7330367074527252
+sepsis,temporal shortcut,3,0.667,lineage mean,0.7330367074527252
+sepsis,temporal shortcut,3,0.667,median rank,0.946384872080089
+sepsis,temporal shortcut,3,0.667,top-k votes,0.9141268075639599
+sepsis,temporal shortcut,3,0.667,mean score,0.9312569521690768
+sepsis,temporal shortcut,3,0.667,unanimity,0.0
+sepsis,temporal shortcut,3,0.667,mean rank,0.5988876529477197
+sepsis,temporal shortcut,3,0.667,lineage mean,0.5988876529477197
+sepsis,temporal shortcut,3,0.667,median rank,0.9421579532814238
+sepsis,temporal shortcut,3,0.667,top-k votes,0.8774193548387097
+sepsis,temporal shortcut,3,0.667,mean score,0.9296996662958843
+sepsis,temporal shortcut,3,0.667,unanimity,0.0
+sepsis,temporal shortcut,3,0.333,mean rank,0.0
+sepsis,temporal shortcut,3,0.333,lineage mean,0.0
+sepsis,temporal shortcut,3,0.333,median rank,0.0
+sepsis,temporal shortcut,3,0.333,top-k votes,0.0
+sepsis,temporal shortcut,3,0.333,mean score,0.8400444938820912
+sepsis,temporal shortcut,3,0.333,unanimity,0.0
+sepsis,temporal shortcut,4,0.5,mean rank,0.0002224694104560623
+sepsis,temporal shortcut,4,0.5,lineage mean,0.6304783092324805
+sepsis,temporal shortcut,4,0.5,median rank,0.0004449388209121246
+sepsis,temporal shortcut,4,0.5,top-k votes,0.24404894327030033
+sepsis,temporal shortcut,4,0.5,mean score,0.8796440489432703
+sepsis,temporal shortcut,4,0.5,unanimity,0.0
+sepsis,temporal shortcut,4,0.5,mean rank,0.0
+sepsis,temporal shortcut,4,0.5,lineage mean,0.0
+sepsis,temporal shortcut,4,0.5,median rank,0.0002224694104560623
+sepsis,temporal shortcut,4,0.5,top-k votes,0.257174638487208
+sepsis,temporal shortcut,4,0.5,mean score,0.8736373748609566
+sepsis,temporal shortcut,4,0.5,unanimity,0.0
+sepsis,temporal shortcut,4,0.75,mean rank,0.885650723025584
+sepsis,temporal shortcut,4,0.75,lineage mean,0.6420467185761958
+sepsis,temporal shortcut,4,0.75,median rank,0.9397107897664071
+sepsis,temporal shortcut,4,0.75,top-k votes,0.9279199110122358
+sepsis,temporal shortcut,4,0.75,mean score,0.9236929922135706
+sepsis,temporal shortcut,4,0.75,unanimity,0.0
+sepsis,temporal shortcut,4,0.25,mean rank,0.0
+sepsis,temporal shortcut,4,0.25,lineage mean,0.0
+sepsis,temporal shortcut,4,0.25,median rank,0.0
+sepsis,temporal shortcut,4,0.25,top-k votes,0.0
+sepsis,temporal shortcut,4,0.25,mean score,0.6391546162402669
+sepsis,temporal shortcut,4,0.25,unanimity,0.0
+sepsis,temporal shortcut,4,0.5,mean rank,0.0006674082313681868
+sepsis,temporal shortcut,4,0.5,lineage mean,0.0006674082313681868
+sepsis,temporal shortcut,4,0.5,median rank,0.0011123470522803114
+sepsis,temporal shortcut,4,0.5,top-k votes,0.2865406006674082
+sepsis,temporal shortcut,4,0.5,mean score,0.8740823136818687
+sepsis,temporal shortcut,4,0.5,unanimity,0.0
+sepsis,temporal shortcut,4,0.5,mean rank,0.0006674082313681868
+sepsis,temporal shortcut,4,0.5,lineage mean,0.0
+sepsis,temporal shortcut,4,0.5,median rank,0.0004449388209121246
+sepsis,temporal shortcut,4,0.5,top-k votes,0.28231368186874306
+sepsis,temporal shortcut,4,0.5,mean score,0.8727474972191324
+sepsis,temporal shortcut,4,0.5,unanimity,0.0
+sepsis,temporal shortcut,4,0.5,mean rank,0.0002224694104560623
+sepsis,temporal shortcut,4,0.5,lineage mean,0.0002224694104560623
+sepsis,temporal shortcut,4,0.5,median rank,0.0004449388209121246
+sepsis,temporal shortcut,4,0.5,top-k votes,0.21090100111234705
+sepsis,temporal shortcut,4,0.5,mean score,0.8791991101223582
+sepsis,temporal shortcut,4,0.5,unanimity,0.0
+sepsis,temporal shortcut,4,0.75,mean rank,0.8992213570634038
+sepsis,temporal shortcut,4,0.75,lineage mean,0.7021134593993326
+sepsis,temporal shortcut,4,0.75,median rank,0.939265850945495
+sepsis,temporal shortcut,4,0.75,top-k votes,0.9308120133481647
+sepsis,temporal shortcut,4,0.75,mean score,0.9299221357063404
+sepsis,temporal shortcut,4,0.75,unanimity,0.0
+sepsis,temporal shortcut,4,0.75,mean rank,0.8872080088987764
+sepsis,temporal shortcut,4,0.75,lineage mean,0.5655172413793104
+sepsis,temporal shortcut,4,0.75,median rank,0.9348164627363738
+sepsis,temporal shortcut,4,0.75,top-k votes,0.9272525027808677
+sepsis,temporal shortcut,4,0.75,mean score,0.9261401557285873
+sepsis,temporal shortcut,4,0.75,unanimity,0.0
+sepsis,temporal shortcut,4,0.5,mean rank,0.0008898776418242492
+sepsis,temporal shortcut,4,0.5,lineage mean,0.0
+sepsis,temporal shortcut,4,0.5,median rank,0.0008898776418242492
+sepsis,temporal shortcut,4,0.5,top-k votes,0.274972191323693
+sepsis,temporal shortcut,4,0.5,mean score,0.8791991101223582
+sepsis,temporal shortcut,4,0.5,unanimity,0.0
+sepsis,temporal shortcut,4,0.25,mean rank,0.0
+sepsis,temporal shortcut,4,0.25,lineage mean,0.0
+sepsis,temporal shortcut,4,0.25,median rank,0.0
+sepsis,temporal shortcut,4,0.25,top-k votes,0.0
+sepsis,temporal shortcut,4,0.25,mean score,0.7483870967741936
+sepsis,temporal shortcut,4,0.25,unanimity,0.0
+sepsis,temporal shortcut,4,0.5,mean rank,0.0011123470522803114
+sepsis,temporal shortcut,4,0.5,lineage mean,0.7368186874304783
+sepsis,temporal shortcut,4,0.5,median rank,0.0008898776418242492
+sepsis,temporal shortcut,4,0.5,top-k votes,0.30634037819799775
+sepsis,temporal shortcut,4,0.5,mean score,0.8996662958843159
+sepsis,temporal shortcut,4,0.5,unanimity,0.0
+sepsis,temporal shortcut,4,0.5,mean rank,0.0008898776418242492
+sepsis,temporal shortcut,4,0.5,lineage mean,0.0008898776418242492
+sepsis,temporal shortcut,4,0.5,median rank,0.0
+sepsis,temporal shortcut,4,0.5,top-k votes,0.3263626251390434
+sepsis,temporal shortcut,4,0.5,mean score,0.896551724137931
+sepsis,temporal shortcut,4,0.5,unanimity,0.0
+sepsis,temporal shortcut,4,0.25,mean rank,0.0
+sepsis,temporal shortcut,4,0.25,lineage mean,0.0
+sepsis,temporal shortcut,4,0.25,median rank,0.0
+sepsis,temporal shortcut,4,0.25,top-k votes,0.0
+sepsis,temporal shortcut,4,0.25,mean score,0.7501668520578421
+sepsis,temporal shortcut,4,0.25,unanimity,0.0
+sepsis,temporal shortcut,4,0.5,mean rank,0.0008898776418242492
+sepsis,temporal shortcut,4,0.5,lineage mean,0.0008898776418242492
+sepsis,temporal shortcut,4,0.5,median rank,0.0006674082313681868
+sepsis,temporal shortcut,4,0.5,top-k votes,0.25139043381535037
+sepsis,temporal shortcut,4,0.5,mean score,0.903670745272525
+sepsis,temporal shortcut,4,0.5,unanimity,0.0
+sepsis,temporal shortcut,5,0.4,mean rank,0.0
+sepsis,temporal shortcut,5,0.4,lineage mean,0.0002224694104560623
+sepsis,temporal shortcut,5,0.4,median rank,0.0
+sepsis,temporal shortcut,5,0.4,top-k votes,0.01824249165739711
+sepsis,temporal shortcut,5,0.4,mean score,0.8411568409343715
+sepsis,temporal shortcut,5,0.4,unanimity,0.0
+sepsis,temporal shortcut,5,0.6,mean rank,0.2854282536151279
+sepsis,temporal shortcut,5,0.6,lineage mean,0.7223581757508343
+sepsis,temporal shortcut,5,0.6,median rank,0.9270300333704116
+sepsis,temporal shortcut,5,0.6,top-k votes,0.8662958843159065
+sepsis,temporal shortcut,5,0.6,mean score,0.9074527252502781
+sepsis,temporal shortcut,5,0.6,unanimity,0.0
+sepsis,temporal shortcut,5,0.6,mean rank,0.20467185761957732
+sepsis,temporal shortcut,5,0.6,lineage mean,0.0002224694104560623
+sepsis,temporal shortcut,5,0.6,median rank,0.9245828698553948
+sepsis,temporal shortcut,5,0.6,top-k votes,0.8220244716351501
+sepsis,temporal shortcut,5,0.6,mean score,0.9038932146829811
+sepsis,temporal shortcut,5,0.6,unanimity,0.0
+sepsis,temporal shortcut,5,0.4,mean rank,0.0
+sepsis,temporal shortcut,5,0.4,lineage mean,0.0
+sepsis,temporal shortcut,5,0.4,median rank,0.0
+sepsis,temporal shortcut,5,0.4,top-k votes,0.03248053392658509
+sepsis,temporal shortcut,5,0.4,mean score,0.8402669632925472
+sepsis,temporal shortcut,5,0.4,unanimity,0.0
+sepsis,temporal shortcut,5,0.6,mean rank,0.21979977753058955
+sepsis,temporal shortcut,5,0.6,lineage mean,0.0004449388209121246
+sepsis,temporal shortcut,5,0.6,median rank,0.9219132369299221
+sepsis,temporal shortcut,5,0.6,top-k votes,0.8182424916573972
+sepsis,temporal shortcut,5,0.6,mean score,0.9110122358175751
+sepsis,temporal shortcut,5,0.6,unanimity,0.0
+sepsis,temporal shortcut,5,0.4,mean rank,0.0
+sepsis,temporal shortcut,5,0.4,lineage mean,0.0004449388209121246
+sepsis,temporal shortcut,5,0.4,median rank,0.0
+sepsis,temporal shortcut,5,0.4,top-k votes,0.022914349276974416
+sepsis,temporal shortcut,5,0.4,mean score,0.8694104560622914
+sepsis,temporal shortcut,5,0.4,unanimity,0.0
+sepsis,temporal shortcut,6,0.5,mean rank,0.0006674082313681868
+sepsis,temporal shortcut,6,0.5,lineage mean,0.0004449388209121246
+sepsis,temporal shortcut,6,0.5,median rank,0.0002224694104560623
+sepsis,temporal shortcut,6,0.5,top-k votes,0.5007786429365962
+sepsis,temporal shortcut,6,0.5,mean score,0.8876529477196885
+sepsis,temporal shortcut,6,0.5,unanimity,0.0
+sepsis,gap driver,3,0.667,mean rank,0.5537263626251391
+sepsis,gap driver,3,0.667,lineage mean,0.5537263626251391
+sepsis,gap driver,3,0.667,median rank,0.917908787541713
+sepsis,gap driver,3,0.667,top-k votes,0.8542825361512792
+sepsis,gap driver,3,0.667,mean score,0.8905450500556173
+sepsis,gap driver,3,0.667,unanimity,0.0
+sepsis,gap driver,3,0.333,mean rank,0.0
+sepsis,gap driver,3,0.333,lineage mean,0.0004449388209121246
+sepsis,gap driver,3,0.333,median rank,0.0
+sepsis,gap driver,3,0.333,top-k votes,0.0
+sepsis,gap driver,3,0.333,mean score,0.6400444938820912
+sepsis,gap driver,3,0.333,unanimity,0.0
+sepsis,gap driver,3,0.333,mean rank,0.0
+sepsis,gap driver,3,0.333,lineage mean,0.0
+sepsis,gap driver,3,0.333,median rank,0.0
+sepsis,gap driver,3,0.333,top-k votes,0.0
+sepsis,gap driver,3,0.333,mean score,0.6371523915461624
+sepsis,gap driver,3,0.333,unanimity,0.0
+sepsis,gap driver,3,0.667,mean rank,0.5650723025583982
+sepsis,gap driver,3,0.667,lineage mean,0.0004449388209121246
+sepsis,gap driver,3,0.667,median rank,0.9199110122358176
+sepsis,gap driver,3,0.667,top-k votes,0.8707452725250278
+sepsis,gap driver,3,0.667,mean score,0.8869855394883204
+sepsis,gap driver,3,0.667,unanimity,0.0
+sepsis,gap driver,3,0.667,mean rank,0.5777530589543938
+sepsis,gap driver,3,0.667,lineage mean,0.5777530589543938
+sepsis,gap driver,3,0.667,median rank,0.9223581757508342
+sepsis,gap driver,3,0.667,top-k votes,0.8531701890989989
+sepsis,gap driver,3,0.667,mean score,0.903670745272525
+sepsis,gap driver,3,0.667,unanimity,0.0
+sepsis,gap driver,3,0.667,mean rank,0.4560622914349277
+sepsis,gap driver,3,0.667,lineage mean,0.4560622914349277
+sepsis,gap driver,3,0.667,median rank,0.9183537263626251
+sepsis,gap driver,3,0.667,top-k votes,0.7966629588431591
+sepsis,gap driver,3,0.667,mean score,0.8987764182424917
+sepsis,gap driver,3,0.667,unanimity,0.0
+sepsis,gap driver,3,1.0,mean rank,0.9510567296996663
+sepsis,gap driver,3,1.0,lineage mean,0.9515016685205784
+sepsis,gap driver,3,1.0,median rank,0.9399332591768632
+sepsis,gap driver,3,1.0,top-k votes,0.946607341490545
+sepsis,gap driver,3,1.0,mean score,0.9472747497219133
+sepsis,gap driver,3,1.0,unanimity,0.9181312569521691
+sepsis,gap driver,3,0.333,mean rank,0.0
+sepsis,gap driver,3,0.333,lineage mean,0.0
+sepsis,gap driver,3,0.333,median rank,0.0
+sepsis,gap driver,3,0.333,top-k votes,0.0
+sepsis,gap driver,3,0.333,mean score,0.6860956618464961
+sepsis,gap driver,3,0.333,unanimity,0.0
+sepsis,gap driver,3,0.667,mean rank,0.567741935483871
+sepsis,gap driver,3,0.667,lineage mean,0.0011123470522803114
+sepsis,gap driver,3,0.667,median rank,0.9161290322580645
+sepsis,gap driver,3,0.667,top-k votes,0.8291434927697442
+sepsis,gap driver,3,0.667,mean score,0.8956618464961068
+sepsis,gap driver,3,0.667,unanimity,0.0
+sepsis,gap driver,3,0.667,mean rank,0.4674082313681869
+sepsis,gap driver,3,0.667,lineage mean,0.0
+sepsis,gap driver,3,0.667,median rank,0.9152391546162403
+sepsis,gap driver,3,0.667,top-k votes,0.7870967741935484
+sepsis,gap driver,3,0.667,mean score,0.8945494994438264
+sepsis,gap driver,3,0.667,unanimity,0.0
+sepsis,gap driver,3,0.333,mean rank,0.0
+sepsis,gap driver,3,0.333,lineage mean,0.0
+sepsis,gap driver,3,0.333,median rank,0.0
+sepsis,gap driver,3,0.333,top-k votes,0.0
+sepsis,gap driver,3,0.333,mean score,0.7733036707452725
+sepsis,gap driver,3,0.333,unanimity,0.0
+sepsis,gap driver,3,0.333,mean rank,0.0
+sepsis,gap driver,3,0.333,lineage mean,0.0
+sepsis,gap driver,3,0.333,median rank,0.0
+sepsis,gap driver,3,0.333,top-k votes,0.0
+sepsis,gap driver,3,0.333,mean score,0.7802002224694105
+sepsis,gap driver,3,0.333,unanimity,0.0
+sepsis,gap driver,3,0.667,mean rank,0.5454949944382648
+sepsis,gap driver,3,0.667,lineage mean,0.5454949944382648
+sepsis,gap driver,3,0.667,median rank,0.939265850945495
+sepsis,gap driver,3,0.667,top-k votes,0.8718576195773081
+sepsis,gap driver,3,0.667,mean score,0.9085650723025585
+sepsis,gap driver,3,0.667,unanimity,0.0
+sepsis,gap driver,3,0.0,mean rank,0.0
+sepsis,gap driver,3,0.0,lineage mean,0.0
+sepsis,gap driver,3,0.0,median rank,0.0
+sepsis,gap driver,3,0.0,top-k votes,0.0
+sepsis,gap driver,3,0.0,mean score,0.0
+sepsis,gap driver,3,0.0,unanimity,0.0
+sepsis,gap driver,3,0.333,mean rank,0.0
+sepsis,gap driver,3,0.333,lineage mean,0.0002224694104560623
+sepsis,gap driver,3,0.333,median rank,0.0
+sepsis,gap driver,3,0.333,top-k votes,0.0
+sepsis,gap driver,3,0.333,mean score,0.7566184649610679
+sepsis,gap driver,3,0.333,unanimity,0.0
+sepsis,gap driver,3,0.333,mean rank,0.0
+sepsis,gap driver,3,0.333,lineage mean,0.0
+sepsis,gap driver,3,0.333,median rank,0.0
+sepsis,gap driver,3,0.333,top-k votes,0.0
+sepsis,gap driver,3,0.333,mean score,0.7624026696329255
+sepsis,gap driver,3,0.333,unanimity,0.0
+sepsis,gap driver,3,0.333,mean rank,0.0
+sepsis,gap driver,3,0.333,lineage mean,0.0
+sepsis,gap driver,3,0.333,median rank,0.0
+sepsis,gap driver,3,0.333,top-k votes,0.0
+sepsis,gap driver,3,0.333,mean score,0.7984427141268076
+sepsis,gap driver,3,0.333,unanimity,0.0
+sepsis,gap driver,3,0.667,mean rank,0.5579532814238042
+sepsis,gap driver,3,0.667,lineage mean,0.5579532814238042
+sepsis,gap driver,3,0.667,median rank,0.9343715239154616
+sepsis,gap driver,3,0.667,top-k votes,0.842714126807564
+sepsis,gap driver,3,0.667,mean score,0.917686318131257
+sepsis,gap driver,3,0.667,unanimity,0.0
+sepsis,gap driver,3,0.667,mean rank,0.42157953281423804
+sepsis,gap driver,3,0.667,lineage mean,0.42157953281423804
+sepsis,gap driver,3,0.667,median rank,0.9337041156840934
+sepsis,gap driver,3,0.667,top-k votes,0.7997775305895439
+sepsis,gap driver,3,0.667,mean score,0.9134593993325918
+sepsis,gap driver,3,0.667,unanimity,0.0
+sepsis,gap driver,3,0.333,mean rank,0.0
+sepsis,gap driver,3,0.333,lineage mean,0.0
+sepsis,gap driver,3,0.333,median rank,0.0
+sepsis,gap driver,3,0.333,top-k votes,0.0
+sepsis,gap driver,3,0.333,mean score,0.785761957730812
+sepsis,gap driver,3,0.333,unanimity,0.0
+sepsis,gap driver,4,0.5,mean rank,0.0006674082313681868
+sepsis,gap driver,4,0.5,lineage mean,0.5788654060066741
+sepsis,gap driver,4,0.5,median rank,0.0002224694104560623
+sepsis,gap driver,4,0.5,top-k votes,0.21201334816462736
+sepsis,gap driver,4,0.5,mean score,0.8442714126807565
+sepsis,gap driver,4,0.5,unanimity,0.0
+sepsis,gap driver,4,0.5,mean rank,0.0002224694104560623
+sepsis,gap driver,4,0.5,lineage mean,0.0002224694104560623
+sepsis,gap driver,4,0.5,median rank,0.0
+sepsis,gap driver,4,0.5,top-k votes,0.22402669632925473
+sepsis,gap driver,4,0.5,mean score,0.8436040044493882
+sepsis,gap driver,4,0.5,unanimity,0.0
+sepsis,gap driver,4,0.75,mean rank,0.8743047830923248
+sepsis,gap driver,4,0.75,lineage mean,0.5935483870967742
+sepsis,gap driver,4,0.75,median rank,0.9408231368186875
+sepsis,gap driver,4,0.75,top-k votes,0.9259176863181312
+sepsis,gap driver,4,0.75,mean score,0.914349276974416
+sepsis,gap driver,4,0.75,unanimity,0.0
+sepsis,gap driver,4,0.25,mean rank,0.0
+sepsis,gap driver,4,0.25,lineage mean,0.0
+sepsis,gap driver,4,0.25,median rank,0.0
+sepsis,gap driver,4,0.25,top-k votes,0.0
+sepsis,gap driver,4,0.25,mean score,0.4885428253615128
+sepsis,gap driver,4,0.25,unanimity,0.0
+sepsis,gap driver,4,0.5,mean rank,0.0
+sepsis,gap driver,4,0.5,lineage mean,0.0
+sepsis,gap driver,4,0.5,median rank,0.0002224694104560623
+sepsis,gap driver,4,0.5,top-k votes,0.1993325917686318
+sepsis,gap driver,4,0.5,mean score,0.8404894327030034
+sepsis,gap driver,4,0.5,unanimity,0.0
+sepsis,gap driver,4,0.5,mean rank,0.0002224694104560623
+sepsis,gap driver,4,0.5,lineage mean,0.0
+sepsis,gap driver,4,0.5,median rank,0.0002224694104560623
+sepsis,gap driver,4,0.5,top-k votes,0.1953281423804227
+sepsis,gap driver,4,0.5,mean score,0.8387096774193549
+sepsis,gap driver,4,0.5,unanimity,0.0
+sepsis,gap driver,4,0.5,mean rank,0.0011123470522803114
+sepsis,gap driver,4,0.5,lineage mean,0.0011123470522803114
+sepsis,gap driver,4,0.5,median rank,0.0006674082313681868
+sepsis,gap driver,4,0.5,top-k votes,0.28409343715239155
+sepsis,gap driver,4,0.5,mean score,0.8560622914349277
+sepsis,gap driver,4,0.5,unanimity,0.0
+sepsis,gap driver,4,0.75,mean rank,0.8736373748609566
+sepsis,gap driver,4,0.75,lineage mean,0.5895439377085651
+sepsis,gap driver,4,0.75,median rank,0.935706340378198
+sepsis,gap driver,4,0.75,top-k votes,0.9268075639599556
+sepsis,gap driver,4,0.75,mean score,0.9216907675194661
+sepsis,gap driver,4,0.75,unanimity,0.0
+sepsis,gap driver,4,0.75,mean rank,0.8540600667408231
+sepsis,gap driver,4,0.75,lineage mean,0.4727474972191324
+sepsis,gap driver,4,0.75,median rank,0.9341490545050055
+sepsis,gap driver,4,0.75,top-k votes,0.9225806451612903
+sepsis,gap driver,4,0.75,mean score,0.9187986651835373
+sepsis,gap driver,4,0.75,unanimity,0.0
+sepsis,gap driver,4,0.5,mean rank,0.0002224694104560623
+sepsis,gap driver,4,0.5,lineage mean,0.0
+sepsis,gap driver,4,0.5,median rank,0.0006674082313681868
+sepsis,gap driver,4,0.5,top-k votes,0.22513904338153504
+sepsis,gap driver,4,0.5,mean score,0.853392658509455
+sepsis,gap driver,4,0.5,unanimity,0.0
+sepsis,gap driver,4,0.25,mean rank,0.0
+sepsis,gap driver,4,0.25,lineage mean,0.0
+sepsis,gap driver,4,0.25,median rank,0.0
+sepsis,gap driver,4,0.25,top-k votes,0.0
+sepsis,gap driver,4,0.25,mean score,0.674972191323693
+sepsis,gap driver,4,0.25,unanimity,0.0
+sepsis,gap driver,4,0.5,mean rank,0.0004449388209121246
+sepsis,gap driver,4,0.5,lineage mean,0.6046718576195773
+sepsis,gap driver,4,0.5,median rank,0.0002224694104560623
+sepsis,gap driver,4,0.5,top-k votes,0.24182424916573972
+sepsis,gap driver,4,0.5,mean score,0.8665183537263627
+sepsis,gap driver,4,0.5,unanimity,0.0
+sepsis,gap driver,4,0.5,mean rank,0.0002224694104560623
+sepsis,gap driver,4,0.5,lineage mean,0.0002224694104560623
+sepsis,gap driver,4,0.5,median rank,0.0002224694104560623
+sepsis,gap driver,4,0.5,top-k votes,0.2649610678531702
+sepsis,gap driver,4,0.5,mean score,0.8723025583982202
+sepsis,gap driver,4,0.5,unanimity,0.0
+sepsis,gap driver,4,0.25,mean rank,0.0
+sepsis,gap driver,4,0.25,lineage mean,0.0
+sepsis,gap driver,4,0.25,median rank,0.0
+sepsis,gap driver,4,0.25,top-k votes,0.0
+sepsis,gap driver,4,0.25,mean score,0.657397107897664
+sepsis,gap driver,4,0.25,unanimity,0.0
+sepsis,gap driver,4,0.5,mean rank,0.0
+sepsis,gap driver,4,0.5,lineage mean,0.0
+sepsis,gap driver,4,0.5,median rank,0.0004449388209121246
+sepsis,gap driver,4,0.5,top-k votes,0.250055617352614
+sepsis,gap driver,4,0.5,mean score,0.8776418242491657
+sepsis,gap driver,4,0.5,unanimity,0.0
+sepsis,gap driver,5,0.4,mean rank,0.0
+sepsis,gap driver,5,0.4,lineage mean,0.0004449388209121246
+sepsis,gap driver,5,0.4,median rank,0.0
+sepsis,gap driver,5,0.4,top-k votes,0.029588431590656286
+sepsis,gap driver,5,0.4,mean score,0.7993325917686318
+sepsis,gap driver,5,0.4,unanimity,0.0
+sepsis,gap driver,5,0.6,mean rank,0.20444938820912126
+sepsis,gap driver,5,0.6,lineage mean,0.6349276974416018
+sepsis,gap driver,5,0.6,median rank,0.9156840934371524
+sepsis,gap driver,5,0.6,top-k votes,0.7862068965517242
+sepsis,gap driver,5,0.6,mean score,0.8852057842046719
+sepsis,gap driver,5,0.6,unanimity,0.0
+sepsis,gap driver,5,0.6,mean rank,0.1410456062291435
+sepsis,gap driver,5,0.6,lineage mean,0.0002224694104560623
+sepsis,gap driver,5,0.6,median rank,0.9136818687430478
+sepsis,gap driver,5,0.6,top-k votes,0.7512791991101223
+sepsis,gap driver,5,0.6,mean score,0.8872080088987764
+sepsis,gap driver,5,0.6,unanimity,0.0
+sepsis,gap driver,5,0.4,mean rank,0.0
+sepsis,gap driver,5,0.4,lineage mean,0.0
+sepsis,gap driver,5,0.4,median rank,0.0
+sepsis,gap driver,5,0.4,top-k votes,0.023136818687430477
+sepsis,gap driver,5,0.4,mean score,0.789321468298109
+sepsis,gap driver,5,0.4,unanimity,0.0
+sepsis,gap driver,5,0.6,mean rank,0.16551724137931034
+sepsis,gap driver,5,0.6,lineage mean,0.0008898776418242492
+sepsis,gap driver,5,0.6,median rank,0.914571746384872
+sepsis,gap driver,5,0.6,top-k votes,0.7446051167964405
+sepsis,gap driver,5,0.6,mean score,0.8903225806451613
+sepsis,gap driver,5,0.6,unanimity,0.0
+sepsis,gap driver,5,0.4,mean rank,0.0
+sepsis,gap driver,5,0.4,lineage mean,0.0
+sepsis,gap driver,5,0.4,median rank,0.0
+sepsis,gap driver,5,0.4,top-k votes,0.03759733036707453
+sepsis,gap driver,5,0.4,mean score,0.8289210233592881
+sepsis,gap driver,5,0.4,unanimity,0.0
+sepsis,gap driver,6,0.5,mean rank,0.0002224694104560623
+sepsis,gap driver,6,0.5,lineage mean,0.0
+sepsis,gap driver,6,0.5,median rank,0.0004449388209121246
+sepsis,gap driver,6,0.5,top-k votes,0.3975528364849833
+sepsis,gap driver,6,0.5,mean score,0.8565072302558399
+sepsis,gap driver,6,0.5,unanimity,0.0
+drought,temporal shortcut,3,0.667,mean rank,0.4004365753092408
+drought,temporal shortcut,3,0.667,lineage mean,0.4004365753092408
+drought,temporal shortcut,3,0.667,median rank,0.9143827310211011
+drought,temporal shortcut,3,0.667,top-k votes,0.849624060150376
+drought,temporal shortcut,3,0.667,mean score,0.8661169051661411
+drought,temporal shortcut,3,0.667,unanimity,0.0
+drought,temporal shortcut,3,0.333,mean rank,0.0
+drought,temporal shortcut,3,0.333,lineage mean,0.00048508367693427115
+drought,temporal shortcut,3,0.333,median rank,0.0
+drought,temporal shortcut,3,0.333,top-k votes,0.0
+drought,temporal shortcut,3,0.333,mean score,0.7266553480475382
+drought,temporal shortcut,3,0.333,unanimity,0.0
+drought,temporal shortcut,3,0.333,mean rank,0.0
+drought,temporal shortcut,3,0.333,lineage mean,0.0
+drought,temporal shortcut,3,0.333,median rank,0.0
+drought,temporal shortcut,3,0.333,top-k votes,0.0
+drought,temporal shortcut,3,0.333,mean score,0.7220470531166626
+drought,temporal shortcut,3,0.333,unanimity,0.0
+drought,temporal shortcut,3,0.667,mean rank,0.4314819306330342
+drought,temporal shortcut,3,0.667,lineage mean,0.0007276255154014067
+drought,temporal shortcut,3,0.667,median rank,0.9187484841135096
+drought,temporal shortcut,3,0.667,top-k votes,0.8593257336890614
+drought,temporal shortcut,3,0.667,mean score,0.8733931603201552
+drought,temporal shortcut,3,0.667,unanimity,0.0
+drought,temporal shortcut,3,0.667,mean rank,0.45985932573368904
+drought,temporal shortcut,3,0.667,lineage mean,0.45985932573368904
+drought,temporal shortcut,3,0.667,median rank,0.9114722289594955
+drought,temporal shortcut,3,0.667,top-k votes,0.8137278680572398
+drought,temporal shortcut,3,0.667,mean score,0.8804268736357022
+drought,temporal shortcut,3,0.667,unanimity,0.0
+drought,temporal shortcut,3,0.667,mean rank,0.4171719621634732
+drought,temporal shortcut,3,0.667,lineage mean,0.4171719621634732
+drought,temporal shortcut,3,0.667,median rank,0.9109871452825612
+drought,temporal shortcut,3,0.667,top-k votes,0.8159107446034441
+drought,temporal shortcut,3,0.667,mean score,0.8750909531894252
+drought,temporal shortcut,3,0.667,unanimity,0.0
+drought,temporal shortcut,3,1.0,mean rank,0.9294203250060635
+drought,temporal shortcut,3,1.0,lineage mean,0.9255396555905894
+drought,temporal shortcut,3,1.0,median rank,0.9219015280135824
+drought,temporal shortcut,3,1.0,top-k votes,0.9269949066213922
+drought,temporal shortcut,3,1.0,mean score,0.9274799902983265
+drought,temporal shortcut,3,1.0,unanimity,0.9092893524132913
+drought,temporal shortcut,3,0.333,mean rank,0.0
+drought,temporal shortcut,3,0.333,lineage mean,0.0
+drought,temporal shortcut,3,0.333,median rank,0.0
+drought,temporal shortcut,3,0.333,top-k votes,0.0
+drought,temporal shortcut,3,0.333,mean score,0.7385398981324278
+drought,temporal shortcut,3,0.333,unanimity,0.0
+drought,temporal shortcut,3,0.667,mean rank,0.48241571671113265
+drought,temporal shortcut,3,0.667,lineage mean,0.0053359204462769825
+drought,temporal shortcut,3,0.667,median rank,0.9155954402134369
+drought,temporal shortcut,3,0.667,top-k votes,0.8263400436575309
+drought,temporal shortcut,3,0.667,mean score,0.8852777104050449
+drought,temporal shortcut,3,0.667,unanimity,0.0
+drought,temporal shortcut,3,0.667,mean rank,0.41353383458646614
+drought,temporal shortcut,3,0.667,lineage mean,0.00024254183846713557
+drought,temporal shortcut,3,0.667,median rank,0.9163230657288383
+drought,temporal shortcut,3,0.667,top-k votes,0.8290080038806694
+drought,temporal shortcut,3,0.667,mean score,0.8816395828280378
+drought,temporal shortcut,3,0.667,unanimity,0.0
+drought,temporal shortcut,3,0.333,mean rank,0.0
+drought,temporal shortcut,3,0.333,lineage mean,0.001212709192335678
+drought,temporal shortcut,3,0.333,median rank,0.0
+drought,temporal shortcut,3,0.333,top-k votes,0.0
+drought,temporal shortcut,3,0.333,mean score,0.7043414989085617
+drought,temporal shortcut,3,0.333,unanimity,0.0
+drought,temporal shortcut,3,0.333,mean rank,0.0
+drought,temporal shortcut,3,0.333,lineage mean,0.0
+drought,temporal shortcut,3,0.333,median rank,0.0
+drought,temporal shortcut,3,0.333,top-k votes,0.0
+drought,temporal shortcut,3,0.333,mean score,0.7016735386854233
+drought,temporal shortcut,3,0.333,unanimity,0.0
+drought,temporal shortcut,3,0.667,mean rank,0.4254183846713558
+drought,temporal shortcut,3,0.667,lineage mean,0.4254183846713558
+drought,temporal shortcut,3,0.667,median rank,0.9131700218287655
+drought,temporal shortcut,3,0.667,top-k votes,0.8503516856657773
+drought,temporal shortcut,3,0.667,mean score,0.8656318214892069
+drought,temporal shortcut,3,0.667,unanimity,0.0
+drought,temporal shortcut,3,0.0,mean rank,0.0
+drought,temporal shortcut,3,0.0,lineage mean,0.0
+drought,temporal shortcut,3,0.0,median rank,0.0
+drought,temporal shortcut,3,0.0,top-k votes,0.0
+drought,temporal shortcut,3,0.0,mean score,0.0
+drought,temporal shortcut,3,0.0,unanimity,0.0
+drought,temporal shortcut,3,0.333,mean rank,0.0
+drought,temporal shortcut,3,0.333,lineage mean,0.002425418384671356
+drought,temporal shortcut,3,0.333,median rank,0.0
+drought,temporal shortcut,3,0.333,top-k votes,0.0
+drought,temporal shortcut,3,0.333,mean score,0.7312636429784137
+drought,temporal shortcut,3,0.333,unanimity,0.0
+drought,temporal shortcut,3,0.333,mean rank,0.0
+drought,temporal shortcut,3,0.333,lineage mean,0.0
+drought,temporal shortcut,3,0.333,median rank,0.0
+drought,temporal shortcut,3,0.333,top-k votes,0.0
+drought,temporal shortcut,3,0.333,mean score,0.7276255154014067
+drought,temporal shortcut,3,0.333,unanimity,0.0
+drought,temporal shortcut,3,0.333,mean rank,0.0
+drought,temporal shortcut,3,0.333,lineage mean,0.0
+drought,temporal shortcut,3,0.333,median rank,0.0
+drought,temporal shortcut,3,0.333,top-k votes,0.0
+drought,temporal shortcut,3,0.333,mean score,0.7222895949551298
+drought,temporal shortcut,3,0.333,unanimity,0.0
+drought,temporal shortcut,3,0.667,mean rank,0.47416929420325005
+drought,temporal shortcut,3,0.667,lineage mean,0.47416929420325005
+drought,temporal shortcut,3,0.667,median rank,0.9097744360902256
+drought,temporal shortcut,3,0.667,top-k votes,0.8130002425418384
+drought,temporal shortcut,3,0.667,mean score,0.878486538927965
+drought,temporal shortcut,3,0.667,unanimity,0.0
+drought,temporal shortcut,3,0.667,mean rank,0.39655590589376666
+drought,temporal shortcut,3,0.667,lineage mean,0.39655590589376666
+drought,temporal shortcut,3,0.667,median rank,0.9100169779286927
+drought,temporal shortcut,3,0.667,top-k votes,0.8185787048265826
+drought,temporal shortcut,3,0.667,mean score,0.872908076643221
+drought,temporal shortcut,3,0.667,unanimity,0.0
+drought,temporal shortcut,3,0.333,mean rank,0.0
+drought,temporal shortcut,3,0.333,lineage mean,0.0
+drought,temporal shortcut,3,0.333,median rank,0.0
+drought,temporal shortcut,3,0.333,top-k votes,0.0
+drought,temporal shortcut,3,0.333,mean score,0.7465437788018433
+drought,temporal shortcut,3,0.333,unanimity,0.0
+drought,temporal shortcut,4,0.5,mean rank,0.001212709192335678
+drought,temporal shortcut,4,0.5,lineage mean,0.47950521464952706
+drought,temporal shortcut,4,0.5,median rank,0.001212709192335678
+drought,temporal shortcut,4,0.5,top-k votes,0.32088285229202035
+drought,temporal shortcut,4,0.5,mean score,0.819306330341984
+drought,temporal shortcut,4,0.5,unanimity,0.0
+drought,temporal shortcut,4,0.5,mean rank,0.001697792869269949
+drought,temporal shortcut,4,0.5,lineage mean,0.001697792869269949
+drought,temporal shortcut,4,0.5,median rank,0.00048508367693427115
+drought,temporal shortcut,4,0.5,top-k votes,0.2876546204220228
+drought,temporal shortcut,4,0.5,mean score,0.815668202764977
+drought,temporal shortcut,4,0.5,unanimity,0.0
+drought,temporal shortcut,4,0.75,mean rank,0.8134853262187728
+drought,temporal shortcut,4,0.75,lineage mean,0.4620422022798933
+drought,temporal shortcut,4,0.75,median rank,0.919476109628911
+drought,temporal shortcut,4,0.75,top-k votes,0.9163230657288383
+drought,temporal shortcut,4,0.75,mean score,0.8862478777589134
+drought,temporal shortcut,4,0.75,unanimity,0.0
+drought,temporal shortcut,4,0.25,mean rank,0.0
+drought,temporal shortcut,4,0.25,lineage mean,0.0
+drought,temporal shortcut,4,0.25,median rank,0.0
+drought,temporal shortcut,4,0.25,top-k votes,0.0
+drought,temporal shortcut,4,0.25,mean score,0.6330341983992238
+drought,temporal shortcut,4,0.25,unanimity,0.0
+drought,temporal shortcut,4,0.5,mean rank,0.0014552510308028135
+drought,temporal shortcut,4,0.5,lineage mean,0.0014552510308028135
+drought,temporal shortcut,4,0.5,median rank,0.0026679602231384912
+drought,temporal shortcut,4,0.5,top-k votes,0.33713315546931844
+drought,temporal shortcut,4,0.5,mean score,0.8292505457191366
+drought,temporal shortcut,4,0.5,unanimity,0.0
+drought,temporal shortcut,4,0.5,mean rank,0.00024254183846713557
+drought,temporal shortcut,4,0.5,lineage mean,0.0
+drought,temporal shortcut,4,0.5,median rank,0.00048508367693427115
+drought,temporal shortcut,4,0.5,top-k votes,0.30341983992238664
+drought,temporal shortcut,4,0.5,mean score,0.8241571671113267
+drought,temporal shortcut,4,0.5,unanimity,0.0
+drought,temporal shortcut,4,0.5,mean rank,0.001697792869269949
+drought,temporal shortcut,4,0.5,lineage mean,0.001697792869269949
+drought,temporal shortcut,4,0.5,median rank,0.0007276255154014067
+drought,temporal shortcut,4,0.5,top-k votes,0.23065728838224595
+drought,temporal shortcut,4,0.5,mean score,0.8243997089497939
+drought,temporal shortcut,4,0.5,unanimity,0.0
+drought,temporal shortcut,4,0.75,mean rank,0.8171234537957798
+drought,temporal shortcut,4,0.75,lineage mean,0.4853262187727383
+drought,temporal shortcut,4,0.75,median rank,0.9172932330827067
+drought,temporal shortcut,4,0.75,top-k votes,0.9138976473441669
+drought,temporal shortcut,4,0.75,mean score,0.8952219257821974
+drought,temporal shortcut,4,0.75,unanimity,0.0
+drought,temporal shortcut,4,0.75,mean rank,0.7902013097259277
+drought,temporal shortcut,4,0.75,lineage mean,0.45015765219500364
+drought,temporal shortcut,4,0.75,median rank,0.9182634004365753
+drought,temporal shortcut,4,0.75,top-k votes,0.9117147707979627
+drought,temporal shortcut,4,0.75,mean score,0.8947368421052632
+drought,temporal shortcut,4,0.75,unanimity,0.0
+drought,temporal shortcut,4,0.5,mean rank,0.0026679602231384912
+drought,temporal shortcut,4,0.5,lineage mean,0.0
+drought,temporal shortcut,4,0.5,median rank,0.0009701673538685423
+drought,temporal shortcut,4,0.5,top-k votes,0.2527285956827553
+drought,temporal shortcut,4,0.5,mean score,0.8341013824884793
+drought,temporal shortcut,4,0.5,unanimity,0.0
+drought,temporal shortcut,4,0.25,mean rank,0.0
+drought,temporal shortcut,4,0.25,lineage mean,0.0
+drought,temporal shortcut,4,0.25,median rank,0.0
+drought,temporal shortcut,4,0.25,top-k votes,0.0
+drought,temporal shortcut,4,0.25,mean score,0.6141159349987872
+drought,temporal shortcut,4,0.25,unanimity,0.0
+drought,temporal shortcut,4,0.5,mean rank,0.0019403347077370846
+drought,temporal shortcut,4,0.5,lineage mean,0.507882609750182
+drought,temporal shortcut,4,0.5,median rank,0.00218287654620422
+drought,temporal shortcut,4,0.5,top-k votes,0.3373756973077856
+drought,temporal shortcut,4,0.5,mean score,0.8236720834343925
+drought,temporal shortcut,4,0.5,unanimity,0.0
+drought,temporal shortcut,4,0.5,mean rank,0.00048508367693427115
+drought,temporal shortcut,4,0.5,lineage mean,0.00048508367693427115
+drought,temporal shortcut,4,0.5,median rank,0.0
+drought,temporal shortcut,4,0.5,top-k votes,0.29735629396070823
+drought,temporal shortcut,4,0.5,mean score,0.8188212466650497
+drought,temporal shortcut,4,0.5,unanimity,0.0
+drought,temporal shortcut,4,0.25,mean rank,0.0
+drought,temporal shortcut,4,0.25,lineage mean,0.0
+drought,temporal shortcut,4,0.25,median rank,0.0
+drought,temporal shortcut,4,0.25,top-k votes,0.0
+drought,temporal shortcut,4,0.25,mean score,0.6461314576764492
+drought,temporal shortcut,4,0.25,unanimity,0.0
+drought,temporal shortcut,4,0.5,mean rank,0.0009701673538685423
+drought,temporal shortcut,4,0.5,lineage mean,0.0009701673538685423
+drought,temporal shortcut,4,0.5,median rank,0.0007276255154014067
+drought,temporal shortcut,4,0.5,top-k votes,0.2352655833131215
+drought,temporal shortcut,4,0.5,mean score,0.8263400436575309
+drought,temporal shortcut,4,0.5,unanimity,0.0
+drought,temporal shortcut,5,0.4,mean rank,0.0
+drought,temporal shortcut,5,0.4,lineage mean,0.00048508367693427115
+drought,temporal shortcut,5,0.4,median rank,0.0
+drought,temporal shortcut,5,0.4,top-k votes,0.04608294930875576
+drought,temporal shortcut,5,0.4,mean score,0.7737084647101625
+drought,temporal shortcut,5,0.4,unanimity,0.0
+drought,temporal shortcut,5,0.6,mean rank,0.17050691244239632
+drought,temporal shortcut,5,0.6,lineage mean,0.5100654862963862
+drought,temporal shortcut,5,0.6,median rank,0.9080766432209556
+drought,temporal shortcut,5,0.6,top-k votes,0.794324520979869
+drought,temporal shortcut,5,0.6,mean score,0.8593257336890614
+drought,temporal shortcut,5,0.6,unanimity,0.0
+drought,temporal shortcut,5,0.6,mean rank,0.11908804268736357
+drought,temporal shortcut,5,0.6,lineage mean,0.0009701673538685423
+drought,temporal shortcut,5,0.6,median rank,0.9078341013824884
+drought,temporal shortcut,5,0.6,top-k votes,0.7972350230414746
+drought,temporal shortcut,5,0.6,mean score,0.8556876061120543
+drought,temporal shortcut,5,0.6,unanimity,0.0
+drought,temporal shortcut,5,0.4,mean rank,0.0
+drought,temporal shortcut,5,0.4,lineage mean,0.0
+drought,temporal shortcut,5,0.4,median rank,0.0
+drought,temporal shortcut,5,0.4,top-k votes,0.050933786078098474
+drought,temporal shortcut,5,0.4,mean score,0.7819548872180451
+drought,temporal shortcut,5,0.4,unanimity,0.0
+drought,temporal shortcut,5,0.6,mean rank,0.1765704584040747
+drought,temporal shortcut,5,0.6,lineage mean,0.001212709192335678
+drought,temporal shortcut,5,0.6,median rank,0.9044385156439486
+drought,temporal shortcut,5,0.6,top-k votes,0.7593984962406015
+drought,temporal shortcut,5,0.6,mean score,0.862236235750667
+drought,temporal shortcut,5,0.6,unanimity,0.0
+drought,temporal shortcut,5,0.4,mean rank,0.0
+drought,temporal shortcut,5,0.4,lineage mean,0.0007276255154014067
+drought,temporal shortcut,5,0.4,median rank,0.0
+drought,temporal shortcut,5,0.4,top-k votes,0.04826582585495998
+drought,temporal shortcut,5,0.4,mean score,0.7773465922871695
+drought,temporal shortcut,5,0.4,unanimity,0.0
+drought,temporal shortcut,6,0.5,mean rank,0.001212709192335678
+drought,temporal shortcut,6,0.5,lineage mean,0.0009701673538685423
+drought,temporal shortcut,6,0.5,median rank,0.0009701673538685423
+drought,temporal shortcut,6,0.5,top-k votes,0.4588891583798205
+drought,temporal shortcut,6,0.5,mean score,0.8256124181421295
+drought,temporal shortcut,6,0.5,unanimity,0.0
+drought,gap driver,3,0.667,mean rank,0.39704098957070094
+drought,gap driver,3,0.667,lineage mean,0.39704098957070094
+drought,gap driver,3,0.667,median rank,0.9180208585981082
+drought,gap driver,3,0.667,top-k votes,0.8457433907349018
+drought,gap driver,3,0.667,mean score,0.8612660683967984
+drought,gap driver,3,0.667,unanimity,0.0
+drought,gap driver,3,0.333,mean rank,0.0
+drought,gap driver,3,0.333,lineage mean,0.001212709192335678
+drought,gap driver,3,0.333,median rank,0.0
+drought,gap driver,3,0.333,top-k votes,0.0
+drought,gap driver,3,0.333,mean score,0.694154741692942
+drought,gap driver,3,0.333,unanimity,0.0
+drought,gap driver,3,0.333,mean rank,0.0
+drought,gap driver,3,0.333,lineage mean,0.0
+drought,gap driver,3,0.333,median rank,0.0
+drought,gap driver,3,0.333,top-k votes,0.0
+drought,gap driver,3,0.333,mean score,0.6878486538927965
+drought,gap driver,3,0.333,unanimity,0.0
+drought,gap driver,3,0.667,mean rank,0.4147465437788018
+drought,gap driver,3,0.667,lineage mean,0.0007276255154014067
+drought,gap driver,3,0.667,median rank,0.9202037351443124
+drought,gap driver,3,0.667,top-k votes,0.8455008488964346
+drought,gap driver,3,0.667,mean score,0.8680572398738783
+drought,gap driver,3,0.667,unanimity,0.0
+drought,gap driver,3,0.667,mean rank,0.4940577249575552
+drought,gap driver,3,0.667,lineage mean,0.4940577249575552
+drought,gap driver,3,0.667,median rank,0.9148678146980355
+drought,gap driver,3,0.667,top-k votes,0.8219742905651225
+drought,gap driver,3,0.667,mean score,0.8847926267281107
+drought,gap driver,3,0.667,unanimity,0.0
+drought,gap driver,3,0.667,mean rank,0.46325491147222897
+drought,gap driver,3,0.667,lineage mean,0.46325491147222897
+drought,gap driver,3,0.667,median rank,0.9155954402134369
+drought,gap driver,3,0.667,top-k votes,0.8370118845500849
+drought,gap driver,3,0.667,mean score,0.8767887460586952
+drought,gap driver,3,0.667,unanimity,0.0
+drought,gap driver,3,1.0,mean rank,0.933786078098472
+drought,gap driver,3,1.0,lineage mean,0.933786078098472
+drought,gap driver,3,1.0,median rank,0.9303904923599321
+drought,gap driver,3,1.0,top-k votes,0.9323308270676691
+drought,gap driver,3,1.0,mean score,0.9325733689061363
+drought,gap driver,3,1.0,unanimity,0.9112296871210284
+drought,gap driver,3,0.333,mean rank,0.0
+drought,gap driver,3,0.333,lineage mean,0.0
+drought,gap driver,3,0.333,median rank,0.0
+drought,gap driver,3,0.333,top-k votes,0.0
+drought,gap driver,3,0.333,mean score,0.7356293960708222
+drought,gap driver,3,0.333,unanimity,0.0
+drought,gap driver,3,0.667,mean rank,0.49624060150375937
+drought,gap driver,3,0.667,lineage mean,0.0041232112539413045
+drought,gap driver,3,0.667,median rank,0.9163230657288383
+drought,gap driver,3,0.667,top-k votes,0.8137278680572398
+drought,gap driver,3,0.667,mean score,0.8872180451127819
+drought,gap driver,3,0.667,unanimity,0.0
+drought,gap driver,3,0.667,mean rank,0.4554935726412806
+drought,gap driver,3,0.667,lineage mean,0.00024254183846713557
+drought,gap driver,3,0.667,median rank,0.917778316759641
+drought,gap driver,3,0.667,top-k votes,0.8348290080038807
+drought,gap driver,3,0.667,mean score,0.8823672083434393
+drought,gap driver,3,0.667,unanimity,0.0
+drought,gap driver,3,0.333,mean rank,0.0
+drought,gap driver,3,0.333,lineage mean,0.001212709192335678
+drought,gap driver,3,0.333,median rank,0.0
+drought,gap driver,3,0.333,top-k votes,0.0
+drought,gap driver,3,0.333,mean score,0.6740237691001698
+drought,gap driver,3,0.333,unanimity,0.0
+drought,gap driver,3,0.333,mean rank,0.0
+drought,gap driver,3,0.333,lineage mean,0.0
+drought,gap driver,3,0.333,median rank,0.0
+drought,gap driver,3,0.333,top-k votes,0.0
+drought,gap driver,3,0.333,mean score,0.6638370118845501
+drought,gap driver,3,0.333,unanimity,0.0
+drought,gap driver,3,0.667,mean rank,0.38273102110113993
+drought,gap driver,3,0.667,lineage mean,0.38273102110113993
+drought,gap driver,3,0.667,median rank,0.9168081494057725
+drought,gap driver,3,0.667,top-k votes,0.8457433907349018
+drought,gap driver,3,0.667,mean score,0.8619936939121998
+drought,gap driver,3,0.667,unanimity,0.0
+drought,gap driver,3,0.0,mean rank,0.0
+drought,gap driver,3,0.0,lineage mean,0.0
+drought,gap driver,3,0.0,median rank,0.0
+drought,gap driver,3,0.0,top-k votes,0.0
+drought,gap driver,3,0.0,mean score,0.0
+drought,gap driver,3,0.0,unanimity,0.0
+drought,gap driver,3,0.333,mean rank,0.0
+drought,gap driver,3,0.333,lineage mean,0.0009701673538685423
+drought,gap driver,3,0.333,median rank,0.0
+drought,gap driver,3,0.333,top-k votes,0.0
+drought,gap driver,3,0.333,mean score,0.6992481203007519
+drought,gap driver,3,0.333,unanimity,0.0
+drought,gap driver,3,0.333,mean rank,0.0
+drought,gap driver,3,0.333,lineage mean,0.0
+drought,gap driver,3,0.333,median rank,0.0
+drought,gap driver,3,0.333,top-k votes,0.0
+drought,gap driver,3,0.333,mean score,0.6917293233082706
+drought,gap driver,3,0.333,unanimity,0.0
+drought,gap driver,3,0.333,mean rank,0.0
+drought,gap driver,3,0.333,lineage mean,0.0
+drought,gap driver,3,0.333,median rank,0.0
+drought,gap driver,3,0.333,top-k votes,0.0
+drought,gap driver,3,0.333,mean score,0.7070094591317002
+drought,gap driver,3,0.333,unanimity,0.0
+drought,gap driver,3,0.667,mean rank,0.4710162503031773
+drought,gap driver,3,0.667,lineage mean,0.4710162503031773
+drought,gap driver,3,0.667,median rank,0.914140189182634
+drought,gap driver,3,0.667,top-k votes,0.8185787048265826
+drought,gap driver,3,0.667,mean score,0.8789716226048994
+drought,gap driver,3,0.667,unanimity,0.0
+drought,gap driver,3,0.667,mean rank,0.42905651224836283
+drought,gap driver,3,0.667,lineage mean,0.42905651224836283
+drought,gap driver,3,0.667,median rank,0.9151103565365025
+drought,gap driver,3,0.667,top-k votes,0.8350715498423478
+drought,gap driver,3,0.667,mean score,0.8741207858355566
+drought,gap driver,3,0.667,unanimity,0.0
+drought,gap driver,3,0.333,mean rank,0.0
+drought,gap driver,3,0.333,lineage mean,0.0
+drought,gap driver,3,0.333,median rank,0.0
+drought,gap driver,3,0.333,top-k votes,0.0
+drought,gap driver,3,0.333,mean score,0.7375697307785593
+drought,gap driver,3,0.333,unanimity,0.0
+drought,gap driver,4,0.5,mean rank,0.0014552510308028135
+drought,gap driver,4,0.5,lineage mean,0.4838709677419355
+drought,gap driver,4,0.5,median rank,0.001212709192335678
+drought,gap driver,4,0.5,top-k votes,0.25709434877516374
+drought,gap driver,4,0.5,mean score,0.8079068639340287
+drought,gap driver,4,0.5,unanimity,0.0
+drought,gap driver,4,0.5,mean rank,0.00024254183846713557
+drought,gap driver,4,0.5,lineage mean,0.00024254183846713557
+drought,gap driver,4,0.5,median rank,0.0
+drought,gap driver,4,0.5,top-k votes,0.27164685908319186
+drought,gap driver,4,0.5,mean score,0.8045112781954887
+drought,gap driver,4,0.5,unanimity,0.0
+drought,gap driver,4,0.75,mean rank,0.812272617026437
+drought,gap driver,4,0.75,lineage mean,0.4370603929177783
+drought,gap driver,4,0.75,median rank,0.9235993208828522
+drought,gap driver,4,0.75,top-k votes,0.9175357749211739
+drought,gap driver,4,0.75,mean score,0.8886732961435848
+drought,gap driver,4,0.75,unanimity,0.0
+drought,gap driver,4,0.25,mean rank,0.0
+drought,gap driver,4,0.25,lineage mean,0.0
+drought,gap driver,4,0.25,median rank,0.0
+drought,gap driver,4,0.25,top-k votes,0.0
+drought,gap driver,4,0.25,mean score,0.5857385398981324
+drought,gap driver,4,0.25,unanimity,0.0
+drought,gap driver,4,0.5,mean rank,0.00218287654620422
+drought,gap driver,4,0.5,lineage mean,0.00218287654620422
+drought,gap driver,4,0.5,median rank,0.00218287654620422
+drought,gap driver,4,0.5,top-k votes,0.25660926509822946
+drought,gap driver,4,0.5,mean score,0.8197914140189183
+drought,gap driver,4,0.5,unanimity,0.0
+drought,gap driver,4,0.5,mean rank,0.00024254183846713557
+drought,gap driver,4,0.5,lineage mean,0.0
+drought,gap driver,4,0.5,median rank,0.00024254183846713557
+drought,gap driver,4,0.5,top-k votes,0.26606839679844774
+drought,gap driver,4,0.5,mean score,0.8180936211496483
+drought,gap driver,4,0.5,unanimity,0.0
+drought,gap driver,4,0.5,mean rank,0.0019403347077370846
+drought,gap driver,4,0.5,lineage mean,0.0019403347077370846
+drought,gap driver,4,0.5,median rank,0.00218287654620422
+drought,gap driver,4,0.5,top-k votes,0.26606839679844774
+drought,gap driver,4,0.5,mean score,0.8270676691729323
+drought,gap driver,4,0.5,unanimity,0.0
+drought,gap driver,4,0.75,mean rank,0.8180936211496483
+drought,gap driver,4,0.75,lineage mean,0.5003638127577007
+drought,gap driver,4,0.75,median rank,0.9235993208828522
+drought,gap driver,4,0.75,top-k votes,0.9146252728595683
+drought,gap driver,4,0.75,mean score,0.8986175115207373
+drought,gap driver,4,0.75,unanimity,0.0
+drought,gap driver,4,0.75,mean rank,0.8064516129032258
+drought,gap driver,4,0.75,lineage mean,0.4923599320882852
+drought,gap driver,4,0.75,median rank,0.9243269463982537
+drought,gap driver,4,0.75,top-k votes,0.9163230657288383
+drought,gap driver,4,0.75,mean score,0.8957070094591317
+drought,gap driver,4,0.75,unanimity,0.0
+drought,gap driver,4,0.5,mean rank,0.002910502061605627
+drought,gap driver,4,0.5,lineage mean,0.0
+drought,gap driver,4,0.5,median rank,0.0014552510308028135
+drought,gap driver,4,0.5,top-k votes,0.2563667232597623
+drought,gap driver,4,0.5,mean score,0.8328886732961436
+drought,gap driver,4,0.5,unanimity,0.0
+drought,gap driver,4,0.25,mean rank,0.0
+drought,gap driver,4,0.25,lineage mean,0.0
+drought,gap driver,4,0.25,median rank,0.0
+drought,gap driver,4,0.25,top-k votes,0.0
+drought,gap driver,4,0.25,mean score,0.5636672325976231
+drought,gap driver,4,0.25,unanimity,0.0
+drought,gap driver,4,0.5,mean rank,0.0009701673538685423
+drought,gap driver,4,0.5,lineage mean,0.4872665534804754
+drought,gap driver,4,0.5,median rank,0.00024254183846713557
+drought,gap driver,4,0.5,top-k votes,0.25660926509822946
+drought,gap driver,4,0.5,mean score,0.812272617026437
+drought,gap driver,4,0.5,unanimity,0.0
+drought,gap driver,4,0.5,mean rank,0.00024254183846713557
+drought,gap driver,4,0.5,lineage mean,0.00024254183846713557
+drought,gap driver,4,0.5,median rank,0.00024254183846713557
+drought,gap driver,4,0.5,top-k votes,0.26509822944457917
+drought,gap driver,4,0.5,mean score,0.8086344894494301
+drought,gap driver,4,0.5,unanimity,0.0
+drought,gap driver,4,0.25,mean rank,0.0
+drought,gap driver,4,0.25,lineage mean,0.0
+drought,gap driver,4,0.25,median rank,0.0
+drought,gap driver,4,0.25,top-k votes,0.0
+drought,gap driver,4,0.25,mean score,0.5942275042444821
+drought,gap driver,4,0.25,unanimity,0.0
+drought,gap driver,4,0.5,mean rank,0.002425418384671356
+drought,gap driver,4,0.5,lineage mean,0.002425418384671356
+drought,gap driver,4,0.5,median rank,0.00218287654620422
+drought,gap driver,4,0.5,top-k votes,0.2536987630366238
+drought,gap driver,4,0.5,mean score,0.8234295415959253
+drought,gap driver,4,0.5,unanimity,0.0
+drought,gap driver,5,0.4,mean rank,0.0
+drought,gap driver,5,0.4,lineage mean,0.001212709192335678
+drought,gap driver,5,0.4,median rank,0.0
+drought,gap driver,5,0.4,top-k votes,0.03686635944700461
+drought,gap driver,5,0.4,mean score,0.7557603686635944
+drought,gap driver,5,0.4,unanimity,0.0
+drought,gap driver,5,0.6,mean rank,0.14746543778801843
+drought,gap driver,5,0.6,lineage mean,0.5015765219500364
+drought,gap driver,5,0.6,median rank,0.9112296871210284
+drought,gap driver,5,0.6,top-k votes,0.7780742178025709
+drought,gap driver,5,0.6,mean score,0.8520494785350473
+drought,gap driver,5,0.6,unanimity,0.0
+drought,gap driver,5,0.6,mean rank,0.1253941304875091
+drought,gap driver,5,0.6,lineage mean,0.0007276255154014067
+drought,gap driver,5,0.6,median rank,0.9092893524132913
+drought,gap driver,5,0.6,top-k votes,0.7940819791414019
+drought,gap driver,5,0.6,mean score,0.8535047295658501
+drought,gap driver,5,0.6,unanimity,0.0
+drought,gap driver,5,0.4,mean rank,0.0
+drought,gap driver,5,0.4,lineage mean,0.0
+drought,gap driver,5,0.4,median rank,0.0
+drought,gap driver,5,0.4,top-k votes,0.03395585738539898
+drought,gap driver,5,0.4,mean score,0.7707979626485568
+drought,gap driver,5,0.4,unanimity,0.0
+drought,gap driver,5,0.6,mean rank,0.1928207615813728
+drought,gap driver,5,0.6,lineage mean,0.00218287654620422
+drought,gap driver,5,0.6,median rank,0.9054086829978171
+drought,gap driver,5,0.6,top-k votes,0.758428328886733
+drought,gap driver,5,0.6,mean score,0.8602959010429299
+drought,gap driver,5,0.6,unanimity,0.0
+drought,gap driver,5,0.4,mean rank,0.0
+drought,gap driver,5,0.4,lineage mean,0.001697792869269949
+drought,gap driver,5,0.4,median rank,0.0
+drought,gap driver,5,0.4,top-k votes,0.03662381760853747
+drought,gap driver,5,0.4,mean score,0.7564879941789959
+drought,gap driver,5,0.4,unanimity,0.0
+drought,gap driver,6,0.5,mean rank,0.0009701673538685423
+drought,gap driver,6,0.5,lineage mean,0.0014552510308028135
+drought,gap driver,6,0.5,median rank,0.0009701673538685423
+drought,gap driver,6,0.5,top-k votes,0.42929905408683
+drought,gap driver,6,0.5,mean score,0.8202764976958525
+drought,gap driver,6,0.5,unanimity,0.0

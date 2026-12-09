@@ -1,0 +1,211 @@
+members,size,coverage,aggregator,in_top_k
+mamba rsf neural_ode,3,0.667,mean rank,0.5537263626251391
+mamba rsf neural_ode,3,0.667,mean score,0.8905450500556173
+mamba rsf neural_ode,3,0.667,median rank,0.917908787541713
+mamba rsf neural_ode,3,0.667,top-k votes,0.8542825361512792
+mamba rsf neural_ode,3,0.667,unanimity,0.0
+mamba rsf xgb,3,0.333,mean rank,0.0
+mamba rsf xgb,3,0.333,mean score,0.6400444938820912
+mamba rsf xgb,3,0.333,median rank,0.0
+mamba rsf xgb,3,0.333,top-k votes,0.0
+mamba rsf xgb,3,0.333,unanimity,0.0
+mamba rsf additive,3,0.333,mean rank,0.0
+mamba rsf additive,3,0.333,mean score,0.6371523915461624
+mamba rsf additive,3,0.333,median rank,0.0
+mamba rsf additive,3,0.333,top-k votes,0.0
+mamba rsf additive,3,0.333,unanimity,0.0
+mamba rsf transformer,3,0.667,mean rank,0.5650723025583982
+mamba rsf transformer,3,0.667,mean score,0.8869855394883204
+mamba rsf transformer,3,0.667,median rank,0.9199110122358176
+mamba rsf transformer,3,0.667,top-k votes,0.8707452725250278
+mamba rsf transformer,3,0.667,unanimity,0.0
+mamba neural_ode xgb,3,0.667,mean rank,0.5777530589543938
+mamba neural_ode xgb,3,0.667,mean score,0.903670745272525
+mamba neural_ode xgb,3,0.667,median rank,0.9223581757508342
+mamba neural_ode xgb,3,0.667,top-k votes,0.8531701890989989
+mamba neural_ode xgb,3,0.667,unanimity,0.0
+mamba neural_ode additive,3,0.667,mean rank,0.4560622914349277
+mamba neural_ode additive,3,0.667,mean score,0.8987764182424917
+mamba neural_ode additive,3,0.667,median rank,0.9183537263626251
+mamba neural_ode additive,3,0.667,top-k votes,0.7966629588431591
+mamba neural_ode additive,3,0.667,unanimity,0.0
+mamba neural_ode transformer,3,1.0,mean rank,0.9510567296996663
+mamba neural_ode transformer,3,1.0,mean score,0.9472747497219133
+mamba neural_ode transformer,3,1.0,median rank,0.9399332591768632
+mamba neural_ode transformer,3,1.0,top-k votes,0.946607341490545
+mamba neural_ode transformer,3,1.0,unanimity,0.9181312569521691
+mamba xgb additive,3,0.333,mean rank,0.0
+mamba xgb additive,3,0.333,mean score,0.6860956618464961
+mamba xgb additive,3,0.333,median rank,0.0
+mamba xgb additive,3,0.333,top-k votes,0.0
+mamba xgb additive,3,0.333,unanimity,0.0
+mamba xgb transformer,3,0.667,mean rank,0.567741935483871
+mamba xgb transformer,3,0.667,mean score,0.8956618464961068
+mamba xgb transformer,3,0.667,median rank,0.9161290322580645
+mamba xgb transformer,3,0.667,top-k votes,0.8291434927697442
+mamba xgb transformer,3,0.667,unanimity,0.0
+mamba additive transformer,3,0.667,mean rank,0.4674082313681869
+mamba additive transformer,3,0.667,mean score,0.8945494994438264
+mamba additive transformer,3,0.667,median rank,0.9152391546162403
+mamba additive transformer,3,0.667,top-k votes,0.7870967741935484
+mamba additive transformer,3,0.667,unanimity,0.0
+rsf neural_ode xgb,3,0.333,mean rank,0.0
+rsf neural_ode xgb,3,0.333,mean score,0.7733036707452725
+rsf neural_ode xgb,3,0.333,median rank,0.0
+rsf neural_ode xgb,3,0.333,top-k votes,0.0
+rsf neural_ode xgb,3,0.333,unanimity,0.0
+rsf neural_ode additive,3,0.333,mean rank,0.0
+rsf neural_ode additive,3,0.333,mean score,0.7802002224694105
+rsf neural_ode additive,3,0.333,median rank,0.0
+rsf neural_ode additive,3,0.333,top-k votes,0.0
+rsf neural_ode additive,3,0.333,unanimity,0.0
+rsf neural_ode transformer,3,0.667,mean rank,0.5454949944382648
+rsf neural_ode transformer,3,0.667,mean score,0.9085650723025585
+rsf neural_ode transformer,3,0.667,median rank,0.939265850945495
+rsf neural_ode transformer,3,0.667,top-k votes,0.8718576195773081
+rsf neural_ode transformer,3,0.667,unanimity,0.0
+rsf xgb additive,3,0.0,mean rank,0.0
+rsf xgb additive,3,0.0,mean score,0.0
+rsf xgb additive,3,0.0,median rank,0.0
+rsf xgb additive,3,0.0,top-k votes,0.0
+rsf xgb additive,3,0.0,unanimity,0.0
+rsf xgb transformer,3,0.333,mean rank,0.0
+rsf xgb transformer,3,0.333,mean score,0.7566184649610679
+rsf xgb transformer,3,0.333,median rank,0.0
+rsf xgb transformer,3,0.333,top-k votes,0.0
+rsf xgb transformer,3,0.333,unanimity,0.0
+rsf additive transformer,3,0.333,mean rank,0.0
+rsf additive transformer,3,0.333,mean score,0.7624026696329255
+rsf additive transformer,3,0.333,median rank,0.0
+rsf additive transformer,3,0.333,top-k votes,0.0
+rsf additive transformer,3,0.333,unanimity,0.0
+neural_ode xgb additive,3,0.333,mean rank,0.0
+neural_ode xgb additive,3,0.333,mean score,0.7984427141268076
+neural_ode xgb additive,3,0.333,median rank,0.0
+neural_ode xgb additive,3,0.333,top-k votes,0.0
+neural_ode xgb additive,3,0.333,unanimity,0.0
+neural_ode xgb transformer,3,0.667,mean rank,0.5579532814238042
+neural_ode xgb transformer,3,0.667,mean score,0.917686318131257
+neural_ode xgb transformer,3,0.667,median rank,0.9343715239154616
+neural_ode xgb transformer,3,0.667,top-k votes,0.842714126807564
+neural_ode xgb transformer,3,0.667,unanimity,0.0
+neural_ode additive transformer,3,0.667,mean rank,0.42157953281423804
+neural_ode additive transformer,3,0.667,mean score,0.9134593993325918
+neural_ode additive transformer,3,0.667,median rank,0.9337041156840934
+neural_ode additive transformer,3,0.667,top-k votes,0.7997775305895439
+neural_ode additive transformer,3,0.667,unanimity,0.0
+xgb additive transformer,3,0.333,mean rank,0.0
+xgb additive transformer,3,0.333,mean score,0.785761957730812
+xgb additive transformer,3,0.333,median rank,0.0
+xgb additive transformer,3,0.333,top-k votes,0.0
+xgb additive transformer,3,0.333,unanimity,0.0
+mamba rsf neural_ode xgb,4,0.5,mean rank,0.0006674082313681868
+mamba rsf neural_ode xgb,4,0.5,mean score,0.8442714126807565
+mamba rsf neural_ode xgb,4,0.5,median rank,0.0002224694104560623
+mamba rsf neural_ode xgb,4,0.5,top-k votes,0.21201334816462736
+mamba rsf neural_ode xgb,4,0.5,unanimity,0.0
+mamba rsf neural_ode additive,4,0.5,mean rank,0.0002224694104560623
+mamba rsf neural_ode additive,4,0.5,mean score,0.8436040044493882
+mamba rsf neural_ode additive,4,0.5,median rank,0.0
+mamba rsf neural_ode additive,4,0.5,top-k votes,0.22402669632925473
+mamba rsf neural_ode additive,4,0.5,unanimity,0.0
+mamba rsf neural_ode transformer,4,0.75,mean rank,0.8743047830923248
+mamba rsf neural_ode transformer,4,0.75,mean score,0.914349276974416
+mamba rsf neural_ode transformer,4,0.75,median rank,0.9408231368186875
+mamba rsf neural_ode transformer,4,0.75,top-k votes,0.9259176863181312
+mamba rsf neural_ode transformer,4,0.75,unanimity,0.0
+mamba rsf xgb additive,4,0.25,mean rank,0.0
+mamba rsf xgb additive,4,0.25,mean score,0.4885428253615128
+mamba rsf xgb additive,4,0.25,median rank,0.0
+mamba rsf xgb additive,4,0.25,top-k votes,0.0
+mamba rsf xgb additive,4,0.25,unanimity,0.0
+mamba rsf xgb transformer,4,0.5,mean rank,0.0
+mamba rsf xgb transformer,4,0.5,mean score,0.8404894327030034
+mamba rsf xgb transformer,4,0.5,median rank,0.0002224694104560623
+mamba rsf xgb transformer,4,0.5,top-k votes,0.1993325917686318
+mamba rsf xgb transformer,4,0.5,unanimity,0.0
+mamba rsf additive transformer,4,0.5,mean rank,0.0002224694104560623
+mamba rsf additive transformer,4,0.5,mean score,0.8387096774193549
+mamba rsf additive transformer,4,0.5,median rank,0.0002224694104560623
+mamba rsf additive transformer,4,0.5,top-k votes,0.1953281423804227
+mamba rsf additive transformer,4,0.5,unanimity,0.0
+mamba neural_ode xgb additive,4,0.5,mean rank,0.0011123470522803114
+mamba neural_ode xgb additive,4,0.5,mean score,0.8560622914349277
+mamba neural_ode xgb additive,4,0.5,median rank,0.0006674082313681868
+mamba neural_ode xgb additive,4,0.5,top-k votes,0.28409343715239155
+mamba neural_ode xgb additive,4,0.5,unanimity,0.0
+mamba neural_ode xgb transformer,4,0.75,mean rank,0.8736373748609566
+mamba neural_ode xgb transformer,4,0.75,mean score,0.9216907675194661
+mamba neural_ode xgb transformer,4,0.75,median rank,0.935706340378198
+mamba neural_ode xgb transformer,4,0.75,top-k votes,0.9268075639599556
+mamba neural_ode xgb transformer,4,0.75,unanimity,0.0
+mamba neural_ode additive transformer,4,0.75,mean rank,0.8540600667408231
+mamba neural_ode additive transformer,4,0.75,mean score,0.9187986651835373
+mamba neural_ode additive transformer,4,0.75,median rank,0.9341490545050055
+mamba neural_ode additive transformer,4,0.75,top-k votes,0.9225806451612903
+mamba neural_ode additive transformer,4,0.75,unanimity,0.0
+mamba xgb additive transformer,4,0.5,mean rank,0.0002224694104560623
+mamba xgb additive transformer,4,0.5,mean score,0.853392658509455
+mamba xgb additive transformer,4,0.5,median rank,0.0006674082313681868
+mamba xgb additive transformer,4,0.5,top-k votes,0.22513904338153504
+mamba xgb additive transformer,4,0.5,unanimity,0.0
+rsf neural_ode xgb additive,4,0.25,mean rank,0.0
+rsf neural_ode xgb additive,4,0.25,mean score,0.674972191323693
+rsf neural_ode xgb additive,4,0.25,median rank,0.0
+rsf neural_ode xgb additive,4,0.25,top-k votes,0.0
+rsf neural_ode xgb additive,4,0.25,unanimity,0.0
+rsf neural_ode xgb transformer,4,0.5,mean rank,0.0004449388209121246
+rsf neural_ode xgb transformer,4,0.5,mean score,0.8665183537263627
+rsf neural_ode xgb transformer,4,0.5,median rank,0.0002224694104560623
+rsf neural_ode xgb transformer,4,0.5,top-k votes,0.24182424916573972
+rsf neural_ode xgb transformer,4,0.5,unanimity,0.0
+rsf neural_ode additive transformer,4,0.5,mean rank,0.0002224694104560623
+rsf neural_ode additive transformer,4,0.5,mean score,0.8723025583982202
+rsf neural_ode additive transformer,4,0.5,median rank,0.0002224694104560623
+rsf neural_ode additive transformer,4,0.5,top-k votes,0.2649610678531702
+rsf neural_ode additive transformer,4,0.5,unanimity,0.0
+rsf xgb additive transformer,4,0.25,mean rank,0.0
+rsf xgb additive transformer,4,0.25,mean score,0.657397107897664
+rsf xgb additive transformer,4,0.25,median rank,0.0
+rsf xgb additive transformer,4,0.25,top-k votes,0.0
+rsf xgb additive transformer,4,0.25,unanimity,0.0
+neural_ode xgb additive transformer,4,0.5,mean rank,0.0
+neural_ode xgb additive transformer,4,0.5,mean score,0.8776418242491657
+neural_ode xgb additive transformer,4,0.5,median rank,0.0004449388209121246
+neural_ode xgb additive transformer,4,0.5,top-k votes,0.250055617352614
+neural_ode xgb additive transformer,4,0.5,unanimity,0.0
+mamba rsf neural_ode xgb additive,5,0.4,mean rank,0.0
+mamba rsf neural_ode xgb additive,5,0.4,mean score,0.7993325917686318
+mamba rsf neural_ode xgb additive,5,0.4,median rank,0.0
+mamba rsf neural_ode xgb additive,5,0.4,top-k votes,0.029588431590656286
+mamba rsf neural_ode xgb additive,5,0.4,unanimity,0.0
+mamba rsf neural_ode xgb transformer,5,0.6,mean rank,0.20444938820912126
+mamba rsf neural_ode xgb transformer,5,0.6,mean score,0.8852057842046719
+mamba rsf neural_ode xgb transformer,5,0.6,median rank,0.9156840934371524
+mamba rsf neural_ode xgb transformer,5,0.6,top-k votes,0.7862068965517242
+mamba rsf neural_ode xgb transformer,5,0.6,unanimity,0.0
+mamba rsf neural_ode additive transformer,5,0.6,mean rank,0.1410456062291435
+mamba rsf neural_ode additive transformer,5,0.6,mean score,0.8872080088987764
+mamba rsf neural_ode additive transformer,5,0.6,median rank,0.9136818687430478
+mamba rsf neural_ode additive transformer,5,0.6,top-k votes,0.7512791991101223
+mamba rsf neural_ode additive transformer,5,0.6,unanimity,0.0
+mamba rsf xgb additive transformer,5,0.4,mean rank,0.0
+mamba rsf xgb additive transformer,5,0.4,mean score,0.789321468298109
+mamba rsf xgb additive transformer,5,0.4,median rank,0.0
+mamba rsf xgb additive transformer,5,0.4,top-k votes,0.023136818687430477
+mamba rsf xgb additive transformer,5,0.4,unanimity,0.0
+mamba neural_ode xgb additive transformer,5,0.6,mean rank,0.16551724137931034
+mamba neural_ode xgb additive transformer,5,0.6,mean score,0.8903225806451613
+mamba neural_ode xgb additive transformer,5,0.6,median rank,0.914571746384872
+mamba neural_ode xgb additive transformer,5,0.6,top-k votes,0.7446051167964405
+mamba neural_ode xgb additive transformer,5,0.6,unanimity,0.0
+rsf neural_ode xgb additive transformer,5,0.4,mean rank,0.0
+rsf neural_ode xgb additive transformer,5,0.4,mean score,0.8289210233592881
+rsf neural_ode xgb additive transformer,5,0.4,median rank,0.0
+rsf neural_ode xgb additive transformer,5,0.4,top-k votes,0.03759733036707453
+rsf neural_ode xgb additive transformer,5,0.4,unanimity,0.0
+mamba rsf neural_ode xgb additive transformer,6,0.5,mean rank,0.0002224694104560623
+mamba rsf neural_ode xgb additive transformer,6,0.5,mean score,0.8565072302558399
+mamba rsf neural_ode xgb additive transformer,6,0.5,median rank,0.0004449388209121246
+mamba rsf neural_ode xgb additive transformer,6,0.5,top-k votes,0.3975528364849833
+mamba rsf neural_ode xgb additive transformer,6,0.5,unanimity,0.0

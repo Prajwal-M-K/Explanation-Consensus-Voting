@@ -1,0 +1,1001 @@
+experiment,setting,coverage,rule,rate
+shortcut,base,0.0,mean rank,0.0
+shortcut,base,0.0,median rank,0.0
+shortcut,base,0.0,top-k votes,0.0
+shortcut,base,0.0,mean score,0.0
+shortcut,base,0.0,unanimity,0.0
+shortcut,base,0.0417,mean rank,0.0
+shortcut,base,0.0417,median rank,0.0
+shortcut,base,0.0417,top-k votes,0.0
+shortcut,base,0.0417,mean score,0.0
+shortcut,base,0.0417,unanimity,0.0
+shortcut,base,0.0833,mean rank,0.0
+shortcut,base,0.0833,median rank,0.0
+shortcut,base,0.0833,top-k votes,0.0
+shortcut,base,0.0833,mean score,0.0
+shortcut,base,0.0833,unanimity,0.0
+shortcut,base,0.125,mean rank,0.0
+shortcut,base,0.125,median rank,0.0
+shortcut,base,0.125,top-k votes,0.0
+shortcut,base,0.125,mean score,0.002
+shortcut,base,0.125,unanimity,0.0
+shortcut,base,0.1667,mean rank,0.0
+shortcut,base,0.1667,median rank,0.0
+shortcut,base,0.1667,top-k votes,0.0
+shortcut,base,0.1667,mean score,0.0455
+shortcut,base,0.1667,unanimity,0.0
+shortcut,base,0.2083,mean rank,0.0
+shortcut,base,0.2083,median rank,0.0
+shortcut,base,0.2083,top-k votes,0.0
+shortcut,base,0.2083,mean score,0.23875
+shortcut,base,0.2083,unanimity,0.0
+shortcut,base,0.25,mean rank,0.0
+shortcut,base,0.25,median rank,0.0
+shortcut,base,0.25,top-k votes,0.0
+shortcut,base,0.25,mean score,0.53775
+shortcut,base,0.25,unanimity,0.0
+shortcut,base,0.2917,mean rank,0.0
+shortcut,base,0.2917,median rank,0.0
+shortcut,base,0.2917,top-k votes,0.0
+shortcut,base,0.2917,mean score,0.78325
+shortcut,base,0.2917,unanimity,0.0
+shortcut,base,0.3333,mean rank,0.0
+shortcut,base,0.3333,median rank,0.0
+shortcut,base,0.3333,top-k votes,0.0005
+shortcut,base,0.3333,mean score,0.92025
+shortcut,base,0.3333,unanimity,0.0
+shortcut,base,0.375,mean rank,0.0
+shortcut,base,0.375,median rank,0.0
+shortcut,base,0.375,top-k votes,0.0005
+shortcut,base,0.375,mean score,0.98025
+shortcut,base,0.375,unanimity,0.0
+shortcut,base,0.4167,mean rank,0.0
+shortcut,base,0.4167,median rank,0.0
+shortcut,base,0.4167,top-k votes,0.0035
+shortcut,base,0.4167,mean score,0.9955
+shortcut,base,0.4167,unanimity,0.0
+shortcut,base,0.4583,mean rank,0.0
+shortcut,base,0.4583,median rank,0.00075
+shortcut,base,0.4583,top-k votes,0.015
+shortcut,base,0.4583,mean score,0.999
+shortcut,base,0.4583,unanimity,0.0
+shortcut,base,0.5,mean rank,0.0
+shortcut,base,0.5,median rank,0.05475
+shortcut,base,0.5,top-k votes,0.05625
+shortcut,base,0.5,mean score,1.0
+shortcut,base,0.5,unanimity,0.0
+shortcut,base,0.5417,mean rank,0.0
+shortcut,base,0.5417,median rank,0.87375
+shortcut,base,0.5417,top-k votes,0.15125
+shortcut,base,0.5417,mean score,1.0
+shortcut,base,0.5417,unanimity,0.0
+shortcut,base,0.5833,mean rank,0.0
+shortcut,base,0.5833,median rank,0.9835
+shortcut,base,0.5833,top-k votes,0.35125
+shortcut,base,0.5833,mean score,1.0
+shortcut,base,0.5833,unanimity,0.0
+shortcut,base,0.625,mean rank,0.001
+shortcut,base,0.625,median rank,0.99775
+shortcut,base,0.625,top-k votes,0.653
+shortcut,base,0.625,mean score,1.0
+shortcut,base,0.625,unanimity,0.0
+shortcut,base,0.6667,mean rank,0.01625
+shortcut,base,0.6667,median rank,0.99925
+shortcut,base,0.6667,top-k votes,0.88175
+shortcut,base,0.6667,mean score,1.0
+shortcut,base,0.6667,unanimity,0.0
+shortcut,base,0.7083,mean rank,0.1175
+shortcut,base,0.7083,median rank,1.0
+shortcut,base,0.7083,top-k votes,0.97775
+shortcut,base,0.7083,mean score,1.0
+shortcut,base,0.7083,unanimity,0.0
+shortcut,base,0.75,mean rank,0.4725
+shortcut,base,0.75,median rank,1.0
+shortcut,base,0.75,top-k votes,0.9975
+shortcut,base,0.75,mean score,1.0
+shortcut,base,0.75,unanimity,0.0
+shortcut,base,0.7917,mean rank,0.91525
+shortcut,base,0.7917,median rank,1.0
+shortcut,base,0.7917,top-k votes,0.99975
+shortcut,base,0.7917,mean score,1.0
+shortcut,base,0.7917,unanimity,0.0
+shortcut,base,0.8333,mean rank,0.998
+shortcut,base,0.8333,median rank,1.0
+shortcut,base,0.8333,top-k votes,1.0
+shortcut,base,0.8333,mean score,1.0
+shortcut,base,0.8333,unanimity,0.0
+shortcut,base,0.875,mean rank,1.0
+shortcut,base,0.875,median rank,1.0
+shortcut,base,0.875,top-k votes,1.0
+shortcut,base,0.875,mean score,1.0
+shortcut,base,0.875,unanimity,0.0
+shortcut,base,0.9167,mean rank,1.0
+shortcut,base,0.9167,median rank,1.0
+shortcut,base,0.9167,top-k votes,1.0
+shortcut,base,0.9167,mean score,1.0
+shortcut,base,0.9167,unanimity,0.0
+shortcut,base,0.9583,mean rank,1.0
+shortcut,base,0.9583,median rank,1.0
+shortcut,base,0.9583,top-k votes,1.0
+shortcut,base,0.9583,mean score,1.0
+shortcut,base,0.9583,unanimity,0.00075
+shortcut,base,1.0,mean rank,1.0
+shortcut,base,1.0,median rank,1.0
+shortcut,base,1.0,top-k votes,1.0
+shortcut,base,1.0,mean score,1.0
+shortcut,base,1.0,unanimity,0.7675
+shortcut,mu_d=1.0,0.0,mean rank,0.0
+shortcut,mu_d=1.0,0.0,median rank,0.0
+shortcut,mu_d=1.0,0.0,top-k votes,0.0
+shortcut,mu_d=1.0,0.0,mean score,0.0
+shortcut,mu_d=1.0,0.0,unanimity,0.0
+shortcut,mu_d=1.0,0.0417,mean rank,0.0
+shortcut,mu_d=1.0,0.0417,median rank,0.0
+shortcut,mu_d=1.0,0.0417,top-k votes,0.0
+shortcut,mu_d=1.0,0.0417,mean score,0.0
+shortcut,mu_d=1.0,0.0417,unanimity,0.0
+shortcut,mu_d=1.0,0.0833,mean rank,0.0
+shortcut,mu_d=1.0,0.0833,median rank,0.0
+shortcut,mu_d=1.0,0.0833,top-k votes,0.0
+shortcut,mu_d=1.0,0.0833,mean score,0.04125
+shortcut,mu_d=1.0,0.0833,unanimity,0.0
+shortcut,mu_d=1.0,0.125,mean rank,0.0
+shortcut,mu_d=1.0,0.125,median rank,0.0
+shortcut,mu_d=1.0,0.125,top-k votes,0.0
+shortcut,mu_d=1.0,0.125,mean score,0.45325
+shortcut,mu_d=1.0,0.125,unanimity,0.0
+shortcut,mu_d=1.0,0.1667,mean rank,0.0
+shortcut,mu_d=1.0,0.1667,median rank,0.0
+shortcut,mu_d=1.0,0.1667,top-k votes,0.0
+shortcut,mu_d=1.0,0.1667,mean score,0.8595
+shortcut,mu_d=1.0,0.1667,unanimity,0.0
+shortcut,mu_d=1.0,0.2083,mean rank,0.0
+shortcut,mu_d=1.0,0.2083,median rank,0.0
+shortcut,mu_d=1.0,0.2083,top-k votes,0.0
+shortcut,mu_d=1.0,0.2083,mean score,0.97875
+shortcut,mu_d=1.0,0.2083,unanimity,0.0
+shortcut,mu_d=1.0,0.25,mean rank,0.0
+shortcut,mu_d=1.0,0.25,median rank,0.0
+shortcut,mu_d=1.0,0.25,top-k votes,0.00225
+shortcut,mu_d=1.0,0.25,mean score,0.99725
+shortcut,mu_d=1.0,0.25,unanimity,0.0
+shortcut,mu_d=1.0,0.2917,mean rank,0.0
+shortcut,mu_d=1.0,0.2917,median rank,0.0
+shortcut,mu_d=1.0,0.2917,top-k votes,0.02625
+shortcut,mu_d=1.0,0.2917,mean score,1.0
+shortcut,mu_d=1.0,0.2917,unanimity,0.0
+shortcut,mu_d=1.0,0.3333,mean rank,0.0
+shortcut,mu_d=1.0,0.3333,median rank,0.0
+shortcut,mu_d=1.0,0.3333,top-k votes,0.12
+shortcut,mu_d=1.0,0.3333,mean score,1.0
+shortcut,mu_d=1.0,0.3333,unanimity,0.0
+shortcut,mu_d=1.0,0.375,mean rank,0.0
+shortcut,mu_d=1.0,0.375,median rank,0.0005
+shortcut,mu_d=1.0,0.375,top-k votes,0.33075
+shortcut,mu_d=1.0,0.375,mean score,1.0
+shortcut,mu_d=1.0,0.375,unanimity,0.0
+shortcut,mu_d=1.0,0.4167,mean rank,0.001
+shortcut,mu_d=1.0,0.4167,median rank,0.0065
+shortcut,mu_d=1.0,0.4167,top-k votes,0.61325
+shortcut,mu_d=1.0,0.4167,mean score,1.0
+shortcut,mu_d=1.0,0.4167,unanimity,0.0
+shortcut,mu_d=1.0,0.4583,mean rank,0.007
+shortcut,mu_d=1.0,0.4583,median rank,0.058
+shortcut,mu_d=1.0,0.4583,top-k votes,0.84925
+shortcut,mu_d=1.0,0.4583,mean score,1.0
+shortcut,mu_d=1.0,0.4583,unanimity,0.0
+shortcut,mu_d=1.0,0.5,mean rank,0.04175
+shortcut,mu_d=1.0,0.5,median rank,0.57075
+shortcut,mu_d=1.0,0.5,top-k votes,0.96175
+shortcut,mu_d=1.0,0.5,mean score,1.0
+shortcut,mu_d=1.0,0.5,unanimity,0.0
+shortcut,mu_d=1.0,0.5417,mean rank,0.15825
+shortcut,mu_d=1.0,0.5417,median rank,0.998
+shortcut,mu_d=1.0,0.5417,top-k votes,0.99475
+shortcut,mu_d=1.0,0.5417,mean score,1.0
+shortcut,mu_d=1.0,0.5417,unanimity,0.0
+shortcut,mu_d=1.0,0.5833,mean rank,0.43925
+shortcut,mu_d=1.0,0.5833,median rank,1.0
+shortcut,mu_d=1.0,0.5833,top-k votes,0.9995
+shortcut,mu_d=1.0,0.5833,mean score,1.0
+shortcut,mu_d=1.0,0.5833,unanimity,0.0
+shortcut,mu_d=1.0,0.625,mean rank,0.799
+shortcut,mu_d=1.0,0.625,median rank,1.0
+shortcut,mu_d=1.0,0.625,top-k votes,1.0
+shortcut,mu_d=1.0,0.625,mean score,1.0
+shortcut,mu_d=1.0,0.625,unanimity,0.0
+shortcut,mu_d=1.0,0.6667,mean rank,0.978
+shortcut,mu_d=1.0,0.6667,median rank,1.0
+shortcut,mu_d=1.0,0.6667,top-k votes,1.0
+shortcut,mu_d=1.0,0.6667,mean score,1.0
+shortcut,mu_d=1.0,0.6667,unanimity,0.0
+shortcut,mu_d=1.0,0.7083,mean rank,1.0
+shortcut,mu_d=1.0,0.7083,median rank,1.0
+shortcut,mu_d=1.0,0.7083,top-k votes,1.0
+shortcut,mu_d=1.0,0.7083,mean score,1.0
+shortcut,mu_d=1.0,0.7083,unanimity,0.0
+shortcut,mu_d=1.0,0.75,mean rank,1.0
+shortcut,mu_d=1.0,0.75,median rank,1.0
+shortcut,mu_d=1.0,0.75,top-k votes,1.0
+shortcut,mu_d=1.0,0.75,mean score,1.0
+shortcut,mu_d=1.0,0.75,unanimity,0.0
+shortcut,mu_d=1.0,0.7917,mean rank,1.0
+shortcut,mu_d=1.0,0.7917,median rank,1.0
+shortcut,mu_d=1.0,0.7917,top-k votes,1.0
+shortcut,mu_d=1.0,0.7917,mean score,1.0
+shortcut,mu_d=1.0,0.7917,unanimity,0.0
+shortcut,mu_d=1.0,0.8333,mean rank,1.0
+shortcut,mu_d=1.0,0.8333,median rank,1.0
+shortcut,mu_d=1.0,0.8333,top-k votes,1.0
+shortcut,mu_d=1.0,0.8333,mean score,1.0
+shortcut,mu_d=1.0,0.8333,unanimity,0.0
+shortcut,mu_d=1.0,0.875,mean rank,1.0
+shortcut,mu_d=1.0,0.875,median rank,1.0
+shortcut,mu_d=1.0,0.875,top-k votes,1.0
+shortcut,mu_d=1.0,0.875,mean score,1.0
+shortcut,mu_d=1.0,0.875,unanimity,0.0
+shortcut,mu_d=1.0,0.9167,mean rank,1.0
+shortcut,mu_d=1.0,0.9167,median rank,1.0
+shortcut,mu_d=1.0,0.9167,top-k votes,1.0
+shortcut,mu_d=1.0,0.9167,mean score,1.0
+shortcut,mu_d=1.0,0.9167,unanimity,0.0
+shortcut,mu_d=1.0,0.9583,mean rank,1.0
+shortcut,mu_d=1.0,0.9583,median rank,1.0
+shortcut,mu_d=1.0,0.9583,top-k votes,1.0
+shortcut,mu_d=1.0,0.9583,mean score,1.0
+shortcut,mu_d=1.0,0.9583,unanimity,0.0065
+shortcut,mu_d=1.0,1.0,mean rank,1.0
+shortcut,mu_d=1.0,1.0,median rank,1.0
+shortcut,mu_d=1.0,1.0,top-k votes,1.0
+shortcut,mu_d=1.0,1.0,mean score,1.0
+shortcut,mu_d=1.0,1.0,unanimity,0.932
+shortcut,mu_d=3.0,0.0,mean rank,0.0
+shortcut,mu_d=3.0,0.0,median rank,0.0
+shortcut,mu_d=3.0,0.0,top-k votes,0.0
+shortcut,mu_d=3.0,0.0,mean score,0.0
+shortcut,mu_d=3.0,0.0,unanimity,0.0
+shortcut,mu_d=3.0,0.0417,mean rank,0.0
+shortcut,mu_d=3.0,0.0417,median rank,0.0
+shortcut,mu_d=3.0,0.0417,top-k votes,0.0
+shortcut,mu_d=3.0,0.0417,mean score,0.0
+shortcut,mu_d=3.0,0.0417,unanimity,0.0
+shortcut,mu_d=3.0,0.0833,mean rank,0.0
+shortcut,mu_d=3.0,0.0833,median rank,0.0
+shortcut,mu_d=3.0,0.0833,top-k votes,0.0
+shortcut,mu_d=3.0,0.0833,mean score,0.0
+shortcut,mu_d=3.0,0.0833,unanimity,0.0
+shortcut,mu_d=3.0,0.125,mean rank,0.0
+shortcut,mu_d=3.0,0.125,median rank,0.0
+shortcut,mu_d=3.0,0.125,top-k votes,0.0
+shortcut,mu_d=3.0,0.125,mean score,0.0
+shortcut,mu_d=3.0,0.125,unanimity,0.0
+shortcut,mu_d=3.0,0.1667,mean rank,0.0
+shortcut,mu_d=3.0,0.1667,median rank,0.0
+shortcut,mu_d=3.0,0.1667,top-k votes,0.0
+shortcut,mu_d=3.0,0.1667,mean score,0.0
+shortcut,mu_d=3.0,0.1667,unanimity,0.0
+shortcut,mu_d=3.0,0.2083,mean rank,0.0
+shortcut,mu_d=3.0,0.2083,median rank,0.0
+shortcut,mu_d=3.0,0.2083,top-k votes,0.0
+shortcut,mu_d=3.0,0.2083,mean score,0.001
+shortcut,mu_d=3.0,0.2083,unanimity,0.0
+shortcut,mu_d=3.0,0.25,mean rank,0.0
+shortcut,mu_d=3.0,0.25,median rank,0.0
+shortcut,mu_d=3.0,0.25,top-k votes,0.0
+shortcut,mu_d=3.0,0.25,mean score,0.008
+shortcut,mu_d=3.0,0.25,unanimity,0.0
+shortcut,mu_d=3.0,0.2917,mean rank,0.0
+shortcut,mu_d=3.0,0.2917,median rank,0.0
+shortcut,mu_d=3.0,0.2917,top-k votes,0.0
+shortcut,mu_d=3.0,0.2917,mean score,0.03825
+shortcut,mu_d=3.0,0.2917,unanimity,0.0
+shortcut,mu_d=3.0,0.3333,mean rank,0.0
+shortcut,mu_d=3.0,0.3333,median rank,0.0
+shortcut,mu_d=3.0,0.3333,top-k votes,0.0
+shortcut,mu_d=3.0,0.3333,mean score,0.10625
+shortcut,mu_d=3.0,0.3333,unanimity,0.0
+shortcut,mu_d=3.0,0.375,mean rank,0.0
+shortcut,mu_d=3.0,0.375,median rank,0.0
+shortcut,mu_d=3.0,0.375,top-k votes,0.0
+shortcut,mu_d=3.0,0.375,mean score,0.21675
+shortcut,mu_d=3.0,0.375,unanimity,0.0
+shortcut,mu_d=3.0,0.4167,mean rank,0.0
+shortcut,mu_d=3.0,0.4167,median rank,0.0
+shortcut,mu_d=3.0,0.4167,top-k votes,0.0
+shortcut,mu_d=3.0,0.4167,mean score,0.3805
+shortcut,mu_d=3.0,0.4167,unanimity,0.0
+shortcut,mu_d=3.0,0.4583,mean rank,0.0
+shortcut,mu_d=3.0,0.4583,median rank,0.0
+shortcut,mu_d=3.0,0.4583,top-k votes,0.0
+shortcut,mu_d=3.0,0.4583,mean score,0.55275
+shortcut,mu_d=3.0,0.4583,unanimity,0.0
+shortcut,mu_d=3.0,0.5,mean rank,0.0
+shortcut,mu_d=3.0,0.5,median rank,0.0005
+shortcut,mu_d=3.0,0.5,top-k votes,0.0
+shortcut,mu_d=3.0,0.5,mean score,0.70825
+shortcut,mu_d=3.0,0.5,unanimity,0.0
+shortcut,mu_d=3.0,0.5417,mean rank,0.0
+shortcut,mu_d=3.0,0.5417,median rank,0.2025
+shortcut,mu_d=3.0,0.5417,top-k votes,0.001
+shortcut,mu_d=3.0,0.5417,mean score,0.828
+shortcut,mu_d=3.0,0.5417,unanimity,0.0
+shortcut,mu_d=3.0,0.5833,mean rank,0.0
+shortcut,mu_d=3.0,0.5833,median rank,0.457
+shortcut,mu_d=3.0,0.5833,top-k votes,0.00625
+shortcut,mu_d=3.0,0.5833,mean score,0.91075
+shortcut,mu_d=3.0,0.5833,unanimity,0.0
+shortcut,mu_d=3.0,0.625,mean rank,0.0
+shortcut,mu_d=3.0,0.625,median rank,0.66075
+shortcut,mu_d=3.0,0.625,top-k votes,0.0255
+shortcut,mu_d=3.0,0.625,mean score,0.95775
+shortcut,mu_d=3.0,0.625,unanimity,0.0
+shortcut,mu_d=3.0,0.6667,mean rank,0.0
+shortcut,mu_d=3.0,0.6667,median rank,0.808
+shortcut,mu_d=3.0,0.6667,top-k votes,0.0925
+shortcut,mu_d=3.0,0.6667,mean score,0.982
+shortcut,mu_d=3.0,0.6667,unanimity,0.0
+shortcut,mu_d=3.0,0.7083,mean rank,0.0
+shortcut,mu_d=3.0,0.7083,median rank,0.89975
+shortcut,mu_d=3.0,0.7083,top-k votes,0.271
+shortcut,mu_d=3.0,0.7083,mean score,0.99325
+shortcut,mu_d=3.0,0.7083,unanimity,0.0
+shortcut,mu_d=3.0,0.75,mean rank,0.0005
+shortcut,mu_d=3.0,0.75,median rank,0.95025
+shortcut,mu_d=3.0,0.75,top-k votes,0.53375
+shortcut,mu_d=3.0,0.75,mean score,0.998
+shortcut,mu_d=3.0,0.75,unanimity,0.0
+shortcut,mu_d=3.0,0.7917,mean rank,0.02
+shortcut,mu_d=3.0,0.7917,median rank,0.97425
+shortcut,mu_d=3.0,0.7917,top-k votes,0.77075
+shortcut,mu_d=3.0,0.7917,mean score,0.99925
+shortcut,mu_d=3.0,0.7917,unanimity,0.0
+shortcut,mu_d=3.0,0.8333,mean rank,0.177
+shortcut,mu_d=3.0,0.8333,median rank,0.9865
+shortcut,mu_d=3.0,0.8333,top-k votes,0.9145
+shortcut,mu_d=3.0,0.8333,mean score,0.99975
+shortcut,mu_d=3.0,0.8333,unanimity,0.0
+shortcut,mu_d=3.0,0.875,mean rank,0.677
+shortcut,mu_d=3.0,0.875,median rank,0.994
+shortcut,mu_d=3.0,0.875,top-k votes,0.97775
+shortcut,mu_d=3.0,0.875,mean score,1.0
+shortcut,mu_d=3.0,0.875,unanimity,0.0
+shortcut,mu_d=3.0,0.9167,mean rank,0.9735
+shortcut,mu_d=3.0,0.9167,median rank,0.9985
+shortcut,mu_d=3.0,0.9167,top-k votes,0.9935
+shortcut,mu_d=3.0,0.9167,mean score,1.0
+shortcut,mu_d=3.0,0.9167,unanimity,0.0
+shortcut,mu_d=3.0,0.9583,mean rank,0.99975
+shortcut,mu_d=3.0,0.9583,median rank,0.99975
+shortcut,mu_d=3.0,0.9583,top-k votes,0.9995
+shortcut,mu_d=3.0,0.9583,mean score,1.0
+shortcut,mu_d=3.0,0.9583,unanimity,0.0
+shortcut,mu_d=3.0,1.0,mean rank,1.0
+shortcut,mu_d=3.0,1.0,median rank,1.0
+shortcut,mu_d=3.0,1.0,top-k votes,0.99975
+shortcut,mu_d=3.0,1.0,mean score,1.0
+shortcut,mu_d=3.0,1.0,unanimity,0.27175
+shortcut,mu_u=2.5,0.0,mean rank,0.0
+shortcut,mu_u=2.5,0.0,median rank,0.0
+shortcut,mu_u=2.5,0.0,top-k votes,0.0
+shortcut,mu_u=2.5,0.0,mean score,0.0
+shortcut,mu_u=2.5,0.0,unanimity,0.0
+shortcut,mu_u=2.5,0.0417,mean rank,0.0
+shortcut,mu_u=2.5,0.0417,median rank,0.0
+shortcut,mu_u=2.5,0.0417,top-k votes,0.0
+shortcut,mu_u=2.5,0.0417,mean score,0.0
+shortcut,mu_u=2.5,0.0417,unanimity,0.0
+shortcut,mu_u=2.5,0.0833,mean rank,0.0
+shortcut,mu_u=2.5,0.0833,median rank,0.0
+shortcut,mu_u=2.5,0.0833,top-k votes,0.0
+shortcut,mu_u=2.5,0.0833,mean score,0.0
+shortcut,mu_u=2.5,0.0833,unanimity,0.0
+shortcut,mu_u=2.5,0.125,mean rank,0.0
+shortcut,mu_u=2.5,0.125,median rank,0.0
+shortcut,mu_u=2.5,0.125,top-k votes,0.0
+shortcut,mu_u=2.5,0.125,mean score,0.0
+shortcut,mu_u=2.5,0.125,unanimity,0.0
+shortcut,mu_u=2.5,0.1667,mean rank,0.0
+shortcut,mu_u=2.5,0.1667,median rank,0.0
+shortcut,mu_u=2.5,0.1667,top-k votes,0.0
+shortcut,mu_u=2.5,0.1667,mean score,0.0
+shortcut,mu_u=2.5,0.1667,unanimity,0.0
+shortcut,mu_u=2.5,0.2083,mean rank,0.0
+shortcut,mu_u=2.5,0.2083,median rank,0.0
+shortcut,mu_u=2.5,0.2083,top-k votes,0.0
+shortcut,mu_u=2.5,0.2083,mean score,0.0
+shortcut,mu_u=2.5,0.2083,unanimity,0.0
+shortcut,mu_u=2.5,0.25,mean rank,0.0
+shortcut,mu_u=2.5,0.25,median rank,0.0
+shortcut,mu_u=2.5,0.25,top-k votes,0.0
+shortcut,mu_u=2.5,0.25,mean score,0.0015
+shortcut,mu_u=2.5,0.25,unanimity,0.0
+shortcut,mu_u=2.5,0.2917,mean rank,0.0
+shortcut,mu_u=2.5,0.2917,median rank,0.0
+shortcut,mu_u=2.5,0.2917,top-k votes,0.0
+shortcut,mu_u=2.5,0.2917,mean score,0.006
+shortcut,mu_u=2.5,0.2917,unanimity,0.0
+shortcut,mu_u=2.5,0.3333,mean rank,0.0
+shortcut,mu_u=2.5,0.3333,median rank,0.0
+shortcut,mu_u=2.5,0.3333,top-k votes,0.00025
+shortcut,mu_u=2.5,0.3333,mean score,0.02525
+shortcut,mu_u=2.5,0.3333,unanimity,0.0
+shortcut,mu_u=2.5,0.375,mean rank,0.0
+shortcut,mu_u=2.5,0.375,median rank,0.0
+shortcut,mu_u=2.5,0.375,top-k votes,0.00025
+shortcut,mu_u=2.5,0.375,mean score,0.058
+shortcut,mu_u=2.5,0.375,unanimity,0.0
+shortcut,mu_u=2.5,0.4167,mean rank,0.0
+shortcut,mu_u=2.5,0.4167,median rank,0.0
+shortcut,mu_u=2.5,0.4167,top-k votes,0.00075
+shortcut,mu_u=2.5,0.4167,mean score,0.1135
+shortcut,mu_u=2.5,0.4167,unanimity,0.0
+shortcut,mu_u=2.5,0.4583,mean rank,0.0
+shortcut,mu_u=2.5,0.4583,median rank,0.0
+shortcut,mu_u=2.5,0.4583,top-k votes,0.003
+shortcut,mu_u=2.5,0.4583,mean score,0.185
+shortcut,mu_u=2.5,0.4583,unanimity,0.0
+shortcut,mu_u=2.5,0.5,mean rank,0.0
+shortcut,mu_u=2.5,0.5,median rank,0.00175
+shortcut,mu_u=2.5,0.5,top-k votes,0.01075
+shortcut,mu_u=2.5,0.5,mean score,0.2835
+shortcut,mu_u=2.5,0.5,unanimity,0.0
+shortcut,mu_u=2.5,0.5417,mean rank,0.0
+shortcut,mu_u=2.5,0.5417,median rank,0.04675
+shortcut,mu_u=2.5,0.5417,top-k votes,0.03
+shortcut,mu_u=2.5,0.5417,mean score,0.399
+shortcut,mu_u=2.5,0.5417,unanimity,0.0
+shortcut,mu_u=2.5,0.5833,mean rank,0.0
+shortcut,mu_u=2.5,0.5833,median rank,0.148
+shortcut,mu_u=2.5,0.5833,top-k votes,0.07425
+shortcut,mu_u=2.5,0.5833,mean score,0.5265
+shortcut,mu_u=2.5,0.5833,unanimity,0.0
+shortcut,mu_u=2.5,0.625,mean rank,0.0
+shortcut,mu_u=2.5,0.625,median rank,0.29625
+shortcut,mu_u=2.5,0.625,top-k votes,0.15325
+shortcut,mu_u=2.5,0.625,mean score,0.632
+shortcut,mu_u=2.5,0.625,unanimity,0.0
+shortcut,mu_u=2.5,0.6667,mean rank,0.0005
+shortcut,mu_u=2.5,0.6667,median rank,0.457
+shortcut,mu_u=2.5,0.6667,top-k votes,0.278
+shortcut,mu_u=2.5,0.6667,mean score,0.7365
+shortcut,mu_u=2.5,0.6667,unanimity,0.0
+shortcut,mu_u=2.5,0.7083,mean rank,0.003
+shortcut,mu_u=2.5,0.7083,median rank,0.6035
+shortcut,mu_u=2.5,0.7083,top-k votes,0.435
+shortcut,mu_u=2.5,0.7083,mean score,0.8185
+shortcut,mu_u=2.5,0.7083,unanimity,0.0
+shortcut,mu_u=2.5,0.75,mean rank,0.02175
+shortcut,mu_u=2.5,0.75,median rank,0.72575
+shortcut,mu_u=2.5,0.75,top-k votes,0.58225
+shortcut,mu_u=2.5,0.75,mean score,0.88825
+shortcut,mu_u=2.5,0.75,unanimity,0.0
+shortcut,mu_u=2.5,0.7917,mean rank,0.096
+shortcut,mu_u=2.5,0.7917,median rank,0.81975
+shortcut,mu_u=2.5,0.7917,top-k votes,0.71925
+shortcut,mu_u=2.5,0.7917,mean score,0.9305
+shortcut,mu_u=2.5,0.7917,unanimity,0.0
+shortcut,mu_u=2.5,0.8333,mean rank,0.3025
+shortcut,mu_u=2.5,0.8333,median rank,0.88625
+shortcut,mu_u=2.5,0.8333,top-k votes,0.83625
+shortcut,mu_u=2.5,0.8333,mean score,0.9585
+shortcut,mu_u=2.5,0.8333,unanimity,0.0
+shortcut,mu_u=2.5,0.875,mean rank,0.62525
+shortcut,mu_u=2.5,0.875,median rank,0.93225
+shortcut,mu_u=2.5,0.875,top-k votes,0.9095
+shortcut,mu_u=2.5,0.875,mean score,0.97575
+shortcut,mu_u=2.5,0.875,unanimity,0.0
+shortcut,mu_u=2.5,0.9167,mean rank,0.86325
+shortcut,mu_u=2.5,0.9167,median rank,0.96825
+shortcut,mu_u=2.5,0.9167,top-k votes,0.95525
+shortcut,mu_u=2.5,0.9167,mean score,0.99125
+shortcut,mu_u=2.5,0.9167,unanimity,0.0
+shortcut,mu_u=2.5,0.9583,mean rank,0.96825
+shortcut,mu_u=2.5,0.9583,median rank,0.98725
+shortcut,mu_u=2.5,0.9583,top-k votes,0.983
+shortcut,mu_u=2.5,0.9583,mean score,0.9945
+shortcut,mu_u=2.5,0.9583,unanimity,0.0
+shortcut,mu_u=2.5,1.0,mean rank,0.997
+shortcut,mu_u=2.5,1.0,median rank,0.99375
+shortcut,mu_u=2.5,1.0,top-k votes,0.99275
+shortcut,mu_u=2.5,1.0,mean score,0.997
+shortcut,mu_u=2.5,1.0,unanimity,0.00825
+shortcut,mu_u=6.0,0.0,mean rank,0.0
+shortcut,mu_u=6.0,0.0,median rank,0.0
+shortcut,mu_u=6.0,0.0,top-k votes,0.0
+shortcut,mu_u=6.0,0.0,mean score,0.0
+shortcut,mu_u=6.0,0.0,unanimity,0.0
+shortcut,mu_u=6.0,0.0417,mean rank,0.0
+shortcut,mu_u=6.0,0.0417,median rank,0.0
+shortcut,mu_u=6.0,0.0417,top-k votes,0.0
+shortcut,mu_u=6.0,0.0417,mean score,0.0
+shortcut,mu_u=6.0,0.0417,unanimity,0.0
+shortcut,mu_u=6.0,0.0833,mean rank,0.0
+shortcut,mu_u=6.0,0.0833,median rank,0.0
+shortcut,mu_u=6.0,0.0833,top-k votes,0.0
+shortcut,mu_u=6.0,0.0833,mean score,0.00175
+shortcut,mu_u=6.0,0.0833,unanimity,0.0
+shortcut,mu_u=6.0,0.125,mean rank,0.0
+shortcut,mu_u=6.0,0.125,median rank,0.0
+shortcut,mu_u=6.0,0.125,top-k votes,0.0
+shortcut,mu_u=6.0,0.125,mean score,0.207
+shortcut,mu_u=6.0,0.125,unanimity,0.0
+shortcut,mu_u=6.0,0.1667,mean rank,0.0
+shortcut,mu_u=6.0,0.1667,median rank,0.0
+shortcut,mu_u=6.0,0.1667,top-k votes,0.0
+shortcut,mu_u=6.0,0.1667,mean score,0.885
+shortcut,mu_u=6.0,0.1667,unanimity,0.0
+shortcut,mu_u=6.0,0.2083,mean rank,0.0
+shortcut,mu_u=6.0,0.2083,median rank,0.0
+shortcut,mu_u=6.0,0.2083,top-k votes,0.0
+shortcut,mu_u=6.0,0.2083,mean score,0.9965
+shortcut,mu_u=6.0,0.2083,unanimity,0.0
+shortcut,mu_u=6.0,0.25,mean rank,0.0
+shortcut,mu_u=6.0,0.25,median rank,0.0
+shortcut,mu_u=6.0,0.25,top-k votes,0.0
+shortcut,mu_u=6.0,0.25,mean score,1.0
+shortcut,mu_u=6.0,0.25,unanimity,0.0
+shortcut,mu_u=6.0,0.2917,mean rank,0.0
+shortcut,mu_u=6.0,0.2917,median rank,0.0
+shortcut,mu_u=6.0,0.2917,top-k votes,0.0
+shortcut,mu_u=6.0,0.2917,mean score,1.0
+shortcut,mu_u=6.0,0.2917,unanimity,0.0
+shortcut,mu_u=6.0,0.3333,mean rank,0.0
+shortcut,mu_u=6.0,0.3333,median rank,0.0
+shortcut,mu_u=6.0,0.3333,top-k votes,0.0005
+shortcut,mu_u=6.0,0.3333,mean score,1.0
+shortcut,mu_u=6.0,0.3333,unanimity,0.0
+shortcut,mu_u=6.0,0.375,mean rank,0.0
+shortcut,mu_u=6.0,0.375,median rank,0.0
+shortcut,mu_u=6.0,0.375,top-k votes,0.0005
+shortcut,mu_u=6.0,0.375,mean score,1.0
+shortcut,mu_u=6.0,0.375,unanimity,0.0
+shortcut,mu_u=6.0,0.4167,mean rank,0.0
+shortcut,mu_u=6.0,0.4167,median rank,0.0
+shortcut,mu_u=6.0,0.4167,top-k votes,0.00375
+shortcut,mu_u=6.0,0.4167,mean score,1.0
+shortcut,mu_u=6.0,0.4167,unanimity,0.0
+shortcut,mu_u=6.0,0.4583,mean rank,0.0
+shortcut,mu_u=6.0,0.4583,median rank,0.00125
+shortcut,mu_u=6.0,0.4583,top-k votes,0.01625
+shortcut,mu_u=6.0,0.4583,mean score,1.0
+shortcut,mu_u=6.0,0.4583,unanimity,0.0
+shortcut,mu_u=6.0,0.5,mean rank,0.0
+shortcut,mu_u=6.0,0.5,median rank,0.1475
+shortcut,mu_u=6.0,0.5,top-k votes,0.06125
+shortcut,mu_u=6.0,0.5,mean score,1.0
+shortcut,mu_u=6.0,0.5,unanimity,0.0
+shortcut,mu_u=6.0,0.5417,mean rank,0.0
+shortcut,mu_u=6.0,0.5417,median rank,1.0
+shortcut,mu_u=6.0,0.5417,top-k votes,0.16825
+shortcut,mu_u=6.0,0.5417,mean score,1.0
+shortcut,mu_u=6.0,0.5417,unanimity,0.0
+shortcut,mu_u=6.0,0.5833,mean rank,0.0
+shortcut,mu_u=6.0,0.5833,median rank,1.0
+shortcut,mu_u=6.0,0.5833,top-k votes,0.38875
+shortcut,mu_u=6.0,0.5833,mean score,1.0
+shortcut,mu_u=6.0,0.5833,unanimity,0.0
+shortcut,mu_u=6.0,0.625,mean rank,0.00275
+shortcut,mu_u=6.0,0.625,median rank,1.0
+shortcut,mu_u=6.0,0.625,top-k votes,0.69975
+shortcut,mu_u=6.0,0.625,mean score,1.0
+shortcut,mu_u=6.0,0.625,unanimity,0.0
+shortcut,mu_u=6.0,0.6667,mean rank,0.039
+shortcut,mu_u=6.0,0.6667,median rank,1.0
+shortcut,mu_u=6.0,0.6667,top-k votes,0.9225
+shortcut,mu_u=6.0,0.6667,mean score,1.0
+shortcut,mu_u=6.0,0.6667,unanimity,0.0
+shortcut,mu_u=6.0,0.7083,mean rank,0.23625
+shortcut,mu_u=6.0,0.7083,median rank,1.0
+shortcut,mu_u=6.0,0.7083,top-k votes,0.99525
+shortcut,mu_u=6.0,0.7083,mean score,1.0
+shortcut,mu_u=6.0,0.7083,unanimity,0.0
+shortcut,mu_u=6.0,0.75,mean rank,0.73575
+shortcut,mu_u=6.0,0.75,median rank,1.0
+shortcut,mu_u=6.0,0.75,top-k votes,1.0
+shortcut,mu_u=6.0,0.75,mean score,1.0
+shortcut,mu_u=6.0,0.75,unanimity,0.0
+shortcut,mu_u=6.0,0.7917,mean rank,0.99575
+shortcut,mu_u=6.0,0.7917,median rank,1.0
+shortcut,mu_u=6.0,0.7917,top-k votes,1.0
+shortcut,mu_u=6.0,0.7917,mean score,1.0
+shortcut,mu_u=6.0,0.7917,unanimity,0.0
+shortcut,mu_u=6.0,0.8333,mean rank,1.0
+shortcut,mu_u=6.0,0.8333,median rank,1.0
+shortcut,mu_u=6.0,0.8333,top-k votes,1.0
+shortcut,mu_u=6.0,0.8333,mean score,1.0
+shortcut,mu_u=6.0,0.8333,unanimity,0.0
+shortcut,mu_u=6.0,0.875,mean rank,1.0
+shortcut,mu_u=6.0,0.875,median rank,1.0
+shortcut,mu_u=6.0,0.875,top-k votes,1.0
+shortcut,mu_u=6.0,0.875,mean score,1.0
+shortcut,mu_u=6.0,0.875,unanimity,0.0
+shortcut,mu_u=6.0,0.9167,mean rank,1.0
+shortcut,mu_u=6.0,0.9167,median rank,1.0
+shortcut,mu_u=6.0,0.9167,top-k votes,1.0
+shortcut,mu_u=6.0,0.9167,mean score,1.0
+shortcut,mu_u=6.0,0.9167,unanimity,0.0
+shortcut,mu_u=6.0,0.9583,mean rank,1.0
+shortcut,mu_u=6.0,0.9583,median rank,1.0
+shortcut,mu_u=6.0,0.9583,top-k votes,1.0
+shortcut,mu_u=6.0,0.9583,mean score,1.0
+shortcut,mu_u=6.0,0.9583,unanimity,0.00075
+shortcut,mu_u=6.0,1.0,mean rank,1.0
+shortcut,mu_u=6.0,1.0,median rank,1.0
+shortcut,mu_u=6.0,1.0,top-k votes,1.0
+shortcut,mu_u=6.0,1.0,mean score,1.0
+shortcut,mu_u=6.0,1.0,unanimity,0.9995
+shortcut,mu_n=0.0,0.0,mean rank,0.0
+shortcut,mu_n=0.0,0.0,median rank,0.0
+shortcut,mu_n=0.0,0.0,top-k votes,0.0
+shortcut,mu_n=0.0,0.0,mean score,0.0
+shortcut,mu_n=0.0,0.0,unanimity,0.0
+shortcut,mu_n=0.0,0.0417,mean rank,0.0
+shortcut,mu_n=0.0,0.0417,median rank,0.0
+shortcut,mu_n=0.0,0.0417,top-k votes,0.0
+shortcut,mu_n=0.0,0.0417,mean score,0.0
+shortcut,mu_n=0.0,0.0417,unanimity,0.0
+shortcut,mu_n=0.0,0.0833,mean rank,0.0
+shortcut,mu_n=0.0,0.0833,median rank,0.0
+shortcut,mu_n=0.0,0.0833,top-k votes,0.0
+shortcut,mu_n=0.0,0.0833,mean score,0.00125
+shortcut,mu_n=0.0,0.0833,unanimity,0.0
+shortcut,mu_n=0.0,0.125,mean rank,0.0
+shortcut,mu_n=0.0,0.125,median rank,0.0
+shortcut,mu_n=0.0,0.125,top-k votes,0.0
+shortcut,mu_n=0.0,0.125,mean score,0.0335
+shortcut,mu_n=0.0,0.125,unanimity,0.0
+shortcut,mu_n=0.0,0.1667,mean rank,0.0
+shortcut,mu_n=0.0,0.1667,median rank,0.0
+shortcut,mu_n=0.0,0.1667,top-k votes,0.00025
+shortcut,mu_n=0.0,0.1667,mean score,0.1945
+shortcut,mu_n=0.0,0.1667,unanimity,0.0
+shortcut,mu_n=0.0,0.2083,mean rank,0.0
+shortcut,mu_n=0.0,0.2083,median rank,0.0
+shortcut,mu_n=0.0,0.2083,top-k votes,0.00025
+shortcut,mu_n=0.0,0.2083,mean score,0.47575
+shortcut,mu_n=0.0,0.2083,unanimity,0.0
+shortcut,mu_n=0.0,0.25,mean rank,0.0
+shortcut,mu_n=0.0,0.25,median rank,0.00025
+shortcut,mu_n=0.0,0.25,top-k votes,0.00075
+shortcut,mu_n=0.0,0.25,mean score,0.74075
+shortcut,mu_n=0.0,0.25,unanimity,0.0
+shortcut,mu_n=0.0,0.2917,mean rank,0.0
+shortcut,mu_n=0.0,0.2917,median rank,0.0005
+shortcut,mu_n=0.0,0.2917,top-k votes,0.00125
+shortcut,mu_n=0.0,0.2917,mean score,0.9005
+shortcut,mu_n=0.0,0.2917,unanimity,0.0
+shortcut,mu_n=0.0,0.3333,mean rank,0.0
+shortcut,mu_n=0.0,0.3333,median rank,0.002
+shortcut,mu_n=0.0,0.3333,top-k votes,0.00425
+shortcut,mu_n=0.0,0.3333,mean score,0.97025
+shortcut,mu_n=0.0,0.3333,unanimity,0.0
+shortcut,mu_n=0.0,0.375,mean rank,0.00025
+shortcut,mu_n=0.0,0.375,median rank,0.01625
+shortcut,mu_n=0.0,0.375,top-k votes,0.01475
+shortcut,mu_n=0.0,0.375,mean score,0.993
+shortcut,mu_n=0.0,0.375,unanimity,0.0
+shortcut,mu_n=0.0,0.4167,mean rank,0.0025
+shortcut,mu_n=0.0,0.4167,median rank,0.056
+shortcut,mu_n=0.0,0.4167,top-k votes,0.04
+shortcut,mu_n=0.0,0.4167,mean score,0.99775
+shortcut,mu_n=0.0,0.4167,unanimity,0.0
+shortcut,mu_n=0.0,0.4583,mean rank,0.008
+shortcut,mu_n=0.0,0.4583,median rank,0.22
+shortcut,mu_n=0.0,0.4583,top-k votes,0.09425
+shortcut,mu_n=0.0,0.4583,mean score,1.0
+shortcut,mu_n=0.0,0.4583,unanimity,0.0
+shortcut,mu_n=0.0,0.5,mean rank,0.03225
+shortcut,mu_n=0.0,0.5,median rank,0.623
+shortcut,mu_n=0.0,0.5,top-k votes,0.19575
+shortcut,mu_n=0.0,0.5,mean score,1.0
+shortcut,mu_n=0.0,0.5,unanimity,0.0
+shortcut,mu_n=0.0,0.5417,mean rank,0.0875
+shortcut,mu_n=0.0,0.5417,median rank,0.9305
+shortcut,mu_n=0.0,0.5417,top-k votes,0.3535
+shortcut,mu_n=0.0,0.5417,mean score,1.0
+shortcut,mu_n=0.0,0.5417,unanimity,0.0
+shortcut,mu_n=0.0,0.5833,mean rank,0.20575
+shortcut,mu_n=0.0,0.5833,median rank,0.99
+shortcut,mu_n=0.0,0.5833,top-k votes,0.5845
+shortcut,mu_n=0.0,0.5833,mean score,1.0
+shortcut,mu_n=0.0,0.5833,unanimity,0.0
+shortcut,mu_n=0.0,0.625,mean rank,0.4095
+shortcut,mu_n=0.0,0.625,median rank,0.99875
+shortcut,mu_n=0.0,0.625,top-k votes,0.81075
+shortcut,mu_n=0.0,0.625,mean score,1.0
+shortcut,mu_n=0.0,0.625,unanimity,0.0
+shortcut,mu_n=0.0,0.6667,mean rank,0.6645
+shortcut,mu_n=0.0,0.6667,median rank,0.99975
+shortcut,mu_n=0.0,0.6667,top-k votes,0.9455
+shortcut,mu_n=0.0,0.6667,mean score,1.0
+shortcut,mu_n=0.0,0.6667,unanimity,0.0
+shortcut,mu_n=0.0,0.7083,mean rank,0.88
+shortcut,mu_n=0.0,0.7083,median rank,1.0
+shortcut,mu_n=0.0,0.7083,top-k votes,0.993
+shortcut,mu_n=0.0,0.7083,mean score,1.0
+shortcut,mu_n=0.0,0.7083,unanimity,0.0
+shortcut,mu_n=0.0,0.75,mean rank,0.975
+shortcut,mu_n=0.0,0.75,median rank,1.0
+shortcut,mu_n=0.0,0.75,top-k votes,0.999
+shortcut,mu_n=0.0,0.75,mean score,1.0
+shortcut,mu_n=0.0,0.75,unanimity,0.0
+shortcut,mu_n=0.0,0.7917,mean rank,0.9975
+shortcut,mu_n=0.0,0.7917,median rank,1.0
+shortcut,mu_n=0.0,0.7917,top-k votes,1.0
+shortcut,mu_n=0.0,0.7917,mean score,1.0
+shortcut,mu_n=0.0,0.7917,unanimity,0.0
+shortcut,mu_n=0.0,0.8333,mean rank,1.0
+shortcut,mu_n=0.0,0.8333,median rank,1.0
+shortcut,mu_n=0.0,0.8333,top-k votes,1.0
+shortcut,mu_n=0.0,0.8333,mean score,1.0
+shortcut,mu_n=0.0,0.8333,unanimity,0.0
+shortcut,mu_n=0.0,0.875,mean rank,1.0
+shortcut,mu_n=0.0,0.875,median rank,1.0
+shortcut,mu_n=0.0,0.875,top-k votes,1.0
+shortcut,mu_n=0.0,0.875,mean score,1.0
+shortcut,mu_n=0.0,0.875,unanimity,0.00075
+shortcut,mu_n=0.0,0.9167,mean rank,1.0
+shortcut,mu_n=0.0,0.9167,median rank,1.0
+shortcut,mu_n=0.0,0.9167,top-k votes,1.0
+shortcut,mu_n=0.0,0.9167,mean score,1.0
+shortcut,mu_n=0.0,0.9167,unanimity,0.004
+shortcut,mu_n=0.0,0.9583,mean rank,1.0
+shortcut,mu_n=0.0,0.9583,median rank,1.0
+shortcut,mu_n=0.0,0.9583,top-k votes,1.0
+shortcut,mu_n=0.0,0.9583,mean score,1.0
+shortcut,mu_n=0.0,0.9583,unanimity,0.05925
+shortcut,mu_n=0.0,1.0,mean rank,1.0
+shortcut,mu_n=0.0,1.0,median rank,1.0
+shortcut,mu_n=0.0,1.0,top-k votes,1.0
+shortcut,mu_n=0.0,1.0,mean score,1.0
+shortcut,mu_n=0.0,1.0,unanimity,0.7675
+"true driver, read by c",equal strength,0.0,mean rank,0.0
+"shortcut, read by all",equal strength,0.0,mean rank,1.0
+"true driver, read by c",equal strength,0.0,median rank,0.0
+"shortcut, read by all",equal strength,0.0,median rank,1.0
+"true driver, read by c",equal strength,0.0,top-k votes,0.0
+"shortcut, read by all",equal strength,0.0,top-k votes,1.0
+"true driver, read by c",equal strength,0.0,mean score,0.0
+"shortcut, read by all",equal strength,0.0,mean score,1.0
+"true driver, read by c",equal strength,0.0,unanimity,0.0
+"shortcut, read by all",equal strength,0.0,unanimity,0.00175
+"true driver, read by c",equal strength,0.0417,mean rank,0.0
+"shortcut, read by all",equal strength,0.0417,mean rank,1.0
+"true driver, read by c",equal strength,0.0417,median rank,0.0
+"shortcut, read by all",equal strength,0.0417,median rank,1.0
+"true driver, read by c",equal strength,0.0417,top-k votes,0.0
+"shortcut, read by all",equal strength,0.0417,top-k votes,1.0
+"true driver, read by c",equal strength,0.0417,mean score,0.0
+"shortcut, read by all",equal strength,0.0417,mean score,1.0
+"true driver, read by c",equal strength,0.0417,unanimity,0.0
+"shortcut, read by all",equal strength,0.0417,unanimity,0.00175
+"true driver, read by c",equal strength,0.0833,mean rank,0.0
+"shortcut, read by all",equal strength,0.0833,mean rank,1.0
+"true driver, read by c",equal strength,0.0833,median rank,0.0
+"shortcut, read by all",equal strength,0.0833,median rank,1.0
+"true driver, read by c",equal strength,0.0833,top-k votes,0.0
+"shortcut, read by all",equal strength,0.0833,top-k votes,1.0
+"true driver, read by c",equal strength,0.0833,mean score,0.0
+"shortcut, read by all",equal strength,0.0833,mean score,1.0
+"true driver, read by c",equal strength,0.0833,unanimity,0.0
+"shortcut, read by all",equal strength,0.0833,unanimity,0.0015
+"true driver, read by c",equal strength,0.125,mean rank,0.0
+"shortcut, read by all",equal strength,0.125,mean rank,1.0
+"true driver, read by c",equal strength,0.125,median rank,0.0
+"shortcut, read by all",equal strength,0.125,median rank,1.0
+"true driver, read by c",equal strength,0.125,top-k votes,0.0
+"shortcut, read by all",equal strength,0.125,top-k votes,1.0
+"true driver, read by c",equal strength,0.125,mean score,0.00025
+"shortcut, read by all",equal strength,0.125,mean score,1.0
+"true driver, read by c",equal strength,0.125,unanimity,0.0
+"shortcut, read by all",equal strength,0.125,unanimity,0.00125
+"true driver, read by c",equal strength,0.1667,mean rank,0.0
+"shortcut, read by all",equal strength,0.1667,mean rank,1.0
+"true driver, read by c",equal strength,0.1667,median rank,0.0
+"shortcut, read by all",equal strength,0.1667,median rank,1.0
+"true driver, read by c",equal strength,0.1667,top-k votes,0.0
+"shortcut, read by all",equal strength,0.1667,top-k votes,1.0
+"true driver, read by c",equal strength,0.1667,mean score,0.00025
+"shortcut, read by all",equal strength,0.1667,mean score,1.0
+"true driver, read by c",equal strength,0.1667,unanimity,0.0
+"shortcut, read by all",equal strength,0.1667,unanimity,0.001
+"true driver, read by c",equal strength,0.2083,mean rank,0.0
+"shortcut, read by all",equal strength,0.2083,mean rank,1.0
+"true driver, read by c",equal strength,0.2083,median rank,0.0
+"shortcut, read by all",equal strength,0.2083,median rank,1.0
+"true driver, read by c",equal strength,0.2083,top-k votes,0.0
+"shortcut, read by all",equal strength,0.2083,top-k votes,1.0
+"true driver, read by c",equal strength,0.2083,mean score,0.00075
+"shortcut, read by all",equal strength,0.2083,mean score,1.0
+"true driver, read by c",equal strength,0.2083,unanimity,0.0
+"shortcut, read by all",equal strength,0.2083,unanimity,0.001
+"true driver, read by c",equal strength,0.25,mean rank,0.0
+"shortcut, read by all",equal strength,0.25,mean rank,1.0
+"true driver, read by c",equal strength,0.25,median rank,0.0
+"shortcut, read by all",equal strength,0.25,median rank,1.0
+"true driver, read by c",equal strength,0.25,top-k votes,0.0
+"shortcut, read by all",equal strength,0.25,top-k votes,1.0
+"true driver, read by c",equal strength,0.25,mean score,0.0015
+"shortcut, read by all",equal strength,0.25,mean score,1.0
+"true driver, read by c",equal strength,0.25,unanimity,0.0
+"shortcut, read by all",equal strength,0.25,unanimity,0.001
+"true driver, read by c",equal strength,0.2917,mean rank,0.0
+"shortcut, read by all",equal strength,0.2917,mean rank,1.0
+"true driver, read by c",equal strength,0.2917,median rank,0.0
+"shortcut, read by all",equal strength,0.2917,median rank,1.0
+"true driver, read by c",equal strength,0.2917,top-k votes,0.0
+"shortcut, read by all",equal strength,0.2917,top-k votes,1.0
+"true driver, read by c",equal strength,0.2917,mean score,0.0055
+"shortcut, read by all",equal strength,0.2917,mean score,0.999
+"true driver, read by c",equal strength,0.2917,unanimity,0.0
+"shortcut, read by all",equal strength,0.2917,unanimity,0.001
+"true driver, read by c",equal strength,0.3333,mean rank,0.0
+"shortcut, read by all",equal strength,0.3333,mean rank,1.0
+"true driver, read by c",equal strength,0.3333,median rank,0.00025
+"shortcut, read by all",equal strength,0.3333,median rank,1.0
+"true driver, read by c",equal strength,0.3333,top-k votes,0.00025
+"shortcut, read by all",equal strength,0.3333,top-k votes,0.99975
+"true driver, read by c",equal strength,0.3333,mean score,0.01
+"shortcut, read by all",equal strength,0.3333,mean score,0.99825
+"true driver, read by c",equal strength,0.3333,unanimity,0.0
+"shortcut, read by all",equal strength,0.3333,unanimity,0.001
+"true driver, read by c",equal strength,0.375,mean rank,0.0
+"shortcut, read by all",equal strength,0.375,mean rank,1.0
+"true driver, read by c",equal strength,0.375,median rank,0.00025
+"shortcut, read by all",equal strength,0.375,median rank,1.0
+"true driver, read by c",equal strength,0.375,top-k votes,0.00075
+"shortcut, read by all",equal strength,0.375,top-k votes,0.99975
+"true driver, read by c",equal strength,0.375,mean score,0.018
+"shortcut, read by all",equal strength,0.375,mean score,0.99675
+"true driver, read by c",equal strength,0.375,unanimity,0.0
+"shortcut, read by all",equal strength,0.375,unanimity,0.001
+"true driver, read by c",equal strength,0.4167,mean rank,0.0
+"shortcut, read by all",equal strength,0.4167,mean rank,1.0
+"true driver, read by c",equal strength,0.4167,median rank,0.00275
+"shortcut, read by all",equal strength,0.4167,median rank,0.99975
+"true driver, read by c",equal strength,0.4167,top-k votes,0.0045
+"shortcut, read by all",equal strength,0.4167,top-k votes,0.999
+"true driver, read by c",equal strength,0.4167,mean score,0.0285
+"shortcut, read by all",equal strength,0.4167,mean score,0.99425
+"true driver, read by c",equal strength,0.4167,unanimity,0.0
+"shortcut, read by all",equal strength,0.4167,unanimity,0.00075
+"true driver, read by c",equal strength,0.4583,mean rank,0.0
+"shortcut, read by all",equal strength,0.4583,mean rank,1.0
+"true driver, read by c",equal strength,0.4583,median rank,0.00575
+"shortcut, read by all",equal strength,0.4583,median rank,0.99875
+"true driver, read by c",equal strength,0.4583,top-k votes,0.00725
+"shortcut, read by all",equal strength,0.4583,top-k votes,0.99775
+"true driver, read by c",equal strength,0.4583,mean score,0.04625
+"shortcut, read by all",equal strength,0.4583,mean score,0.99025
+"true driver, read by c",equal strength,0.4583,unanimity,0.0
+"shortcut, read by all",equal strength,0.4583,unanimity,0.00075
+"true driver, read by c",equal strength,0.5,mean rank,0.0005
+"shortcut, read by all",equal strength,0.5,mean rank,1.0
+"true driver, read by c",equal strength,0.5,median rank,0.012
+"shortcut, read by all",equal strength,0.5,median rank,0.9975
+"true driver, read by c",equal strength,0.5,top-k votes,0.01375
+"shortcut, read by all",equal strength,0.5,top-k votes,0.9965
+"true driver, read by c",equal strength,0.5,mean score,0.07275
+"shortcut, read by all",equal strength,0.5,mean score,0.9835
+"true driver, read by c",equal strength,0.5,unanimity,0.0
+"shortcut, read by all",equal strength,0.5,unanimity,0.00075
+"true driver, read by c",equal strength,0.5417,mean rank,0.00125
+"shortcut, read by all",equal strength,0.5417,mean rank,0.99975
+"true driver, read by c",equal strength,0.5417,median rank,0.025
+"shortcut, read by all",equal strength,0.5417,median rank,0.99375
+"true driver, read by c",equal strength,0.5417,top-k votes,0.02475
+"shortcut, read by all",equal strength,0.5417,top-k votes,0.9935
+"true driver, read by c",equal strength,0.5417,mean score,0.10825
+"shortcut, read by all",equal strength,0.5417,mean score,0.9765
+"true driver, read by c",equal strength,0.5417,unanimity,0.0
+"shortcut, read by all",equal strength,0.5417,unanimity,0.00075
+"true driver, read by c",equal strength,0.5833,mean rank,0.003
+"shortcut, read by all",equal strength,0.5833,mean rank,0.99975
+"true driver, read by c",equal strength,0.5833,median rank,0.051
+"shortcut, read by all",equal strength,0.5833,median rank,0.9885
+"true driver, read by c",equal strength,0.5833,top-k votes,0.045
+"shortcut, read by all",equal strength,0.5833,top-k votes,0.989
+"true driver, read by c",equal strength,0.5833,mean score,0.15425
+"shortcut, read by all",equal strength,0.5833,mean score,0.96525
+"true driver, read by c",equal strength,0.5833,unanimity,0.0
+"shortcut, read by all",equal strength,0.5833,unanimity,0.00075
+"true driver, read by c",equal strength,0.625,mean rank,0.00875
+"shortcut, read by all",equal strength,0.625,mean rank,0.999
+"true driver, read by c",equal strength,0.625,median rank,0.08775
+"shortcut, read by all",equal strength,0.625,median rank,0.982
+"true driver, read by c",equal strength,0.625,top-k votes,0.079
+"shortcut, read by all",equal strength,0.625,top-k votes,0.98075
+"true driver, read by c",equal strength,0.625,mean score,0.20725
+"shortcut, read by all",equal strength,0.625,mean score,0.9505
+"true driver, read by c",equal strength,0.625,unanimity,0.0
+"shortcut, read by all",equal strength,0.625,unanimity,0.0005
+"true driver, read by c",equal strength,0.6667,mean rank,0.02175
+"shortcut, read by all",equal strength,0.6667,mean rank,0.996
+"true driver, read by c",equal strength,0.6667,median rank,0.133
+"shortcut, read by all",equal strength,0.6667,median rank,0.9725
+"true driver, read by c",equal strength,0.6667,top-k votes,0.1215
+"shortcut, read by all",equal strength,0.6667,top-k votes,0.969
+"true driver, read by c",equal strength,0.6667,mean score,0.2675
+"shortcut, read by all",equal strength,0.6667,mean score,0.9355
+"true driver, read by c",equal strength,0.6667,unanimity,0.0
+"shortcut, read by all",equal strength,0.6667,unanimity,0.0005
+"true driver, read by c",equal strength,0.7083,mean rank,0.045
+"shortcut, read by all",equal strength,0.7083,mean rank,0.989
+"true driver, read by c",equal strength,0.7083,median rank,0.19575
+"shortcut, read by all",equal strength,0.7083,median rank,0.95625
+"true driver, read by c",equal strength,0.7083,top-k votes,0.1815
+"shortcut, read by all",equal strength,0.7083,top-k votes,0.95525
+"true driver, read by c",equal strength,0.7083,mean score,0.335
+"shortcut, read by all",equal strength,0.7083,mean score,0.91675
+"true driver, read by c",equal strength,0.7083,unanimity,0.0
+"shortcut, read by all",equal strength,0.7083,unanimity,0.0005
+"true driver, read by c",equal strength,0.75,mean rank,0.087
+"shortcut, read by all",equal strength,0.75,mean rank,0.979
+"true driver, read by c",equal strength,0.75,median rank,0.27425
+"shortcut, read by all",equal strength,0.75,median rank,0.937
+"true driver, read by c",equal strength,0.75,top-k votes,0.2545
+"shortcut, read by all",equal strength,0.75,top-k votes,0.937
+"true driver, read by c",equal strength,0.75,mean score,0.40975
+"shortcut, read by all",equal strength,0.75,mean score,0.89825
+"true driver, read by c",equal strength,0.75,unanimity,0.0
+"shortcut, read by all",equal strength,0.75,unanimity,0.0005
+"true driver, read by c",equal strength,0.7917,mean rank,0.1555
+"shortcut, read by all",equal strength,0.7917,mean rank,0.96175
+"true driver, read by c",equal strength,0.7917,median rank,0.36725
+"shortcut, read by all",equal strength,0.7917,median rank,0.918
+"true driver, read by c",equal strength,0.7917,top-k votes,0.346
+"shortcut, read by all",equal strength,0.7917,top-k votes,0.91425
+"true driver, read by c",equal strength,0.7917,mean score,0.47925
+"shortcut, read by all",equal strength,0.7917,mean score,0.8825
+"true driver, read by c",equal strength,0.7917,unanimity,0.0
+"shortcut, read by all",equal strength,0.7917,unanimity,0.0005
+"true driver, read by c",equal strength,0.8333,mean rank,0.25325
+"shortcut, read by all",equal strength,0.8333,mean rank,0.93675
+"true driver, read by c",equal strength,0.8333,median rank,0.4705
+"shortcut, read by all",equal strength,0.8333,median rank,0.8935
+"true driver, read by c",equal strength,0.8333,top-k votes,0.43625
+"shortcut, read by all",equal strength,0.8333,top-k votes,0.89225
+"true driver, read by c",equal strength,0.8333,mean score,0.55675
+"shortcut, read by all",equal strength,0.8333,mean score,0.8605
+"true driver, read by c",equal strength,0.8333,unanimity,0.0
+"shortcut, read by all",equal strength,0.8333,unanimity,0.0005
+"true driver, read by c",equal strength,0.875,mean rank,0.3865
+"shortcut, read by all",equal strength,0.875,mean rank,0.90525
+"true driver, read by c",equal strength,0.875,median rank,0.563
+"shortcut, read by all",equal strength,0.875,median rank,0.8665
+"true driver, read by c",equal strength,0.875,top-k votes,0.5355
+"shortcut, read by all",equal strength,0.875,top-k votes,0.8675
+"true driver, read by c",equal strength,0.875,mean score,0.631
+"shortcut, read by all",equal strength,0.875,mean score,0.8445
+"true driver, read by c",equal strength,0.875,unanimity,0.0
+"shortcut, read by all",equal strength,0.875,unanimity,0.00025
+"true driver, read by c",equal strength,0.9167,mean rank,0.52975
+"shortcut, read by all",equal strength,0.9167,mean rank,0.864
+"true driver, read by c",equal strength,0.9167,median rank,0.65075
+"shortcut, read by all",equal strength,0.9167,median rank,0.84125
+"true driver, read by c",equal strength,0.9167,top-k votes,0.638
+"shortcut, read by all",equal strength,0.9167,top-k votes,0.84275
+"true driver, read by c",equal strength,0.9167,mean score,0.70075
+"shortcut, read by all",equal strength,0.9167,mean score,0.82875
+"true driver, read by c",equal strength,0.9167,unanimity,0.0
+"shortcut, read by all",equal strength,0.9167,unanimity,0.00025
+"true driver, read by c",equal strength,0.9583,mean rank,0.687
+"shortcut, read by all",equal strength,0.9583,mean rank,0.823
+"true driver, read by c",equal strength,0.9583,median rank,0.72875
+"shortcut, read by all",equal strength,0.9583,median rank,0.82125
+"true driver, read by c",equal strength,0.9583,top-k votes,0.7325
+"shortcut, read by all",equal strength,0.9583,top-k votes,0.818
+"true driver, read by c",equal strength,0.9583,mean score,0.75825
+"shortcut, read by all",equal strength,0.9583,mean score,0.816
+"true driver, read by c",equal strength,0.9583,unanimity,0.0
+"shortcut, read by all",equal strength,0.9583,unanimity,0.00025
+"true driver, read by c",equal strength,1.0,mean rank,0.7985
+"shortcut, read by all",equal strength,1.0,mean rank,0.79375
+"true driver, read by c",equal strength,1.0,median rank,0.80775
+"shortcut, read by all",equal strength,1.0,median rank,0.79875
+"true driver, read by c",equal strength,1.0,top-k votes,0.80925
+"shortcut, read by all",equal strength,1.0,top-k votes,0.79525
+"true driver, read by c",equal strength,1.0,mean score,0.80425
+"shortcut, read by all",equal strength,1.0,mean score,0.8035
+"true driver, read by c",equal strength,1.0,unanimity,0.0005
+"shortcut, read by all",equal strength,1.0,unanimity,0.00025

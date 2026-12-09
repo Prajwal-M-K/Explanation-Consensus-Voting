@@ -1,0 +1,1891 @@
+dataset,config,aggregator,coverage,admitted
+adni,temporal_weak,mean rank,0.667,0.048513302034428794
+adni,temporal_weak,mean rank,0.333,0.0
+adni,temporal_weak,mean rank,0.333,0.0
+adni,temporal_weak,mean rank,0.667,0.018779342723004695
+adni,temporal_weak,mean rank,0.667,0.081377151799687
+adni,temporal_weak,mean rank,0.667,0.025039123630672927
+adni,temporal_weak,mean rank,1.0,0.38810641627543035
+adni,temporal_weak,mean rank,0.333,0.0
+adni,temporal_weak,mean rank,0.667,0.051643192488262914
+adni,temporal_weak,mean rank,0.667,0.012519561815336464
+adni,temporal_weak,mean rank,0.333,0.0
+adni,temporal_weak,mean rank,0.333,0.0
+adni,temporal_weak,mean rank,0.667,0.03129890453834116
+adni,temporal_weak,mean rank,0.0,0.0
+adni,temporal_weak,mean rank,0.333,0.0
+adni,temporal_weak,mean rank,0.333,0.0
+adni,temporal_weak,mean rank,0.333,0.0
+adni,temporal_weak,mean rank,0.667,0.057902973395931145
+adni,temporal_weak,mean rank,0.667,0.01564945226917058
+adni,temporal_weak,mean rank,0.333,0.0
+adni,temporal_weak,mean rank,0.5,0.0
+adni,temporal_weak,mean rank,0.5,0.0
+adni,temporal_weak,mean rank,0.75,0.17214397496087636
+adni,temporal_weak,mean rank,0.25,0.0
+adni,temporal_weak,mean rank,0.5,0.0
+adni,temporal_weak,mean rank,0.5,0.0
+adni,temporal_weak,mean rank,0.5,0.0
+adni,temporal_weak,mean rank,0.75,0.18779342723004694
+adni,temporal_weak,mean rank,0.75,0.14241001564945227
+adni,temporal_weak,mean rank,0.5,0.0
+adni,temporal_weak,mean rank,0.25,0.0
+adni,temporal_weak,mean rank,0.5,0.0
+adni,temporal_weak,mean rank,0.5,0.0
+adni,temporal_weak,mean rank,0.25,0.0
+adni,temporal_weak,mean rank,0.5,0.0
+adni,temporal_weak,mean rank,0.4,0.0
+adni,temporal_weak,mean rank,0.6,0.003129890453834116
+adni,temporal_weak,mean rank,0.6,0.001564945226917058
+adni,temporal_weak,mean rank,0.4,0.0
+adni,temporal_weak,mean rank,0.6,0.0
+adni,temporal_weak,mean rank,0.4,0.0
+adni,temporal_weak,mean rank,0.5,0.0
+adni,temporal_weak,mean score,0.667,0.3646322378716745
+adni,temporal_weak,mean score,0.333,0.046948356807511735
+adni,temporal_weak,mean score,0.333,0.048513302034428794
+adni,temporal_weak,mean score,0.667,0.18309859154929578
+adni,temporal_weak,mean score,0.667,0.36306729264475746
+adni,temporal_weak,mean score,0.667,0.37402190923317685
+adni,temporal_weak,mean score,1.0,0.43661971830985913
+adni,temporal_weak,mean score,0.333,0.053208137715179966
+adni,temporal_weak,mean score,0.667,0.18153364632237873
+adni,temporal_weak,mean score,0.667,0.17370892018779344
+adni,temporal_weak,mean score,0.333,0.24256651017214398
+adni,temporal_weak,mean score,0.333,0.24256651017214398
+adni,temporal_weak,mean score,0.667,0.3380281690140845
+adni,temporal_weak,mean score,0.0,0.0
+adni,temporal_weak,mean score,0.333,0.0406885758998435
+adni,temporal_weak,mean score,0.333,0.046948356807511735
+adni,temporal_weak,mean score,0.333,0.24726134585289514
+adni,temporal_weak,mean score,0.667,0.3411580594679186
+adni,temporal_weak,mean score,0.667,0.3395931142410016
+adni,temporal_weak,mean score,0.333,0.046948356807511735
+adni,temporal_weak,mean score,0.5,0.26917057902973396
+adni,temporal_weak,mean score,0.5,0.27699530516431925
+adni,temporal_weak,mean score,0.75,0.3395931142410016
+adni,temporal_weak,mean score,0.25,0.0297339593114241
+adni,temporal_weak,mean score,0.5,0.107981220657277
+adni,temporal_weak,mean score,0.5,0.10485133020344288
+adni,temporal_weak,mean score,0.5,0.28012519561815336
+adni,temporal_weak,mean score,0.75,0.3458528951486698
+adni,temporal_weak,mean score,0.75,0.3395931142410016
+adni,temporal_weak,mean score,0.5,0.10328638497652583
+adni,temporal_weak,mean score,0.25,0.14241001564945227
+adni,temporal_weak,mean score,0.5,0.24569640062597808
+adni,temporal_weak,mean score,0.5,0.2535211267605634
+adni,temporal_weak,mean score,0.25,0.02034428794992175
+adni,temporal_weak,mean score,0.5,0.2535211267605634
+adni,temporal_weak,mean score,0.4,0.18622848200312989
+adni,temporal_weak,mean score,0.6,0.27073552425665104
+adni,temporal_weak,mean score,0.6,0.2676056338028169
+adni,temporal_weak,mean score,0.4,0.07198748043818466
+adni,temporal_weak,mean score,0.6,0.27543035993740217
+adni,temporal_weak,mean score,0.4,0.18309859154929578
+adni,temporal_weak,mean score,0.5,0.21439749608763695
+adni,temporal_weak,median rank,0.667,0.3270735524256651
+adni,temporal_weak,median rank,0.333,0.0
+adni,temporal_weak,median rank,0.333,0.0
+adni,temporal_weak,median rank,0.667,0.2237871674491393
+adni,temporal_weak,median rank,0.667,0.3302034428794992
+adni,temporal_weak,median rank,0.667,0.3192488262910798
+adni,temporal_weak,median rank,1.0,0.3442879499217527
+adni,temporal_weak,median rank,0.333,0.0
+adni,temporal_weak,median rank,0.667,0.23317683881064163
+adni,temporal_weak,median rank,0.667,0.2237871674491393
+adni,temporal_weak,median rank,0.333,0.0
+adni,temporal_weak,median rank,0.333,0.0
+adni,temporal_weak,median rank,0.667,0.2535211267605634
+adni,temporal_weak,median rank,0.0,0.0
+adni,temporal_weak,median rank,0.333,0.0
+adni,temporal_weak,median rank,0.333,0.0
+adni,temporal_weak,median rank,0.333,0.0
+adni,temporal_weak,median rank,0.667,0.2566510172143975
+adni,temporal_weak,median rank,0.667,0.24413145539906103
+adni,temporal_weak,median rank,0.333,0.0
+adni,temporal_weak,median rank,0.5,0.0
+adni,temporal_weak,median rank,0.5,0.0
+adni,temporal_weak,median rank,0.75,0.2895148669796557
+adni,temporal_weak,median rank,0.25,0.0
+adni,temporal_weak,median rank,0.5,0.0
+adni,temporal_weak,median rank,0.5,0.0
+adni,temporal_weak,median rank,0.5,0.0
+adni,temporal_weak,median rank,0.75,0.30203442879499215
+adni,temporal_weak,median rank,0.75,0.28325508607198746
+adni,temporal_weak,median rank,0.5,0.0
+adni,temporal_weak,median rank,0.25,0.0
+adni,temporal_weak,median rank,0.5,0.0
+adni,temporal_weak,median rank,0.5,0.0
+adni,temporal_weak,median rank,0.25,0.0
+adni,temporal_weak,median rank,0.5,0.0
+adni,temporal_weak,median rank,0.4,0.0
+adni,temporal_weak,median rank,0.6,0.22848200312989045
+adni,temporal_weak,median rank,0.6,0.22848200312989045
+adni,temporal_weak,median rank,0.4,0.0
+adni,temporal_weak,median rank,0.6,0.2300469483568075
+adni,temporal_weak,median rank,0.4,0.0
+adni,temporal_weak,median rank,0.5,0.0
+adni,temporal_weak,top-k votes,0.667,0.3004694835680751
+adni,temporal_weak,top-k votes,0.333,0.0
+adni,temporal_weak,top-k votes,0.333,0.0
+adni,temporal_weak,top-k votes,0.667,0.20970266040688576
+adni,temporal_weak,top-k votes,0.667,0.3004694835680751
+adni,temporal_weak,top-k votes,0.667,0.29264475743348983
+adni,temporal_weak,top-k votes,1.0,0.3755868544600939
+adni,temporal_weak,top-k votes,0.333,0.0
+adni,temporal_weak,top-k votes,0.667,0.2081377151799687
+adni,temporal_weak,top-k votes,0.667,0.20031298904538342
+adni,temporal_weak,top-k votes,0.333,0.0
+adni,temporal_weak,top-k votes,0.333,0.0
+adni,temporal_weak,top-k votes,0.667,0.2300469483568075
+adni,temporal_weak,top-k votes,0.0,0.0
+adni,temporal_weak,top-k votes,0.333,0.0
+adni,temporal_weak,top-k votes,0.333,0.0
+adni,temporal_weak,top-k votes,0.333,0.0
+adni,temporal_weak,top-k votes,0.667,0.22848200312989045
+adni,temporal_weak,top-k votes,0.667,0.22065727699530516
+adni,temporal_weak,top-k votes,0.333,0.0
+adni,temporal_weak,top-k votes,0.5,0.08450704225352113
+adni,temporal_weak,top-k votes,0.5,0.12363067292644757
+adni,temporal_weak,top-k votes,0.75,0.27386541471048514
+adni,temporal_weak,top-k votes,0.25,0.0
+adni,temporal_weak,top-k votes,0.5,0.054773082942097026
+adni,temporal_weak,top-k votes,0.5,0.07981220657276995
+adni,temporal_weak,top-k votes,0.5,0.11737089201877934
+adni,temporal_weak,top-k votes,0.75,0.27856025039123633
+adni,temporal_weak,top-k votes,0.75,0.25039123630672927
+adni,temporal_weak,top-k votes,0.5,0.06572769953051644
+adni,temporal_weak,top-k votes,0.25,0.0
+adni,temporal_weak,top-k votes,0.5,0.07042253521126761
+adni,temporal_weak,top-k votes,0.5,0.09859154929577464
+adni,temporal_weak,top-k votes,0.25,0.0
+adni,temporal_weak,top-k votes,0.5,0.08607198748043818
+adni,temporal_weak,top-k votes,0.4,0.006259780907668232
+adni,temporal_weak,top-k votes,0.6,0.215962441314554
+adni,temporal_weak,top-k votes,0.6,0.21283255086071987
+adni,temporal_weak,top-k votes,0.4,0.001564945226917058
+adni,temporal_weak,top-k votes,0.6,0.21283255086071987
+adni,temporal_weak,top-k votes,0.4,0.009389671361502348
+adni,temporal_weak,top-k votes,0.5,0.14710485133020346
+adni,temporal_weak,unanimity,0.667,0.0
+adni,temporal_weak,unanimity,0.333,0.0
+adni,temporal_weak,unanimity,0.333,0.0
+adni,temporal_weak,unanimity,0.667,0.0
+adni,temporal_weak,unanimity,0.667,0.0
+adni,temporal_weak,unanimity,0.667,0.0
+adni,temporal_weak,unanimity,1.0,0.21283255086071987
+adni,temporal_weak,unanimity,0.333,0.0
+adni,temporal_weak,unanimity,0.667,0.0
+adni,temporal_weak,unanimity,0.667,0.0
+adni,temporal_weak,unanimity,0.333,0.0
+adni,temporal_weak,unanimity,0.333,0.0
+adni,temporal_weak,unanimity,0.667,0.0
+adni,temporal_weak,unanimity,0.0,0.0
+adni,temporal_weak,unanimity,0.333,0.0
+adni,temporal_weak,unanimity,0.333,0.0
+adni,temporal_weak,unanimity,0.333,0.0
+adni,temporal_weak,unanimity,0.667,0.0
+adni,temporal_weak,unanimity,0.667,0.0
+adni,temporal_weak,unanimity,0.333,0.0
+adni,temporal_weak,unanimity,0.5,0.0
+adni,temporal_weak,unanimity,0.5,0.0
+adni,temporal_weak,unanimity,0.75,0.0
+adni,temporal_weak,unanimity,0.25,0.0
+adni,temporal_weak,unanimity,0.5,0.0
+adni,temporal_weak,unanimity,0.5,0.0
+adni,temporal_weak,unanimity,0.5,0.0
+adni,temporal_weak,unanimity,0.75,0.0
+adni,temporal_weak,unanimity,0.75,0.0
+adni,temporal_weak,unanimity,0.5,0.0
+adni,temporal_weak,unanimity,0.25,0.0
+adni,temporal_weak,unanimity,0.5,0.0
+adni,temporal_weak,unanimity,0.5,0.0
+adni,temporal_weak,unanimity,0.25,0.0
+adni,temporal_weak,unanimity,0.5,0.0
+adni,temporal_weak,unanimity,0.4,0.0
+adni,temporal_weak,unanimity,0.6,0.0
+adni,temporal_weak,unanimity,0.6,0.0
+adni,temporal_weak,unanimity,0.4,0.0
+adni,temporal_weak,unanimity,0.6,0.0
+adni,temporal_weak,unanimity,0.4,0.0
+adni,temporal_weak,unanimity,0.5,0.0
+adni,temporal_medium,mean rank,0.667,0.07511737089201878
+adni,temporal_medium,mean rank,0.333,0.0
+adni,temporal_medium,mean rank,0.333,0.0
+adni,temporal_medium,mean rank,0.667,0.06885758998435054
+adni,temporal_medium,mean rank,0.667,0.17370892018779344
+adni,temporal_medium,mean rank,0.667,0.0594679186228482
+adni,temporal_medium,mean rank,1.0,0.6557120500782473
+adni,temporal_medium,mean rank,0.333,0.0
+adni,temporal_medium,mean rank,0.667,0.15336463223787167
+adni,temporal_medium,mean rank,0.667,0.04538341158059468
+adni,temporal_medium,mean rank,0.333,0.0
+adni,temporal_medium,mean rank,0.333,0.0
+adni,temporal_medium,mean rank,0.667,0.10172143974960876
+adni,temporal_medium,mean rank,0.0,0.0
+adni,temporal_medium,mean rank,0.333,0.0
+adni,temporal_medium,mean rank,0.333,0.0
+adni,temporal_medium,mean rank,0.333,0.0
+adni,temporal_medium,mean rank,0.667,0.2190923317683881
+adni,temporal_medium,mean rank,0.667,0.0594679186228482
+adni,temporal_medium,mean rank,0.333,0.0
+adni,temporal_medium,mean rank,0.5,0.0
+adni,temporal_medium,mean rank,0.5,0.0
+adni,temporal_medium,mean rank,0.75,0.4413145539906103
+adni,temporal_medium,mean rank,0.25,0.0
+adni,temporal_medium,mean rank,0.5,0.0
+adni,temporal_medium,mean rank,0.5,0.0
+adni,temporal_medium,mean rank,0.5,0.0
+adni,temporal_medium,mean rank,0.75,0.48200312989045385
+adni,temporal_medium,mean rank,0.75,0.39280125195618154
+adni,temporal_medium,mean rank,0.5,0.0
+adni,temporal_medium,mean rank,0.25,0.0
+adni,temporal_medium,mean rank,0.5,0.0
+adni,temporal_medium,mean rank,0.5,0.0
+adni,temporal_medium,mean rank,0.25,0.0
+adni,temporal_medium,mean rank,0.5,0.0
+adni,temporal_medium,mean rank,0.4,0.0
+adni,temporal_medium,mean rank,0.6,0.009389671361502348
+adni,temporal_medium,mean rank,0.6,0.001564945226917058
+adni,temporal_medium,mean rank,0.4,0.0
+adni,temporal_medium,mean rank,0.6,0.009389671361502348
+adni,temporal_medium,mean rank,0.4,0.0
+adni,temporal_medium,mean rank,0.5,0.0
+adni,temporal_medium,mean score,0.667,0.6244131455399061
+adni,temporal_medium,mean score,0.333,0.22848200312989045
+adni,temporal_medium,mean score,0.333,0.2378716744913928
+adni,temporal_medium,mean score,0.667,0.5305164319248826
+adni,temporal_medium,mean score,0.667,0.6291079812206573
+adni,temporal_medium,mean score,0.667,0.6275430359937402
+adni,temporal_medium,mean score,1.0,0.6917057902973396
+adni,temporal_medium,mean score,0.333,0.23943661971830985
+adni,temporal_medium,mean score,0.667,0.5320813771517997
+adni,temporal_medium,mean score,0.667,0.539906103286385
+adni,temporal_medium,mean score,0.333,0.5367762128325508
+adni,temporal_medium,mean score,0.333,0.5461658841940532
+adni,temporal_medium,mean score,0.667,0.6384976525821596
+adni,temporal_medium,mean score,0.0,0.0
+adni,temporal_medium,mean score,0.333,0.3755868544600939
+adni,temporal_medium,mean score,0.333,0.38967136150234744
+adni,temporal_medium,mean score,0.333,0.5320813771517997
+adni,temporal_medium,mean score,0.667,0.6525821596244131
+adni,temporal_medium,mean score,0.667,0.6541471048513302
+adni,temporal_medium,mean score,0.333,0.39436619718309857
+adni,temporal_medium,mean score,0.5,0.5508607198748043
+adni,temporal_medium,mean score,0.5,0.564945226917058
+adni,temporal_medium,mean score,0.75,0.6353677621283255
+adni,temporal_medium,mean score,0.25,0.1298904538341158
+adni,temporal_medium,mean score,0.5,0.4679186228482003
+adni,temporal_medium,mean score,0.5,0.4679186228482003
+adni,temporal_medium,mean score,0.5,0.5633802816901409
+adni,temporal_medium,mean score,0.75,0.6447574334898278
+adni,temporal_medium,mean score,0.75,0.6369327073552425
+adni,temporal_medium,mean score,0.5,0.46635367762128327
+adni,temporal_medium,mean score,0.25,0.4491392801251956
+adni,temporal_medium,mean score,0.5,0.5868544600938967
+adni,temporal_medium,mean score,0.5,0.5852895148669797
+adni,temporal_medium,mean score,0.25,0.2597809076682316
+adni,temporal_medium,mean score,0.5,0.593114241001565
+adni,temporal_medium,mean score,0.4,0.48826291079812206
+adni,temporal_medium,mean score,0.6,0.5915492957746479
+adni,temporal_medium,mean score,0.6,0.596244131455399
+adni,temporal_medium,mean score,0.4,0.38341158059467917
+adni,temporal_medium,mean score,0.6,0.5978090766823161
+adni,temporal_medium,mean score,0.4,0.5320813771517997
+adni,temporal_medium,mean score,0.5,0.5571205007824727
+adni,temporal_medium,median rank,0.667,0.5508607198748043
+adni,temporal_medium,median rank,0.333,0.0
+adni,temporal_medium,median rank,0.333,0.0
+adni,temporal_medium,median rank,0.667,0.5367762128325508
+adni,temporal_medium,median rank,0.667,0.5571205007824727
+adni,temporal_medium,median rank,0.667,0.5508607198748043
+adni,temporal_medium,median rank,1.0,0.651017214397496
+adni,temporal_medium,median rank,0.333,0.0
+adni,temporal_medium,median rank,0.667,0.5305164319248826
+adni,temporal_medium,median rank,0.667,0.5273865414710485
+adni,temporal_medium,median rank,0.333,0.0
+adni,temporal_medium,median rank,0.333,0.0
+adni,temporal_medium,median rank,0.667,0.6306729264475743
+adni,temporal_medium,median rank,0.0,0.0
+adni,temporal_medium,median rank,0.333,0.0
+adni,temporal_medium,median rank,0.333,0.0
+adni,temporal_medium,median rank,0.333,0.0
+adni,temporal_medium,median rank,0.667,0.6306729264475743
+adni,temporal_medium,median rank,0.667,0.6259780907668232
+adni,temporal_medium,median rank,0.333,0.0
+adni,temporal_medium,median rank,0.5,0.0
+adni,temporal_medium,median rank,0.5,0.0
+adni,temporal_medium,median rank,0.75,0.596244131455399
+adni,temporal_medium,median rank,0.25,0.0
+adni,temporal_medium,median rank,0.5,0.0
+adni,temporal_medium,median rank,0.5,0.0
+adni,temporal_medium,median rank,0.5,0.0
+adni,temporal_medium,median rank,0.75,0.596244131455399
+adni,temporal_medium,median rank,0.75,0.5899843505477308
+adni,temporal_medium,median rank,0.5,0.0
+adni,temporal_medium,median rank,0.25,0.0
+adni,temporal_medium,median rank,0.5,0.0
+adni,temporal_medium,median rank,0.5,0.0
+adni,temporal_medium,median rank,0.25,0.0
+adni,temporal_medium,median rank,0.5,0.0
+adni,temporal_medium,median rank,0.4,0.0
+adni,temporal_medium,median rank,0.6,0.5352112676056338
+adni,temporal_medium,median rank,0.6,0.5305164319248826
+adni,temporal_medium,median rank,0.4,0.0
+adni,temporal_medium,median rank,0.6,0.5320813771517997
+adni,temporal_medium,median rank,0.4,0.0
+adni,temporal_medium,median rank,0.5,0.0
+adni,temporal_medium,top-k votes,0.667,0.513302034428795
+adni,temporal_medium,top-k votes,0.333,0.0
+adni,temporal_medium,top-k votes,0.333,0.0
+adni,temporal_medium,top-k votes,0.667,0.4945226917057903
+adni,temporal_medium,top-k votes,0.667,0.513302034428795
+adni,temporal_medium,top-k votes,0.667,0.49608763693270735
+adni,temporal_medium,top-k votes,1.0,0.6604068857589984
+adni,temporal_medium,top-k votes,0.333,0.0
+adni,temporal_medium,top-k votes,0.667,0.486697965571205
+adni,temporal_medium,top-k votes,0.667,0.4694835680751174
+adni,temporal_medium,top-k votes,0.333,0.0
+adni,temporal_medium,top-k votes,0.333,0.0
+adni,temporal_medium,top-k votes,0.667,0.5868544600938967
+adni,temporal_medium,top-k votes,0.0,0.0
+adni,temporal_medium,top-k votes,0.333,0.0
+adni,temporal_medium,top-k votes,0.333,0.0
+adni,temporal_medium,top-k votes,0.333,0.0
+adni,temporal_medium,top-k votes,0.667,0.6040688575899843
+adni,temporal_medium,top-k votes,0.667,0.5586854460093896
+adni,temporal_medium,top-k votes,0.333,0.0
+adni,temporal_medium,top-k votes,0.5,0.14553990610328638
+adni,temporal_medium,top-k votes,0.5,0.2081377151799687
+adni,temporal_medium,top-k votes,0.75,0.5743348982785602
+adni,temporal_medium,top-k votes,0.25,0.0
+adni,temporal_medium,top-k votes,0.5,0.15492957746478872
+adni,temporal_medium,top-k votes,0.5,0.1643192488262911
+adni,temporal_medium,top-k votes,0.5,0.17370892018779344
+adni,temporal_medium,top-k votes,0.75,0.5805946791862285
+adni,temporal_medium,top-k votes,0.75,0.5665101721439749
+adni,temporal_medium,top-k votes,0.5,0.13928012519561817
+adni,temporal_medium,top-k votes,0.25,0.0
+adni,temporal_medium,top-k votes,0.5,0.18935837245696402
+adni,temporal_medium,top-k votes,0.5,0.21283255086071987
+adni,temporal_medium,top-k votes,0.25,0.0
+adni,temporal_medium,top-k votes,0.5,0.19718309859154928
+adni,temporal_medium,top-k votes,0.4,0.02034428794992175
+adni,temporal_medium,top-k votes,0.6,0.48826291079812206
+adni,temporal_medium,top-k votes,0.6,0.486697965571205
+adni,temporal_medium,top-k votes,0.4,0.01564945226917058
+adni,temporal_medium,top-k votes,0.6,0.49295774647887325
+adni,temporal_medium,top-k votes,0.4,0.01564945226917058
+adni,temporal_medium,top-k votes,0.5,0.3411580594679186
+adni,temporal_medium,unanimity,0.667,0.0
+adni,temporal_medium,unanimity,0.333,0.0
+adni,temporal_medium,unanimity,0.333,0.0
+adni,temporal_medium,unanimity,0.667,0.0
+adni,temporal_medium,unanimity,0.667,0.0
+adni,temporal_medium,unanimity,0.667,0.0
+adni,temporal_medium,unanimity,1.0,0.514866979655712
+adni,temporal_medium,unanimity,0.333,0.0
+adni,temporal_medium,unanimity,0.667,0.0
+adni,temporal_medium,unanimity,0.667,0.0
+adni,temporal_medium,unanimity,0.333,0.0
+adni,temporal_medium,unanimity,0.333,0.0
+adni,temporal_medium,unanimity,0.667,0.0
+adni,temporal_medium,unanimity,0.0,0.0
+adni,temporal_medium,unanimity,0.333,0.0
+adni,temporal_medium,unanimity,0.333,0.0
+adni,temporal_medium,unanimity,0.333,0.0
+adni,temporal_medium,unanimity,0.667,0.0
+adni,temporal_medium,unanimity,0.667,0.0
+adni,temporal_medium,unanimity,0.333,0.0
+adni,temporal_medium,unanimity,0.5,0.0
+adni,temporal_medium,unanimity,0.5,0.0
+adni,temporal_medium,unanimity,0.75,0.0
+adni,temporal_medium,unanimity,0.25,0.0
+adni,temporal_medium,unanimity,0.5,0.0
+adni,temporal_medium,unanimity,0.5,0.0
+adni,temporal_medium,unanimity,0.5,0.0
+adni,temporal_medium,unanimity,0.75,0.0
+adni,temporal_medium,unanimity,0.75,0.0
+adni,temporal_medium,unanimity,0.5,0.0
+adni,temporal_medium,unanimity,0.25,0.0
+adni,temporal_medium,unanimity,0.5,0.0
+adni,temporal_medium,unanimity,0.5,0.0
+adni,temporal_medium,unanimity,0.25,0.0
+adni,temporal_medium,unanimity,0.5,0.0
+adni,temporal_medium,unanimity,0.4,0.0
+adni,temporal_medium,unanimity,0.6,0.0
+adni,temporal_medium,unanimity,0.6,0.0
+adni,temporal_medium,unanimity,0.4,0.0
+adni,temporal_medium,unanimity,0.6,0.0
+adni,temporal_medium,unanimity,0.4,0.0
+adni,temporal_medium,unanimity,0.5,0.0
+adni,temporal_strong,mean rank,0.667,0.20187793427230047
+adni,temporal_strong,mean rank,0.333,0.0
+adni,temporal_strong,mean rank,0.333,0.0
+adni,temporal_strong,mean rank,0.667,0.14397496087636932
+adni,temporal_strong,mean rank,0.667,0.29264475743348983
+adni,temporal_strong,mean rank,0.667,0.12363067292644757
+adni,temporal_strong,mean rank,1.0,0.729264475743349
+adni,temporal_strong,mean rank,0.333,0.0
+adni,temporal_strong,mean rank,0.667,0.24726134585289514
+adni,temporal_strong,mean rank,0.667,0.107981220657277
+adni,temporal_strong,mean rank,0.333,0.0
+adni,temporal_strong,mean rank,0.333,0.0
+adni,temporal_strong,mean rank,0.667,0.15805946791862285
+adni,temporal_strong,mean rank,0.0,0.0
+adni,temporal_strong,mean rank,0.333,0.0
+adni,temporal_strong,mean rank,0.333,0.0
+adni,temporal_strong,mean rank,0.333,0.0
+adni,temporal_strong,mean rank,0.667,0.27073552425665104
+adni,temporal_strong,mean rank,0.667,0.09859154929577464
+adni,temporal_strong,mean rank,0.333,0.0
+adni,temporal_strong,mean rank,0.5,0.0
+adni,temporal_strong,mean rank,0.5,0.0
+adni,temporal_strong,mean rank,0.75,0.6338028169014085
+adni,temporal_strong,mean rank,0.25,0.0
+adni,temporal_strong,mean rank,0.5,0.0
+adni,temporal_strong,mean rank,0.5,0.0
+adni,temporal_strong,mean rank,0.5,0.0
+adni,temporal_strong,mean rank,0.75,0.6525821596244131
+adni,temporal_strong,mean rank,0.75,0.6103286384976526
+adni,temporal_strong,mean rank,0.5,0.0
+adni,temporal_strong,mean rank,0.25,0.0
+adni,temporal_strong,mean rank,0.5,0.0
+adni,temporal_strong,mean rank,0.5,0.0
+adni,temporal_strong,mean rank,0.25,0.0
+adni,temporal_strong,mean rank,0.5,0.0
+adni,temporal_strong,mean rank,0.4,0.0
+adni,temporal_strong,mean rank,0.6,0.017214397496087636
+adni,temporal_strong,mean rank,0.6,0.006259780907668232
+adni,temporal_strong,mean rank,0.4,0.0
+adni,temporal_strong,mean rank,0.6,0.009389671361502348
+adni,temporal_strong,mean rank,0.4,0.0
+adni,temporal_strong,mean rank,0.5,0.0
+adni,temporal_strong,mean score,0.667,0.729264475743349
+adni,temporal_strong,mean score,0.333,0.5805946791862285
+adni,temporal_strong,mean score,0.333,0.5868544600938967
+adni,temporal_strong,mean score,0.667,0.6964006259780907
+adni,temporal_strong,mean score,0.667,0.7339593114241002
+adni,temporal_strong,mean score,0.667,0.7323943661971831
+adni,temporal_strong,mean score,1.0,0.7496087636932708
+adni,temporal_strong,mean score,0.333,0.5837245696400626
+adni,temporal_strong,mean score,0.667,0.6964006259780907
+adni,temporal_strong,mean score,0.667,0.6995305164319249
+adni,temporal_strong,mean score,0.333,0.6995305164319249
+adni,temporal_strong,mean score,0.333,0.6979655712050078
+adni,temporal_strong,mean score,0.667,0.729264475743349
+adni,temporal_strong,mean score,0.0,0.0
+adni,temporal_strong,mean score,0.333,0.6338028169014085
+adni,temporal_strong,mean score,0.333,0.6400625978090767
+adni,temporal_strong,mean score,0.333,0.702660406885759
+adni,temporal_strong,mean score,0.667,0.730829420970266
+adni,temporal_strong,mean score,0.667,0.7323943661971831
+adni,temporal_strong,mean score,0.333,0.6400625978090767
+adni,temporal_strong,mean score,0.5,0.7057902973395931
+adni,temporal_strong,mean score,0.5,0.7104851330203443
+adni,temporal_strong,mean score,0.75,0.7370892018779343
+adni,temporal_strong,mean score,0.25,0.5117370892018779
+adni,temporal_strong,mean score,0.5,0.6776212832550861
+adni,temporal_strong,mean score,0.5,0.6776212832550861
+adni,temporal_strong,mean score,0.5,0.7104851330203443
+adni,temporal_strong,mean score,0.75,0.7386541471048513
+adni,temporal_strong,mean score,0.75,0.7386541471048513
+adni,temporal_strong,mean score,0.5,0.6776212832550861
+adni,temporal_strong,mean score,0.25,0.672926447574335
+adni,temporal_strong,mean score,0.5,0.7057902973395931
+adni,temporal_strong,mean score,0.5,0.7073552425665102
+adni,temporal_strong,mean score,0.25,0.5915492957746479
+adni,temporal_strong,mean score,0.5,0.7151799687010955
+adni,temporal_strong,mean score,0.4,0.6932707355242567
+adni,temporal_strong,mean score,0.6,0.7151799687010955
+adni,temporal_strong,mean score,0.6,0.7230046948356808
+adni,temporal_strong,mean score,0.4,0.6557120500782473
+adni,temporal_strong,mean score,0.6,0.7198748043818466
+adni,temporal_strong,mean score,0.4,0.6932707355242567
+adni,temporal_strong,mean score,0.5,0.701095461658842
+adni,temporal_strong,median rank,0.667,0.6964006259780907
+adni,temporal_strong,median rank,0.333,0.0
+adni,temporal_strong,median rank,0.333,0.0
+adni,temporal_strong,median rank,0.667,0.6901408450704225
+adni,temporal_strong,median rank,0.667,0.6979655712050078
+adni,temporal_strong,median rank,0.667,0.6948356807511737
+adni,temporal_strong,median rank,1.0,0.7323943661971831
+adni,temporal_strong,median rank,0.333,0.0
+adni,temporal_strong,median rank,0.667,0.6917057902973396
+adni,temporal_strong,median rank,0.667,0.6901408450704225
+adni,temporal_strong,median rank,0.333,0.0
+adni,temporal_strong,median rank,0.333,0.0
+adni,temporal_strong,median rank,0.667,0.7120500782472613
+adni,temporal_strong,median rank,0.0,0.0
+adni,temporal_strong,median rank,0.333,0.0
+adni,temporal_strong,median rank,0.333,0.0
+adni,temporal_strong,median rank,0.333,0.0
+adni,temporal_strong,median rank,0.667,0.7089201877934272
+adni,temporal_strong,median rank,0.667,0.7120500782472613
+adni,temporal_strong,median rank,0.333,0.0
+adni,temporal_strong,median rank,0.5,0.0
+adni,temporal_strong,median rank,0.5,0.0
+adni,temporal_strong,median rank,0.75,0.7057902973395931
+adni,temporal_strong,median rank,0.25,0.0
+adni,temporal_strong,median rank,0.5,0.0
+adni,temporal_strong,median rank,0.5,0.0
+adni,temporal_strong,median rank,0.5,0.0
+adni,temporal_strong,median rank,0.75,0.7120500782472613
+adni,temporal_strong,median rank,0.75,0.7089201877934272
+adni,temporal_strong,median rank,0.5,0.0
+adni,temporal_strong,median rank,0.25,0.0
+adni,temporal_strong,median rank,0.5,0.0
+adni,temporal_strong,median rank,0.5,0.0
+adni,temporal_strong,median rank,0.25,0.0
+adni,temporal_strong,median rank,0.5,0.0
+adni,temporal_strong,median rank,0.4,0.0
+adni,temporal_strong,median rank,0.6,0.6854460093896714
+adni,temporal_strong,median rank,0.6,0.6854460093896714
+adni,temporal_strong,median rank,0.4,0.0
+adni,temporal_strong,median rank,0.6,0.6807511737089202
+adni,temporal_strong,median rank,0.4,0.0
+adni,temporal_strong,median rank,0.5,0.0
+adni,temporal_strong,top-k votes,0.667,0.6776212832550861
+adni,temporal_strong,top-k votes,0.333,0.0
+adni,temporal_strong,top-k votes,0.333,0.0
+adni,temporal_strong,top-k votes,0.667,0.6619718309859155
+adni,temporal_strong,top-k votes,0.667,0.6651017214397497
+adni,temporal_strong,top-k votes,0.667,0.647887323943662
+adni,temporal_strong,top-k votes,1.0,0.7323943661971831
+adni,temporal_strong,top-k votes,0.333,0.0
+adni,temporal_strong,top-k votes,0.667,0.6604068857589984
+adni,temporal_strong,top-k votes,0.667,0.6463223787167449
+adni,temporal_strong,top-k votes,0.333,0.0
+adni,temporal_strong,top-k votes,0.333,0.0
+adni,temporal_strong,top-k votes,0.667,0.6870109546165885
+adni,temporal_strong,top-k votes,0.0,0.0
+adni,temporal_strong,top-k votes,0.333,0.0
+adni,temporal_strong,top-k votes,0.333,0.0
+adni,temporal_strong,top-k votes,0.333,0.0
+adni,temporal_strong,top-k votes,0.667,0.6838810641627543
+adni,temporal_strong,top-k votes,0.667,0.6431924882629108
+adni,temporal_strong,top-k votes,0.333,0.0
+adni,temporal_strong,top-k votes,0.5,0.2190923317683881
+adni,temporal_strong,top-k votes,0.5,0.24100156494522693
+adni,temporal_strong,top-k votes,0.75,0.701095461658842
+adni,temporal_strong,top-k votes,0.25,0.0
+adni,temporal_strong,top-k votes,0.5,0.19874804381846636
+adni,temporal_strong,top-k votes,0.5,0.27386541471048514
+adni,temporal_strong,top-k votes,0.5,0.23943661971830985
+adni,temporal_strong,top-k votes,0.75,0.701095461658842
+adni,temporal_strong,top-k votes,0.75,0.702660406885759
+adni,temporal_strong,top-k votes,0.5,0.26134585289514867
+adni,temporal_strong,top-k votes,0.25,0.0
+adni,temporal_strong,top-k votes,0.5,0.2378716744913928
+adni,temporal_strong,top-k votes,0.5,0.2347417840375587
+adni,temporal_strong,top-k votes,0.25,0.0
+adni,temporal_strong,top-k votes,0.5,0.24256651017214398
+adni,temporal_strong,top-k votes,0.4,0.023474178403755867
+adni,temporal_strong,top-k votes,0.6,0.6588419405320813
+adni,temporal_strong,top-k votes,0.6,0.651017214397496
+adni,temporal_strong,top-k votes,0.4,0.023474178403755867
+adni,temporal_strong,top-k votes,0.6,0.651017214397496
+adni,temporal_strong,top-k votes,0.4,0.023474178403755867
+adni,temporal_strong,top-k votes,0.5,0.48200312989045385
+adni,temporal_strong,unanimity,0.667,0.0
+adni,temporal_strong,unanimity,0.333,0.0
+adni,temporal_strong,unanimity,0.333,0.0
+adni,temporal_strong,unanimity,0.667,0.0
+adni,temporal_strong,unanimity,0.667,0.0
+adni,temporal_strong,unanimity,0.667,0.0
+adni,temporal_strong,unanimity,1.0,0.6791862284820032
+adni,temporal_strong,unanimity,0.333,0.0
+adni,temporal_strong,unanimity,0.667,0.0
+adni,temporal_strong,unanimity,0.667,0.0
+adni,temporal_strong,unanimity,0.333,0.0
+adni,temporal_strong,unanimity,0.333,0.0
+adni,temporal_strong,unanimity,0.667,0.0
+adni,temporal_strong,unanimity,0.0,0.0
+adni,temporal_strong,unanimity,0.333,0.0
+adni,temporal_strong,unanimity,0.333,0.0
+adni,temporal_strong,unanimity,0.333,0.0
+adni,temporal_strong,unanimity,0.667,0.0
+adni,temporal_strong,unanimity,0.667,0.0
+adni,temporal_strong,unanimity,0.333,0.0
+adni,temporal_strong,unanimity,0.5,0.0
+adni,temporal_strong,unanimity,0.5,0.0
+adni,temporal_strong,unanimity,0.75,0.0
+adni,temporal_strong,unanimity,0.25,0.0
+adni,temporal_strong,unanimity,0.5,0.0
+adni,temporal_strong,unanimity,0.5,0.0
+adni,temporal_strong,unanimity,0.5,0.0
+adni,temporal_strong,unanimity,0.75,0.0
+adni,temporal_strong,unanimity,0.75,0.0
+adni,temporal_strong,unanimity,0.5,0.0
+adni,temporal_strong,unanimity,0.25,0.0
+adni,temporal_strong,unanimity,0.5,0.0
+adni,temporal_strong,unanimity,0.5,0.0
+adni,temporal_strong,unanimity,0.25,0.0
+adni,temporal_strong,unanimity,0.5,0.0
+adni,temporal_strong,unanimity,0.4,0.0
+adni,temporal_strong,unanimity,0.6,0.0
+adni,temporal_strong,unanimity,0.6,0.0
+adni,temporal_strong,unanimity,0.4,0.0
+adni,temporal_strong,unanimity,0.6,0.0
+adni,temporal_strong,unanimity,0.4,0.0
+adni,temporal_strong,unanimity,0.5,0.0
+sepsis,temporal_weak,mean rank,0.667,0.4549499443826474
+sepsis,temporal_weak,mean rank,0.333,0.0
+sepsis,temporal_weak,mean rank,0.333,0.0
+sepsis,temporal_weak,mean rank,0.667,0.49744160177975527
+sepsis,temporal_weak,mean rank,0.667,0.5170189098998887
+sepsis,temporal_weak,mean rank,0.667,0.4949944382647386
+sepsis,temporal_weak,mean rank,1.0,0.9205784204671857
+sepsis,temporal_weak,mean rank,0.333,0.0
+sepsis,temporal_weak,mean rank,0.667,0.5595105672969967
+sepsis,temporal_weak,mean rank,0.667,0.5263626251390434
+sepsis,temporal_weak,mean rank,0.333,0.0
+sepsis,temporal_weak,mean rank,0.333,0.0
+sepsis,temporal_weak,mean rank,0.667,0.428476084538376
+sepsis,temporal_weak,mean rank,0.0,0.0
+sepsis,temporal_weak,mean rank,0.333,0.0
+sepsis,temporal_weak,mean rank,0.333,0.0
+sepsis,temporal_weak,mean rank,0.333,0.0
+sepsis,temporal_weak,mean rank,0.667,0.4660734149054505
+sepsis,temporal_weak,mean rank,0.667,0.43759733036707454
+sepsis,temporal_weak,mean rank,0.333,0.0
+sepsis,temporal_weak,mean rank,0.5,0.0
+sepsis,temporal_weak,mean rank,0.5,0.0
+sepsis,temporal_weak,mean rank,0.75,0.8117908787541713
+sepsis,temporal_weak,mean rank,0.25,0.0
+sepsis,temporal_weak,mean rank,0.5,0.0006674082313681868
+sepsis,temporal_weak,mean rank,0.5,0.0006674082313681868
+sepsis,temporal_weak,mean rank,0.5,0.0004449388209121246
+sepsis,temporal_weak,mean rank,0.75,0.8238042269187986
+sepsis,temporal_weak,mean rank,0.75,0.8151279199110122
+sepsis,temporal_weak,mean rank,0.5,0.0
+sepsis,temporal_weak,mean rank,0.25,0.0
+sepsis,temporal_weak,mean rank,0.5,0.0002224694104560623
+sepsis,temporal_weak,mean rank,0.5,0.0
+sepsis,temporal_weak,mean rank,0.25,0.0
+sepsis,temporal_weak,mean rank,0.5,0.0004449388209121246
+sepsis,temporal_weak,mean rank,0.4,0.0
+sepsis,temporal_weak,mean rank,0.6,0.1817575083426029
+sepsis,temporal_weak,mean rank,0.6,0.16596218020022246
+sepsis,temporal_weak,mean rank,0.4,0.0
+sepsis,temporal_weak,mean rank,0.6,0.1817575083426029
+sepsis,temporal_weak,mean rank,0.4,0.0
+sepsis,temporal_weak,mean rank,0.5,0.0002224694104560623
+sepsis,temporal_weak,mean score,0.667,0.8175750834260289
+sepsis,temporal_weak,mean score,0.333,0.6720800889877642
+sepsis,temporal_weak,mean score,0.333,0.6647385984427141
+sepsis,temporal_weak,mean score,0.667,0.853615127919911
+sepsis,temporal_weak,mean score,0.667,0.853615127919911
+sepsis,temporal_weak,mean score,0.667,0.8436040044493882
+sepsis,temporal_weak,mean score,1.0,0.9087875417130145
+sepsis,temporal_weak,mean score,0.333,0.7159065628476085
+sepsis,temporal_weak,mean score,0.667,0.8863181312569521
+sepsis,temporal_weak,mean score,0.667,0.8800889877641824
+sepsis,temporal_weak,mean score,0.333,0.5381535038932147
+sepsis,temporal_weak,mean score,0.333,0.5410456062291434
+sepsis,temporal_weak,mean score,0.667,0.8184649610678532
+sepsis,temporal_weak,mean score,0.0,0.0
+sepsis,temporal_weak,mean score,0.333,0.675194660734149
+sepsis,temporal_weak,mean score,0.333,0.6725250278086763
+sepsis,temporal_weak,mean score,0.333,0.5864293659621802
+sepsis,temporal_weak,mean score,0.667,0.8505005561735262
+sepsis,temporal_weak,mean score,0.667,0.8451612903225807
+sepsis,temporal_weak,mean score,0.333,0.7223581757508343
+sepsis,temporal_weak,mean score,0.5,0.7617352614015573
+sepsis,temporal_weak,mean score,0.5,0.7539488320355952
+sepsis,temporal_weak,mean score,0.75,0.860734149054505
+sepsis,temporal_weak,mean score,0.25,0.5568409343715239
+sepsis,temporal_weak,mean score,0.5,0.8048943270300334
+sepsis,temporal_weak,mean score,0.5,0.8017797552836485
+sepsis,temporal_weak,mean score,0.5,0.7935483870967742
+sepsis,temporal_weak,mean score,0.75,0.882091212458287
+sepsis,temporal_weak,mean score,0.75,0.8791991101223582
+sepsis,temporal_weak,mean score,0.5,0.8342602892102335
+sepsis,temporal_weak,mean score,0.25,0.42447163515016684
+sepsis,temporal_weak,mean score,0.5,0.7672969966629588
+sepsis,temporal_weak,mean score,0.5,0.7610678531701891
+sepsis,temporal_weak,mean score,0.25,0.5601779755283649
+sepsis,temporal_weak,mean score,0.5,0.7973303670745272
+sepsis,temporal_weak,mean score,0.4,0.7001112347052281
+sepsis,temporal_weak,mean score,0.6,0.8289210233592881
+sepsis,temporal_weak,mean score,0.6,0.8240266963292547
+sepsis,temporal_weak,mean score,0.4,0.7497219132369299
+sepsis,temporal_weak,mean score,0.6,0.8469410456062292
+sepsis,temporal_weak,mean score,0.4,0.7023359288097887
+sepsis,temporal_weak,mean score,0.5,0.7897664071190211
+sepsis,temporal_weak,median rank,0.667,0.8651835372636263
+sepsis,temporal_weak,median rank,0.333,0.0
+sepsis,temporal_weak,median rank,0.333,0.0
+sepsis,temporal_weak,median rank,0.667,0.9056729699666296
+sepsis,temporal_weak,median rank,0.667,0.8691879866518354
+sepsis,temporal_weak,median rank,0.667,0.8689655172413793
+sepsis,temporal_weak,median rank,1.0,0.9112347052280312
+sepsis,temporal_weak,median rank,0.333,0.0
+sepsis,temporal_weak,median rank,0.667,0.9112347052280312
+sepsis,temporal_weak,median rank,0.667,0.9092324805339266
+sepsis,temporal_weak,median rank,0.333,0.0
+sepsis,temporal_weak,median rank,0.333,0.0
+sepsis,temporal_weak,median rank,0.667,0.8674082313681869
+sepsis,temporal_weak,median rank,0.0,0.0
+sepsis,temporal_weak,median rank,0.333,0.0
+sepsis,temporal_weak,median rank,0.333,0.0
+sepsis,temporal_weak,median rank,0.333,0.0
+sepsis,temporal_weak,median rank,0.667,0.8705228031145718
+sepsis,temporal_weak,median rank,0.667,0.8718576195773081
+sepsis,temporal_weak,median rank,0.333,0.0
+sepsis,temporal_weak,median rank,0.5,0.0002224694104560623
+sepsis,temporal_weak,median rank,0.5,0.0002224694104560623
+sepsis,temporal_weak,median rank,0.75,0.8994438264738599
+sepsis,temporal_weak,median rank,0.25,0.0
+sepsis,temporal_weak,median rank,0.5,0.0002224694104560623
+sepsis,temporal_weak,median rank,0.5,0.0
+sepsis,temporal_weak,median rank,0.5,0.0002224694104560623
+sepsis,temporal_weak,median rank,0.75,0.9012235817575084
+sepsis,temporal_weak,median rank,0.75,0.9018909899888765
+sepsis,temporal_weak,median rank,0.5,0.0002224694104560623
+sepsis,temporal_weak,median rank,0.25,0.0
+sepsis,temporal_weak,median rank,0.5,0.0
+sepsis,temporal_weak,median rank,0.5,0.0002224694104560623
+sepsis,temporal_weak,median rank,0.25,0.0
+sepsis,temporal_weak,median rank,0.5,0.0002224694104560623
+sepsis,temporal_weak,median rank,0.4,0.0
+sepsis,temporal_weak,median rank,0.6,0.8689655172413793
+sepsis,temporal_weak,median rank,0.6,0.8685205784204671
+sepsis,temporal_weak,median rank,0.4,0.0
+sepsis,temporal_weak,median rank,0.6,0.8691879866518354
+sepsis,temporal_weak,median rank,0.4,0.0
+sepsis,temporal_weak,median rank,0.5,0.0
+sepsis,temporal_weak,top-k votes,0.667,0.7826473859844272
+sepsis,temporal_weak,top-k votes,0.333,0.0
+sepsis,temporal_weak,top-k votes,0.333,0.0
+sepsis,temporal_weak,top-k votes,0.667,0.828476084538376
+sepsis,temporal_weak,top-k votes,0.667,0.8031145717463849
+sepsis,temporal_weak,top-k votes,0.667,0.7979977753058954
+sepsis,temporal_weak,top-k votes,1.0,0.9185761957730812
+sepsis,temporal_weak,top-k votes,0.333,0.0
+sepsis,temporal_weak,top-k votes,0.667,0.8553948832035595
+sepsis,temporal_weak,top-k votes,0.667,0.8433815350389321
+sepsis,temporal_weak,top-k votes,0.333,0.0
+sepsis,temporal_weak,top-k votes,0.333,0.0
+sepsis,temporal_weak,top-k votes,0.667,0.7957730812013348
+sepsis,temporal_weak,top-k votes,0.0,0.0
+sepsis,temporal_weak,top-k votes,0.333,0.0
+sepsis,temporal_weak,top-k votes,0.333,0.0
+sepsis,temporal_weak,top-k votes,0.333,0.0
+sepsis,temporal_weak,top-k votes,0.667,0.8080088987764182
+sepsis,temporal_weak,top-k votes,0.667,0.7991101223581758
+sepsis,temporal_weak,top-k votes,0.333,0.0
+sepsis,temporal_weak,top-k votes,0.5,0.25739710789766407
+sepsis,temporal_weak,top-k votes,0.5,0.2738598442714127
+sepsis,temporal_weak,top-k votes,0.75,0.8843159065628476
+sepsis,temporal_weak,top-k votes,0.25,0.0
+sepsis,temporal_weak,top-k votes,0.5,0.2898776418242492
+sepsis,temporal_weak,top-k votes,0.5,0.31301446051167964
+sepsis,temporal_weak,top-k votes,0.5,0.29054505005561737
+sepsis,temporal_weak,top-k votes,0.75,0.8883203559510567
+sepsis,temporal_weak,top-k votes,0.75,0.8863181312569521
+sepsis,temporal_weak,top-k votes,0.5,0.332146829810901
+sepsis,temporal_weak,top-k votes,0.25,0.0
+sepsis,temporal_weak,top-k votes,0.5,0.27630700778642936
+sepsis,temporal_weak,top-k votes,0.5,0.30945494994438266
+sepsis,temporal_weak,top-k votes,0.25,0.0
+sepsis,temporal_weak,top-k votes,0.5,0.3208008898776418
+sepsis,temporal_weak,top-k votes,0.4,0.041156840934371525
+sepsis,temporal_weak,top-k votes,0.6,0.7661846496106786
+sepsis,temporal_weak,top-k votes,0.6,0.7695216907675194
+sepsis,temporal_weak,top-k votes,0.4,0.053170189098998885
+sepsis,temporal_weak,top-k votes,0.6,0.7830923248053393
+sepsis,temporal_weak,top-k votes,0.4,0.05094549499443826
+sepsis,temporal_weak,top-k votes,0.5,0.500111234705228
+sepsis,temporal_weak,unanimity,0.667,0.0
+sepsis,temporal_weak,unanimity,0.333,0.0
+sepsis,temporal_weak,unanimity,0.333,0.0
+sepsis,temporal_weak,unanimity,0.667,0.0
+sepsis,temporal_weak,unanimity,0.667,0.0
+sepsis,temporal_weak,unanimity,0.667,0.0
+sepsis,temporal_weak,unanimity,1.0,0.8649610678531702
+sepsis,temporal_weak,unanimity,0.333,0.0
+sepsis,temporal_weak,unanimity,0.667,0.0
+sepsis,temporal_weak,unanimity,0.667,0.0
+sepsis,temporal_weak,unanimity,0.333,0.0
+sepsis,temporal_weak,unanimity,0.333,0.0
+sepsis,temporal_weak,unanimity,0.667,0.0
+sepsis,temporal_weak,unanimity,0.0,0.0
+sepsis,temporal_weak,unanimity,0.333,0.0
+sepsis,temporal_weak,unanimity,0.333,0.0
+sepsis,temporal_weak,unanimity,0.333,0.0
+sepsis,temporal_weak,unanimity,0.667,0.0
+sepsis,temporal_weak,unanimity,0.667,0.0
+sepsis,temporal_weak,unanimity,0.333,0.0
+sepsis,temporal_weak,unanimity,0.5,0.0
+sepsis,temporal_weak,unanimity,0.5,0.0
+sepsis,temporal_weak,unanimity,0.75,0.0
+sepsis,temporal_weak,unanimity,0.25,0.0
+sepsis,temporal_weak,unanimity,0.5,0.0
+sepsis,temporal_weak,unanimity,0.5,0.0
+sepsis,temporal_weak,unanimity,0.5,0.0
+sepsis,temporal_weak,unanimity,0.75,0.0
+sepsis,temporal_weak,unanimity,0.75,0.0
+sepsis,temporal_weak,unanimity,0.5,0.0
+sepsis,temporal_weak,unanimity,0.25,0.0
+sepsis,temporal_weak,unanimity,0.5,0.0
+sepsis,temporal_weak,unanimity,0.5,0.0
+sepsis,temporal_weak,unanimity,0.25,0.0
+sepsis,temporal_weak,unanimity,0.5,0.0
+sepsis,temporal_weak,unanimity,0.4,0.0
+sepsis,temporal_weak,unanimity,0.6,0.0
+sepsis,temporal_weak,unanimity,0.6,0.0
+sepsis,temporal_weak,unanimity,0.4,0.0
+sepsis,temporal_weak,unanimity,0.6,0.0
+sepsis,temporal_weak,unanimity,0.4,0.0
+sepsis,temporal_weak,unanimity,0.5,0.0
+sepsis,temporal_medium,mean rank,0.667,0.5953281423804226
+sepsis,temporal_medium,mean rank,0.333,0.0
+sepsis,temporal_medium,mean rank,0.333,0.0
+sepsis,temporal_medium,mean rank,0.667,0.5639599555061179
+sepsis,temporal_medium,mean rank,0.667,0.6349276974416018
+sepsis,temporal_medium,mean rank,0.667,0.46540600667408233
+sepsis,temporal_medium,mean rank,1.0,0.9497219132369299
+sepsis,temporal_medium,mean rank,0.333,0.0
+sepsis,temporal_medium,mean rank,0.667,0.6967741935483871
+sepsis,temporal_medium,mean rank,0.667,0.5488320355951056
+sepsis,temporal_medium,mean rank,0.333,0.0
+sepsis,temporal_medium,mean rank,0.333,0.0
+sepsis,temporal_medium,mean rank,0.667,0.63559510567297
+sepsis,temporal_medium,mean rank,0.0,0.0
+sepsis,temporal_medium,mean rank,0.333,0.0
+sepsis,temporal_medium,mean rank,0.333,0.0
+sepsis,temporal_medium,mean rank,0.333,0.0
+sepsis,temporal_medium,mean rank,0.667,0.7330367074527252
+sepsis,temporal_medium,mean rank,0.667,0.5988876529477197
+sepsis,temporal_medium,mean rank,0.333,0.0
+sepsis,temporal_medium,mean rank,0.5,0.0002224694104560623
+sepsis,temporal_medium,mean rank,0.5,0.0
+sepsis,temporal_medium,mean rank,0.75,0.885650723025584
+sepsis,temporal_medium,mean rank,0.25,0.0
+sepsis,temporal_medium,mean rank,0.5,0.0006674082313681868
+sepsis,temporal_medium,mean rank,0.5,0.0006674082313681868
+sepsis,temporal_medium,mean rank,0.5,0.0002224694104560623
+sepsis,temporal_medium,mean rank,0.75,0.8992213570634038
+sepsis,temporal_medium,mean rank,0.75,0.8872080088987764
+sepsis,temporal_medium,mean rank,0.5,0.0008898776418242492
+sepsis,temporal_medium,mean rank,0.25,0.0
+sepsis,temporal_medium,mean rank,0.5,0.0011123470522803114
+sepsis,temporal_medium,mean rank,0.5,0.0008898776418242492
+sepsis,temporal_medium,mean rank,0.25,0.0
+sepsis,temporal_medium,mean rank,0.5,0.0008898776418242492
+sepsis,temporal_medium,mean rank,0.4,0.0
+sepsis,temporal_medium,mean rank,0.6,0.2854282536151279
+sepsis,temporal_medium,mean rank,0.6,0.20467185761957732
+sepsis,temporal_medium,mean rank,0.4,0.0
+sepsis,temporal_medium,mean rank,0.6,0.21979977753058955
+sepsis,temporal_medium,mean rank,0.4,0.0
+sepsis,temporal_medium,mean rank,0.5,0.0006674082313681868
+sepsis,temporal_medium,mean score,0.667,0.9058954393770856
+sepsis,temporal_medium,mean score,0.333,0.7399332591768631
+sepsis,temporal_medium,mean score,0.333,0.7325917686318131
+sepsis,temporal_medium,mean score,0.667,0.9052280311457175
+sepsis,temporal_medium,mean score,0.667,0.9147942157953282
+sepsis,temporal_medium,mean score,0.667,0.9085650723025585
+sepsis,temporal_medium,mean score,1.0,0.9443826473859844
+sepsis,temporal_medium,mean score,0.333,0.7677419354838709
+sepsis,temporal_medium,mean score,0.667,0.9136818687430478
+sepsis,temporal_medium,mean score,0.667,0.9083426028921023
+sepsis,temporal_medium,mean score,0.333,0.8253615127919911
+sepsis,temporal_medium,mean score,0.333,0.824916573971079
+sepsis,temporal_medium,mean score,0.667,0.9243604004449388
+sepsis,temporal_medium,mean score,0.0,0.0
+sepsis,temporal_medium,mean score,0.333,0.8175750834260289
+sepsis,temporal_medium,mean score,0.333,0.8153503893214683
+sepsis,temporal_medium,mean score,0.333,0.839377085650723
+sepsis,temporal_medium,mean score,0.667,0.9312569521690768
+sepsis,temporal_medium,mean score,0.667,0.9296996662958843
+sepsis,temporal_medium,mean score,0.333,0.8400444938820912
+sepsis,temporal_medium,mean score,0.5,0.8796440489432703
+sepsis,temporal_medium,mean score,0.5,0.8736373748609566
+sepsis,temporal_medium,mean score,0.75,0.9236929922135706
+sepsis,temporal_medium,mean score,0.25,0.6391546162402669
+sepsis,temporal_medium,mean score,0.5,0.8740823136818687
+sepsis,temporal_medium,mean score,0.5,0.8727474972191324
+sepsis,temporal_medium,mean score,0.5,0.8791991101223582
+sepsis,temporal_medium,mean score,0.75,0.9299221357063404
+sepsis,temporal_medium,mean score,0.75,0.9261401557285873
+sepsis,temporal_medium,mean score,0.5,0.8791991101223582
+sepsis,temporal_medium,mean score,0.25,0.7483870967741936
+sepsis,temporal_medium,mean score,0.5,0.8996662958843159
+sepsis,temporal_medium,mean score,0.5,0.896551724137931
+sepsis,temporal_medium,mean score,0.25,0.7501668520578421
+sepsis,temporal_medium,mean score,0.5,0.903670745272525
+sepsis,temporal_medium,mean score,0.4,0.8411568409343715
+sepsis,temporal_medium,mean score,0.6,0.9074527252502781
+sepsis,temporal_medium,mean score,0.6,0.9038932146829811
+sepsis,temporal_medium,mean score,0.4,0.8402669632925472
+sepsis,temporal_medium,mean score,0.6,0.9110122358175751
+sepsis,temporal_medium,mean score,0.4,0.8694104560622914
+sepsis,temporal_medium,mean score,0.5,0.8876529477196885
+sepsis,temporal_medium,median rank,0.667,0.9252502780867631
+sepsis,temporal_medium,median rank,0.333,0.0
+sepsis,temporal_medium,median rank,0.333,0.0
+sepsis,temporal_medium,median rank,0.667,0.9230255839822025
+sepsis,temporal_medium,median rank,0.667,0.9254727474972191
+sepsis,temporal_medium,median rank,0.667,0.9203559510567297
+sepsis,temporal_medium,median rank,1.0,0.9430478309232481
+sepsis,temporal_medium,median rank,0.333,0.0
+sepsis,temporal_medium,median rank,0.667,0.9254727474972191
+sepsis,temporal_medium,median rank,0.667,0.9221357063403782
+sepsis,temporal_medium,median rank,0.333,0.0
+sepsis,temporal_medium,median rank,0.333,0.0
+sepsis,temporal_medium,median rank,0.667,0.9468298109010012
+sepsis,temporal_medium,median rank,0.0,0.0
+sepsis,temporal_medium,median rank,0.333,0.0
+sepsis,temporal_medium,median rank,0.333,0.0
+sepsis,temporal_medium,median rank,0.333,0.0
+sepsis,temporal_medium,median rank,0.667,0.946384872080089
+sepsis,temporal_medium,median rank,0.667,0.9421579532814238
+sepsis,temporal_medium,median rank,0.333,0.0
+sepsis,temporal_medium,median rank,0.5,0.0004449388209121246
+sepsis,temporal_medium,median rank,0.5,0.0002224694104560623
+sepsis,temporal_medium,median rank,0.75,0.9397107897664071
+sepsis,temporal_medium,median rank,0.25,0.0
+sepsis,temporal_medium,median rank,0.5,0.0011123470522803114
+sepsis,temporal_medium,median rank,0.5,0.0004449388209121246
+sepsis,temporal_medium,median rank,0.5,0.0004449388209121246
+sepsis,temporal_medium,median rank,0.75,0.939265850945495
+sepsis,temporal_medium,median rank,0.75,0.9348164627363738
+sepsis,temporal_medium,median rank,0.5,0.0008898776418242492
+sepsis,temporal_medium,median rank,0.25,0.0
+sepsis,temporal_medium,median rank,0.5,0.0008898776418242492
+sepsis,temporal_medium,median rank,0.5,0.0
+sepsis,temporal_medium,median rank,0.25,0.0
+sepsis,temporal_medium,median rank,0.5,0.0006674082313681868
+sepsis,temporal_medium,median rank,0.4,0.0
+sepsis,temporal_medium,median rank,0.6,0.9270300333704116
+sepsis,temporal_medium,median rank,0.6,0.9245828698553948
+sepsis,temporal_medium,median rank,0.4,0.0
+sepsis,temporal_medium,median rank,0.6,0.9219132369299221
+sepsis,temporal_medium,median rank,0.4,0.0
+sepsis,temporal_medium,median rank,0.5,0.0002224694104560623
+sepsis,temporal_medium,top-k votes,0.667,0.8745272525027808
+sepsis,temporal_medium,top-k votes,0.333,0.0
+sepsis,temporal_medium,top-k votes,0.333,0.0
+sepsis,temporal_medium,top-k votes,0.667,0.8589543937708565
+sepsis,temporal_medium,top-k votes,0.667,0.8738598442714127
+sepsis,temporal_medium,top-k votes,0.667,0.8253615127919911
+sepsis,temporal_medium,top-k votes,1.0,0.9459399332591769
+sepsis,temporal_medium,top-k votes,0.333,0.0
+sepsis,temporal_medium,top-k votes,0.667,0.8976640711902113
+sepsis,temporal_medium,top-k votes,0.667,0.8424916573971079
+sepsis,temporal_medium,top-k votes,0.333,0.0
+sepsis,temporal_medium,top-k votes,0.333,0.0
+sepsis,temporal_medium,top-k votes,0.667,0.9050055617352614
+sepsis,temporal_medium,top-k votes,0.0,0.0
+sepsis,temporal_medium,top-k votes,0.333,0.0
+sepsis,temporal_medium,top-k votes,0.333,0.0
+sepsis,temporal_medium,top-k votes,0.333,0.0
+sepsis,temporal_medium,top-k votes,0.667,0.9141268075639599
+sepsis,temporal_medium,top-k votes,0.667,0.8774193548387097
+sepsis,temporal_medium,top-k votes,0.333,0.0
+sepsis,temporal_medium,top-k votes,0.5,0.24404894327030033
+sepsis,temporal_medium,top-k votes,0.5,0.257174638487208
+sepsis,temporal_medium,top-k votes,0.75,0.9279199110122358
+sepsis,temporal_medium,top-k votes,0.25,0.0
+sepsis,temporal_medium,top-k votes,0.5,0.2865406006674082
+sepsis,temporal_medium,top-k votes,0.5,0.28231368186874306
+sepsis,temporal_medium,top-k votes,0.5,0.21090100111234705
+sepsis,temporal_medium,top-k votes,0.75,0.9308120133481647
+sepsis,temporal_medium,top-k votes,0.75,0.9272525027808677
+sepsis,temporal_medium,top-k votes,0.5,0.274972191323693
+sepsis,temporal_medium,top-k votes,0.25,0.0
+sepsis,temporal_medium,top-k votes,0.5,0.30634037819799775
+sepsis,temporal_medium,top-k votes,0.5,0.3263626251390434
+sepsis,temporal_medium,top-k votes,0.25,0.0
+sepsis,temporal_medium,top-k votes,0.5,0.25139043381535037
+sepsis,temporal_medium,top-k votes,0.4,0.01824249165739711
+sepsis,temporal_medium,top-k votes,0.6,0.8662958843159065
+sepsis,temporal_medium,top-k votes,0.6,0.8220244716351501
+sepsis,temporal_medium,top-k votes,0.4,0.03248053392658509
+sepsis,temporal_medium,top-k votes,0.6,0.8182424916573972
+sepsis,temporal_medium,top-k votes,0.4,0.022914349276974416
+sepsis,temporal_medium,top-k votes,0.5,0.5007786429365962
+sepsis,temporal_medium,unanimity,0.667,0.0
+sepsis,temporal_medium,unanimity,0.333,0.0
+sepsis,temporal_medium,unanimity,0.333,0.0
+sepsis,temporal_medium,unanimity,0.667,0.0
+sepsis,temporal_medium,unanimity,0.667,0.0
+sepsis,temporal_medium,unanimity,0.667,0.0
+sepsis,temporal_medium,unanimity,1.0,0.9219132369299221
+sepsis,temporal_medium,unanimity,0.333,0.0
+sepsis,temporal_medium,unanimity,0.667,0.0
+sepsis,temporal_medium,unanimity,0.667,0.0
+sepsis,temporal_medium,unanimity,0.333,0.0
+sepsis,temporal_medium,unanimity,0.333,0.0
+sepsis,temporal_medium,unanimity,0.667,0.0
+sepsis,temporal_medium,unanimity,0.0,0.0
+sepsis,temporal_medium,unanimity,0.333,0.0
+sepsis,temporal_medium,unanimity,0.333,0.0
+sepsis,temporal_medium,unanimity,0.333,0.0
+sepsis,temporal_medium,unanimity,0.667,0.0
+sepsis,temporal_medium,unanimity,0.667,0.0
+sepsis,temporal_medium,unanimity,0.333,0.0
+sepsis,temporal_medium,unanimity,0.5,0.0
+sepsis,temporal_medium,unanimity,0.5,0.0
+sepsis,temporal_medium,unanimity,0.75,0.0
+sepsis,temporal_medium,unanimity,0.25,0.0
+sepsis,temporal_medium,unanimity,0.5,0.0
+sepsis,temporal_medium,unanimity,0.5,0.0
+sepsis,temporal_medium,unanimity,0.5,0.0
+sepsis,temporal_medium,unanimity,0.75,0.0
+sepsis,temporal_medium,unanimity,0.75,0.0
+sepsis,temporal_medium,unanimity,0.5,0.0
+sepsis,temporal_medium,unanimity,0.25,0.0
+sepsis,temporal_medium,unanimity,0.5,0.0
+sepsis,temporal_medium,unanimity,0.5,0.0
+sepsis,temporal_medium,unanimity,0.25,0.0
+sepsis,temporal_medium,unanimity,0.5,0.0
+sepsis,temporal_medium,unanimity,0.4,0.0
+sepsis,temporal_medium,unanimity,0.6,0.0
+sepsis,temporal_medium,unanimity,0.6,0.0
+sepsis,temporal_medium,unanimity,0.4,0.0
+sepsis,temporal_medium,unanimity,0.6,0.0
+sepsis,temporal_medium,unanimity,0.4,0.0
+sepsis,temporal_medium,unanimity,0.5,0.0
+sepsis,temporal_strong,mean rank,0.667,0.5966629588431591
+sepsis,temporal_strong,mean rank,0.333,0.0
+sepsis,temporal_strong,mean rank,0.333,0.0
+sepsis,temporal_strong,mean rank,0.667,0.6411568409343715
+sepsis,temporal_strong,mean rank,0.667,0.5788654060066741
+sepsis,temporal_strong,mean rank,0.667,0.44093437152391546
+sepsis,temporal_strong,mean rank,1.0,0.9550611790878755
+sepsis,temporal_strong,mean rank,0.333,0.0
+sepsis,temporal_strong,mean rank,0.667,0.6689655172413793
+sepsis,temporal_strong,mean rank,0.667,0.49922135706340376
+sepsis,temporal_strong,mean rank,0.333,0.0
+sepsis,temporal_strong,mean rank,0.333,0.0
+sepsis,temporal_strong,mean rank,0.667,0.6037819799777531
+sepsis,temporal_strong,mean rank,0.0,0.0
+sepsis,temporal_strong,mean rank,0.333,0.0
+sepsis,temporal_strong,mean rank,0.333,0.0
+sepsis,temporal_strong,mean rank,0.333,0.0
+sepsis,temporal_strong,mean rank,0.667,0.5895439377085651
+sepsis,temporal_strong,mean rank,0.667,0.5012235817575084
+sepsis,temporal_strong,mean rank,0.333,0.0
+sepsis,temporal_strong,mean rank,0.5,0.0006674082313681868
+sepsis,temporal_strong,mean rank,0.5,0.0004449388209121246
+sepsis,temporal_strong,mean rank,0.75,0.9003337041156841
+sepsis,temporal_strong,mean rank,0.25,0.0
+sepsis,temporal_strong,mean rank,0.5,0.0006674082313681868
+sepsis,temporal_strong,mean rank,0.5,0.0002224694104560623
+sepsis,temporal_strong,mean rank,0.5,0.0011123470522803114
+sepsis,temporal_strong,mean rank,0.75,0.8961067853170189
+sepsis,temporal_strong,mean rank,0.75,0.8765294771968855
+sepsis,temporal_strong,mean rank,0.5,0.0008898776418242492
+sepsis,temporal_strong,mean rank,0.25,0.0
+sepsis,temporal_strong,mean rank,0.5,0.0006674082313681868
+sepsis,temporal_strong,mean rank,0.5,0.0002224694104560623
+sepsis,temporal_strong,mean rank,0.25,0.0
+sepsis,temporal_strong,mean rank,0.5,0.0006674082313681868
+sepsis,temporal_strong,mean rank,0.4,0.0
+sepsis,temporal_strong,mean rank,0.6,0.22669632925472746
+sepsis,temporal_strong,mean rank,0.6,0.17953281423804227
+sepsis,temporal_strong,mean rank,0.4,0.0
+sepsis,temporal_strong,mean rank,0.6,0.2075639599555061
+sepsis,temporal_strong,mean rank,0.4,0.0
+sepsis,temporal_strong,mean rank,0.5,0.0002224694104560623
+sepsis,temporal_strong,mean score,0.667,0.9161290322580645
+sepsis,temporal_strong,mean score,0.333,0.8660734149054505
+sepsis,temporal_strong,mean score,0.333,0.8665183537263627
+sepsis,temporal_strong,mean score,0.667,0.9374860956618465
+sepsis,temporal_strong,mean score,0.667,0.9243604004449388
+sepsis,temporal_strong,mean score,0.667,0.9205784204671857
+sepsis,temporal_strong,mean score,1.0,0.9486095661846496
+sepsis,temporal_strong,mean score,0.333,0.8807563959955507
+sepsis,temporal_strong,mean score,0.667,0.946384872080089
+sepsis,temporal_strong,mean score,0.667,0.9399332591768632
+sepsis,temporal_strong,mean score,0.333,0.6907675194660734
+sepsis,temporal_strong,mean score,0.333,0.7001112347052281
+sepsis,temporal_strong,mean score,0.667,0.9061179087875417
+sepsis,temporal_strong,mean score,0.0,0.0
+sepsis,temporal_strong,mean score,0.333,0.8375973303670745
+sepsis,temporal_strong,mean score,0.333,0.8362625139043381
+sepsis,temporal_strong,mean score,0.333,0.7130144605116796
+sepsis,temporal_strong,mean score,0.667,0.9134593993325918
+sepsis,temporal_strong,mean score,0.667,0.9127919911012236
+sepsis,temporal_strong,mean score,0.333,0.8522803114571746
+sepsis,temporal_strong,mean score,0.5,0.8916573971078977
+sepsis,temporal_strong,mean score,0.5,0.8898776418242491
+sepsis,temporal_strong,mean score,0.75,0.9345939933259176
+sepsis,temporal_strong,mean score,0.25,0.7979977753058954
+sepsis,temporal_strong,mean score,0.5,0.9170189098998888
+sepsis,temporal_strong,mean score,0.5,0.9154616240266963
+sepsis,temporal_strong,mean score,0.5,0.8936596218020022
+sepsis,temporal_strong,mean score,0.75,0.9377085650723026
+sepsis,temporal_strong,mean score,0.75,0.9377085650723026
+sepsis,temporal_strong,mean score,0.5,0.9205784204671857
+sepsis,temporal_strong,mean score,0.25,0.5590656284760845
+sepsis,temporal_strong,mean score,0.5,0.8783092324805339
+sepsis,temporal_strong,mean score,0.5,0.8791991101223582
+sepsis,temporal_strong,mean score,0.25,0.763959955506118
+sepsis,temporal_strong,mean score,0.5,0.8838709677419355
+sepsis,temporal_strong,mean score,0.4,0.8591768631813126
+sepsis,temporal_strong,mean score,0.6,0.9165739710789766
+sepsis,temporal_strong,mean score,0.6,0.9165739710789766
+sepsis,temporal_strong,mean score,0.4,0.8936596218020022
+sepsis,temporal_strong,mean score,0.6,0.921245828698554
+sepsis,temporal_strong,mean score,0.4,0.8442714126807565
+sepsis,temporal_strong,mean score,0.5,0.9023359288097886
+sepsis,temporal_strong,median rank,0.667,0.9192436040044494
+sepsis,temporal_strong,median rank,0.333,0.0
+sepsis,temporal_strong,median rank,0.333,0.0
+sepsis,temporal_strong,median rank,0.667,0.9528364849833147
+sepsis,temporal_strong,median rank,0.667,0.9203559510567297
+sepsis,temporal_strong,median rank,0.667,0.9174638487208009
+sepsis,temporal_strong,median rank,1.0,0.9510567296996663
+sepsis,temporal_strong,median rank,0.333,0.0
+sepsis,temporal_strong,median rank,0.667,0.953726362625139
+sepsis,temporal_strong,median rank,0.667,0.9503893214682981
+sepsis,temporal_strong,median rank,0.333,0.0
+sepsis,temporal_strong,median rank,0.333,0.0
+sepsis,temporal_strong,median rank,0.667,0.9172413793103448
+sepsis,temporal_strong,median rank,0.0,0.0
+sepsis,temporal_strong,median rank,0.333,0.0
+sepsis,temporal_strong,median rank,0.333,0.0
+sepsis,temporal_strong,median rank,0.333,0.0
+sepsis,temporal_strong,median rank,0.667,0.9199110122358176
+sepsis,temporal_strong,median rank,0.667,0.9170189098998888
+sepsis,temporal_strong,median rank,0.333,0.0
+sepsis,temporal_strong,median rank,0.5,0.0013348164627363737
+sepsis,temporal_strong,median rank,0.5,0.0002224694104560623
+sepsis,temporal_strong,median rank,0.75,0.9410456062291435
+sepsis,temporal_strong,median rank,0.25,0.0
+sepsis,temporal_strong,median rank,0.5,0.0002224694104560623
+sepsis,temporal_strong,median rank,0.5,0.0
+sepsis,temporal_strong,median rank,0.5,0.0004449388209121246
+sepsis,temporal_strong,median rank,0.75,0.9408231368186875
+sepsis,temporal_strong,median rank,0.75,0.9383759733036707
+sepsis,temporal_strong,median rank,0.5,0.0011123470522803114
+sepsis,temporal_strong,median rank,0.25,0.0
+sepsis,temporal_strong,median rank,0.5,0.0002224694104560623
+sepsis,temporal_strong,median rank,0.5,0.0
+sepsis,temporal_strong,median rank,0.25,0.0
+sepsis,temporal_strong,median rank,0.5,0.0008898776418242492
+sepsis,temporal_strong,median rank,0.4,0.0
+sepsis,temporal_strong,median rank,0.6,0.9219132369299221
+sepsis,temporal_strong,median rank,0.6,0.9203559510567297
+sepsis,temporal_strong,median rank,0.4,0.0
+sepsis,temporal_strong,median rank,0.6,0.92146829810901
+sepsis,temporal_strong,median rank,0.4,0.0
+sepsis,temporal_strong,median rank,0.5,0.0
+sepsis,temporal_strong,top-k votes,0.667,0.8458286985539488
+sepsis,temporal_strong,top-k votes,0.333,0.0
+sepsis,temporal_strong,top-k votes,0.333,0.0
+sepsis,temporal_strong,top-k votes,0.667,0.9078976640711902
+sepsis,temporal_strong,top-k votes,0.667,0.8171301446051168
+sepsis,temporal_strong,top-k votes,0.667,0.7773081201334816
+sepsis,temporal_strong,top-k votes,1.0,0.9543937708565072
+sepsis,temporal_strong,top-k votes,0.333,0.0
+sepsis,temporal_strong,top-k votes,0.667,0.9030033370411569
+sepsis,temporal_strong,top-k votes,0.667,0.856952169076752
+sepsis,temporal_strong,top-k votes,0.333,0.0
+sepsis,temporal_strong,top-k votes,0.333,0.0
+sepsis,temporal_strong,top-k votes,0.667,0.8273637374860957
+sepsis,temporal_strong,top-k votes,0.0,0.0
+sepsis,temporal_strong,top-k votes,0.333,0.0
+sepsis,temporal_strong,top-k votes,0.333,0.0
+sepsis,temporal_strong,top-k votes,0.333,0.0
+sepsis,temporal_strong,top-k votes,0.667,0.8525027808676306
+sepsis,temporal_strong,top-k votes,0.667,0.8151279199110122
+sepsis,temporal_strong,top-k votes,0.333,0.0
+sepsis,temporal_strong,top-k votes,0.5,0.19443826473859843
+sepsis,temporal_strong,top-k votes,0.5,0.24493882091212457
+sepsis,temporal_strong,top-k votes,0.75,0.9330367074527253
+sepsis,temporal_strong,top-k votes,0.25,0.0
+sepsis,temporal_strong,top-k votes,0.5,0.2553948832035595
+sepsis,temporal_strong,top-k votes,0.5,0.2878754171301446
+sepsis,temporal_strong,top-k votes,0.5,0.2371523915461624
+sepsis,temporal_strong,top-k votes,0.75,0.9339265850945495
+sepsis,temporal_strong,top-k votes,0.75,0.9301446051167964
+sepsis,temporal_strong,top-k votes,0.5,0.2832035595105673
+sepsis,temporal_strong,top-k votes,0.25,0.0
+sepsis,temporal_strong,top-k votes,0.5,0.24805339265850945
+sepsis,temporal_strong,top-k votes,0.5,0.2585094549499444
+sepsis,temporal_strong,top-k votes,0.25,0.0
+sepsis,temporal_strong,top-k votes,0.5,0.26473859844271413
+sepsis,temporal_strong,top-k votes,0.4,0.01846496106785317
+sepsis,temporal_strong,top-k votes,0.6,0.8264738598442715
+sepsis,temporal_strong,top-k votes,0.6,0.807119021134594
+sepsis,temporal_strong,top-k votes,0.4,0.023581757508342602
+sepsis,temporal_strong,top-k votes,0.6,0.8140155728587319
+sepsis,temporal_strong,top-k votes,0.4,0.027808676307007785
+sepsis,temporal_strong,top-k votes,0.5,0.4972191323692992
+sepsis,temporal_strong,unanimity,0.667,0.0
+sepsis,temporal_strong,unanimity,0.333,0.0
+sepsis,temporal_strong,unanimity,0.333,0.0
+sepsis,temporal_strong,unanimity,0.667,0.0
+sepsis,temporal_strong,unanimity,0.667,0.0
+sepsis,temporal_strong,unanimity,0.667,0.0
+sepsis,temporal_strong,unanimity,1.0,0.9187986651835373
+sepsis,temporal_strong,unanimity,0.333,0.0
+sepsis,temporal_strong,unanimity,0.667,0.0
+sepsis,temporal_strong,unanimity,0.667,0.0
+sepsis,temporal_strong,unanimity,0.333,0.0
+sepsis,temporal_strong,unanimity,0.333,0.0
+sepsis,temporal_strong,unanimity,0.667,0.0
+sepsis,temporal_strong,unanimity,0.0,0.0
+sepsis,temporal_strong,unanimity,0.333,0.0
+sepsis,temporal_strong,unanimity,0.333,0.0
+sepsis,temporal_strong,unanimity,0.333,0.0
+sepsis,temporal_strong,unanimity,0.667,0.0
+sepsis,temporal_strong,unanimity,0.667,0.0
+sepsis,temporal_strong,unanimity,0.333,0.0
+sepsis,temporal_strong,unanimity,0.5,0.0
+sepsis,temporal_strong,unanimity,0.5,0.0
+sepsis,temporal_strong,unanimity,0.75,0.0
+sepsis,temporal_strong,unanimity,0.25,0.0
+sepsis,temporal_strong,unanimity,0.5,0.0
+sepsis,temporal_strong,unanimity,0.5,0.0
+sepsis,temporal_strong,unanimity,0.5,0.0
+sepsis,temporal_strong,unanimity,0.75,0.0
+sepsis,temporal_strong,unanimity,0.75,0.0
+sepsis,temporal_strong,unanimity,0.5,0.0
+sepsis,temporal_strong,unanimity,0.25,0.0
+sepsis,temporal_strong,unanimity,0.5,0.0
+sepsis,temporal_strong,unanimity,0.5,0.0
+sepsis,temporal_strong,unanimity,0.25,0.0
+sepsis,temporal_strong,unanimity,0.5,0.0
+sepsis,temporal_strong,unanimity,0.4,0.0
+sepsis,temporal_strong,unanimity,0.6,0.0
+sepsis,temporal_strong,unanimity,0.6,0.0
+sepsis,temporal_strong,unanimity,0.4,0.0
+sepsis,temporal_strong,unanimity,0.6,0.0
+sepsis,temporal_strong,unanimity,0.4,0.0
+sepsis,temporal_strong,unanimity,0.5,0.0
+drought,temporal_weak,mean rank,0.667,0.24690759155954403
+drought,temporal_weak,mean rank,0.333,0.0
+drought,temporal_weak,mean rank,0.333,0.0
+drought,temporal_weak,mean rank,0.667,0.25175842832888673
+drought,temporal_weak,mean rank,0.667,0.28183361629881154
+drought,temporal_weak,mean rank,0.667,0.2864419112296871
+drought,temporal_weak,mean rank,1.0,0.845985932573369
+drought,temporal_weak,mean rank,0.333,0.0
+drought,temporal_weak,mean rank,0.667,0.28037836526800874
+drought,temporal_weak,mean rank,0.667,0.2762551540140674
+drought,temporal_weak,mean rank,0.333,0.0
+drought,temporal_weak,mean rank,0.333,0.0
+drought,temporal_weak,mean rank,0.667,0.24909046810574825
+drought,temporal_weak,mean rank,0.0,0.0
+drought,temporal_weak,mean rank,0.333,0.0
+drought,temporal_weak,mean rank,0.333,0.0
+drought,temporal_weak,mean rank,0.333,0.0
+drought,temporal_weak,mean rank,0.667,0.28741207858355566
+drought,temporal_weak,mean rank,0.667,0.2726170264370604
+drought,temporal_weak,mean rank,0.333,0.0
+drought,temporal_weak,mean rank,0.5,0.0007276255154014067
+drought,temporal_weak,mean rank,0.5,0.00024254183846713557
+drought,temporal_weak,mean rank,0.75,0.583070579674994
+drought,temporal_weak,mean rank,0.25,0.0
+drought,temporal_weak,mean rank,0.5,0.0007276255154014067
+drought,temporal_weak,mean rank,0.5,0.0
+drought,temporal_weak,mean rank,0.5,0.0019403347077370846
+drought,temporal_weak,mean rank,0.75,0.5939849624060151
+drought,temporal_weak,mean rank,0.75,0.5854959980596653
+drought,temporal_weak,mean rank,0.5,0.001212709192335678
+drought,temporal_weak,mean rank,0.25,0.0
+drought,temporal_weak,mean rank,0.5,0.0007276255154014067
+drought,temporal_weak,mean rank,0.5,0.0
+drought,temporal_weak,mean rank,0.25,0.0
+drought,temporal_weak,mean rank,0.5,0.001212709192335678
+drought,temporal_weak,mean rank,0.4,0.0
+drought,temporal_weak,mean rank,0.6,0.08125151588649042
+drought,temporal_weak,mean rank,0.6,0.07615813727868057
+drought,temporal_weak,mean rank,0.4,0.0
+drought,temporal_weak,mean rank,0.6,0.10186757215619695
+drought,temporal_weak,mean rank,0.4,0.0
+drought,temporal_weak,mean rank,0.5,0.0009701673538685423
+drought,temporal_weak,mean score,0.667,0.6682027649769585
+drought,temporal_weak,mean score,0.333,0.3626000485083677
+drought,temporal_weak,mean score,0.333,0.3611447974775649
+drought,temporal_weak,mean score,0.667,0.6878486538927965
+drought,temporal_weak,mean score,0.667,0.7150133398011157
+drought,temporal_weak,mean score,0.667,0.7053116662624302
+drought,temporal_weak,mean score,1.0,0.8391947610962891
+drought,temporal_weak,mean score,0.333,0.41280620907106474
+drought,temporal_weak,mean score,0.667,0.7290807664322095
+drought,temporal_weak,mean score,0.667,0.7220470531166626
+drought,temporal_weak,mean score,0.333,0.3912199854474897
+drought,temporal_weak,mean score,0.333,0.3892796507397526
+drought,temporal_weak,mean score,0.667,0.6939121998544749
+drought,temporal_weak,mean score,0.0,0.0
+drought,temporal_weak,mean score,0.333,0.42105263157894735
+drought,temporal_weak,mean score,0.333,0.41741450400194036
+drought,temporal_weak,mean score,0.333,0.4368178510793112
+drought,temporal_weak,mean score,0.667,0.733446519524618
+drought,temporal_weak,mean score,0.667,0.7256851806936696
+drought,temporal_weak,mean score,0.333,0.4685908319185059
+drought,temporal_weak,mean score,0.5,0.5663351928207616
+drought,temporal_weak,mean score,0.5,0.5629396070822217
+drought,temporal_weak,mean score,0.75,0.7385398981324278
+drought,temporal_weak,mean score,0.25,0.23672083434392432
+drought,temporal_weak,mean score,0.5,0.5893766674751395
+drought,temporal_weak,mean score,0.5,0.585010914382731
+drought,temporal_weak,mean score,0.5,0.6000485083676934
+drought,temporal_weak,mean score,0.75,0.7630366238176085
+drought,temporal_weak,mean score,0.75,0.7577007033713316
+drought,temporal_weak,mean score,0.5,0.6148435605141886
+drought,temporal_weak,mean score,0.25,0.26631093863691485
+drought,temporal_weak,mean score,0.5,0.5966529226291535
+drought,temporal_weak,mean score,0.5,0.5937424205675479
+drought,temporal_weak,mean score,0.25,0.2925054571913655
+drought,temporal_weak,mean score,0.5,0.6255154014067427
+drought,temporal_weak,mean score,0.4,0.47974775648799417
+drought,temporal_weak,mean score,0.6,0.674508852777104
+drought,temporal_weak,mean score,0.6,0.6689303904923599
+drought,temporal_weak,mean score,0.4,0.4984234780499636
+drought,temporal_weak,mean score,0.6,0.6813000242541839
+drought,temporal_weak,mean score,0.4,0.5090953189425176
+drought,temporal_weak,mean score,0.5,0.6078098471986417
+drought,temporal_weak,median rank,0.667,0.7991753577492118
+drought,temporal_weak,median rank,0.333,0.0
+drought,temporal_weak,median rank,0.333,0.0
+drought,temporal_weak,median rank,0.667,0.8083919476109629
+drought,temporal_weak,median rank,0.667,0.7952946883337376
+drought,temporal_weak,median rank,0.667,0.799660441426146
+drought,temporal_weak,median rank,1.0,0.8309483385884066
+drought,temporal_weak,median rank,0.333,0.0
+drought,temporal_weak,median rank,0.667,0.8037836526800873
+drought,temporal_weak,median rank,0.667,0.8074217802570943
+drought,temporal_weak,median rank,0.333,0.0
+drought,temporal_weak,median rank,0.333,0.0
+drought,temporal_weak,median rank,0.667,0.8144554935726412
+drought,temporal_weak,median rank,0.0,0.0
+drought,temporal_weak,median rank,0.333,0.0
+drought,temporal_weak,median rank,0.333,0.0
+drought,temporal_weak,median rank,0.333,0.0
+drought,temporal_weak,median rank,0.667,0.8083919476109629
+drought,temporal_weak,median rank,0.667,0.8091195731263643
+drought,temporal_weak,median rank,0.333,0.0
+drought,temporal_weak,median rank,0.5,0.0009701673538685423
+drought,temporal_weak,median rank,0.5,0.00048508367693427115
+drought,temporal_weak,median rank,0.75,0.8253698763036624
+drought,temporal_weak,median rank,0.25,0.0
+drought,temporal_weak,median rank,0.5,0.00048508367693427115
+drought,temporal_weak,median rank,0.5,0.0
+drought,temporal_weak,median rank,0.5,0.001212709192335678
+drought,temporal_weak,median rank,0.75,0.8166383701188455
+drought,temporal_weak,median rank,0.75,0.8217317487266553
+drought,temporal_weak,median rank,0.5,0.00048508367693427115
+drought,temporal_weak,median rank,0.25,0.0
+drought,temporal_weak,median rank,0.5,0.0007276255154014067
+drought,temporal_weak,median rank,0.5,0.0
+drought,temporal_weak,median rank,0.25,0.0
+drought,temporal_weak,median rank,0.5,0.00048508367693427115
+drought,temporal_weak,median rank,0.4,0.0
+drought,temporal_weak,median rank,0.6,0.7909289352413291
+drought,temporal_weak,median rank,0.6,0.7914140189182634
+drought,temporal_weak,median rank,0.4,0.0
+drought,temporal_weak,median rank,0.6,0.7848653892796508
+drought,temporal_weak,median rank,0.4,0.0
+drought,temporal_weak,median rank,0.5,0.0009701673538685423
+drought,temporal_weak,top-k votes,0.667,0.7426631093863691
+drought,temporal_weak,top-k votes,0.333,0.0
+drought,temporal_weak,top-k votes,0.333,0.0
+drought,temporal_weak,top-k votes,0.667,0.7523647829250546
+drought,temporal_weak,top-k votes,0.667,0.7147707979626485
+drought,temporal_weak,top-k votes,0.667,0.7305360174630123
+drought,temporal_weak,top-k votes,1.0,0.8372544263885521
+drought,temporal_weak,top-k votes,0.333,0.0
+drought,temporal_weak,top-k votes,0.667,0.7133155469318457
+drought,temporal_weak,top-k votes,0.667,0.7356293960708222
+drought,temporal_weak,top-k votes,0.333,0.0
+drought,temporal_weak,top-k votes,0.333,0.0
+drought,temporal_weak,top-k votes,0.667,0.7654620422022799
+drought,temporal_weak,top-k votes,0.0,0.0
+drought,temporal_weak,top-k votes,0.333,0.0
+drought,temporal_weak,top-k votes,0.333,0.0
+drought,temporal_weak,top-k votes,0.333,0.0
+drought,temporal_weak,top-k votes,0.667,0.7285956827552753
+drought,temporal_weak,top-k votes,0.667,0.7453310696095077
+drought,temporal_weak,top-k votes,0.333,0.0
+drought,temporal_weak,top-k votes,0.5,0.28910987145282563
+drought,temporal_weak,top-k votes,0.5,0.27237448459859326
+drought,temporal_weak,top-k votes,0.75,0.8108173659956343
+drought,temporal_weak,top-k votes,0.25,0.0
+drought,temporal_weak,top-k votes,0.5,0.291535289837497
+drought,temporal_weak,top-k votes,0.5,0.2680087315061848
+drought,temporal_weak,top-k votes,0.5,0.19888430754305117
+drought,temporal_weak,top-k votes,0.75,0.8054814455493573
+drought,temporal_weak,top-k votes,0.75,0.8064516129032258
+drought,temporal_weak,top-k votes,0.5,0.20761581372786805
+drought,temporal_weak,top-k votes,0.25,0.0
+drought,temporal_weak,top-k votes,0.5,0.29687121028377395
+drought,temporal_weak,top-k votes,0.5,0.2779529468833374
+drought,temporal_weak,top-k votes,0.25,0.0
+drought,temporal_weak,top-k votes,0.5,0.20349260247392675
+drought,temporal_weak,top-k votes,0.4,0.040989570700945915
+drought,temporal_weak,top-k votes,0.6,0.706524375454766
+drought,temporal_weak,top-k votes,0.6,0.7135580887703129
+drought,temporal_weak,top-k votes,0.4,0.04171719621634732
+drought,temporal_weak,top-k votes,0.6,0.6747513946155712
+drought,temporal_weak,top-k votes,0.4,0.04123211253941305
+drought,temporal_weak,top-k votes,0.5,0.4159592529711375
+drought,temporal_weak,unanimity,0.667,0.0
+drought,temporal_weak,unanimity,0.333,0.0
+drought,temporal_weak,unanimity,0.333,0.0
+drought,temporal_weak,unanimity,0.667,0.0
+drought,temporal_weak,unanimity,0.667,0.0
+drought,temporal_weak,unanimity,0.667,0.0
+drought,temporal_weak,unanimity,1.0,0.7948096046568033
+drought,temporal_weak,unanimity,0.333,0.0
+drought,temporal_weak,unanimity,0.667,0.0
+drought,temporal_weak,unanimity,0.667,0.0
+drought,temporal_weak,unanimity,0.333,0.0
+drought,temporal_weak,unanimity,0.333,0.0
+drought,temporal_weak,unanimity,0.667,0.0
+drought,temporal_weak,unanimity,0.0,0.0
+drought,temporal_weak,unanimity,0.333,0.0
+drought,temporal_weak,unanimity,0.333,0.0
+drought,temporal_weak,unanimity,0.333,0.0
+drought,temporal_weak,unanimity,0.667,0.0
+drought,temporal_weak,unanimity,0.667,0.0
+drought,temporal_weak,unanimity,0.333,0.0
+drought,temporal_weak,unanimity,0.5,0.0
+drought,temporal_weak,unanimity,0.5,0.0
+drought,temporal_weak,unanimity,0.75,0.0
+drought,temporal_weak,unanimity,0.25,0.0
+drought,temporal_weak,unanimity,0.5,0.0
+drought,temporal_weak,unanimity,0.5,0.0
+drought,temporal_weak,unanimity,0.5,0.0
+drought,temporal_weak,unanimity,0.75,0.0
+drought,temporal_weak,unanimity,0.75,0.0
+drought,temporal_weak,unanimity,0.5,0.0
+drought,temporal_weak,unanimity,0.25,0.0
+drought,temporal_weak,unanimity,0.5,0.0
+drought,temporal_weak,unanimity,0.5,0.0
+drought,temporal_weak,unanimity,0.25,0.0
+drought,temporal_weak,unanimity,0.5,0.0
+drought,temporal_weak,unanimity,0.4,0.0
+drought,temporal_weak,unanimity,0.6,0.0
+drought,temporal_weak,unanimity,0.6,0.0
+drought,temporal_weak,unanimity,0.4,0.0
+drought,temporal_weak,unanimity,0.6,0.0
+drought,temporal_weak,unanimity,0.4,0.0
+drought,temporal_weak,unanimity,0.5,0.0
+drought,temporal_medium,mean rank,0.667,0.4004365753092408
+drought,temporal_medium,mean rank,0.333,0.0
+drought,temporal_medium,mean rank,0.333,0.0
+drought,temporal_medium,mean rank,0.667,0.4314819306330342
+drought,temporal_medium,mean rank,0.667,0.45985932573368904
+drought,temporal_medium,mean rank,0.667,0.4171719621634732
+drought,temporal_medium,mean rank,1.0,0.9294203250060635
+drought,temporal_medium,mean rank,0.333,0.0
+drought,temporal_medium,mean rank,0.667,0.48241571671113265
+drought,temporal_medium,mean rank,0.667,0.41353383458646614
+drought,temporal_medium,mean rank,0.333,0.0
+drought,temporal_medium,mean rank,0.333,0.0
+drought,temporal_medium,mean rank,0.667,0.4254183846713558
+drought,temporal_medium,mean rank,0.0,0.0
+drought,temporal_medium,mean rank,0.333,0.0
+drought,temporal_medium,mean rank,0.333,0.0
+drought,temporal_medium,mean rank,0.333,0.0
+drought,temporal_medium,mean rank,0.667,0.47416929420325005
+drought,temporal_medium,mean rank,0.667,0.39655590589376666
+drought,temporal_medium,mean rank,0.333,0.0
+drought,temporal_medium,mean rank,0.5,0.001212709192335678
+drought,temporal_medium,mean rank,0.5,0.001697792869269949
+drought,temporal_medium,mean rank,0.75,0.8134853262187728
+drought,temporal_medium,mean rank,0.25,0.0
+drought,temporal_medium,mean rank,0.5,0.0014552510308028135
+drought,temporal_medium,mean rank,0.5,0.00024254183846713557
+drought,temporal_medium,mean rank,0.5,0.001697792869269949
+drought,temporal_medium,mean rank,0.75,0.8171234537957798
+drought,temporal_medium,mean rank,0.75,0.7902013097259277
+drought,temporal_medium,mean rank,0.5,0.0026679602231384912
+drought,temporal_medium,mean rank,0.25,0.0
+drought,temporal_medium,mean rank,0.5,0.0019403347077370846
+drought,temporal_medium,mean rank,0.5,0.00048508367693427115
+drought,temporal_medium,mean rank,0.25,0.0
+drought,temporal_medium,mean rank,0.5,0.0009701673538685423
+drought,temporal_medium,mean rank,0.4,0.0
+drought,temporal_medium,mean rank,0.6,0.17050691244239632
+drought,temporal_medium,mean rank,0.6,0.11908804268736357
+drought,temporal_medium,mean rank,0.4,0.0
+drought,temporal_medium,mean rank,0.6,0.1765704584040747
+drought,temporal_medium,mean rank,0.4,0.0
+drought,temporal_medium,mean rank,0.5,0.001212709192335678
+drought,temporal_medium,mean score,0.667,0.8661169051661411
+drought,temporal_medium,mean score,0.333,0.7266553480475382
+drought,temporal_medium,mean score,0.333,0.7220470531166626
+drought,temporal_medium,mean score,0.667,0.8733931603201552
+drought,temporal_medium,mean score,0.667,0.8804268736357022
+drought,temporal_medium,mean score,0.667,0.8750909531894252
+drought,temporal_medium,mean score,1.0,0.9274799902983265
+drought,temporal_medium,mean score,0.333,0.7385398981324278
+drought,temporal_medium,mean score,0.667,0.8852777104050449
+drought,temporal_medium,mean score,0.667,0.8816395828280378
+drought,temporal_medium,mean score,0.333,0.7043414989085617
+drought,temporal_medium,mean score,0.333,0.7016735386854233
+drought,temporal_medium,mean score,0.667,0.8656318214892069
+drought,temporal_medium,mean score,0.0,0.0
+drought,temporal_medium,mean score,0.333,0.7312636429784137
+drought,temporal_medium,mean score,0.333,0.7276255154014067
+drought,temporal_medium,mean score,0.333,0.7222895949551298
+drought,temporal_medium,mean score,0.667,0.878486538927965
+drought,temporal_medium,mean score,0.667,0.872908076643221
+drought,temporal_medium,mean score,0.333,0.7465437788018433
+drought,temporal_medium,mean score,0.5,0.819306330341984
+drought,temporal_medium,mean score,0.5,0.815668202764977
+drought,temporal_medium,mean score,0.75,0.8862478777589134
+drought,temporal_medium,mean score,0.25,0.6330341983992238
+drought,temporal_medium,mean score,0.5,0.8292505457191366
+drought,temporal_medium,mean score,0.5,0.8241571671113267
+drought,temporal_medium,mean score,0.5,0.8243997089497939
+drought,temporal_medium,mean score,0.75,0.8952219257821974
+drought,temporal_medium,mean score,0.75,0.8947368421052632
+drought,temporal_medium,mean score,0.5,0.8341013824884793
+drought,temporal_medium,mean score,0.25,0.6141159349987872
+drought,temporal_medium,mean score,0.5,0.8236720834343925
+drought,temporal_medium,mean score,0.5,0.8188212466650497
+drought,temporal_medium,mean score,0.25,0.6461314576764492
+drought,temporal_medium,mean score,0.5,0.8263400436575309
+drought,temporal_medium,mean score,0.4,0.7737084647101625
+drought,temporal_medium,mean score,0.6,0.8593257336890614
+drought,temporal_medium,mean score,0.6,0.8556876061120543
+drought,temporal_medium,mean score,0.4,0.7819548872180451
+drought,temporal_medium,mean score,0.6,0.862236235750667
+drought,temporal_medium,mean score,0.4,0.7773465922871695
+drought,temporal_medium,mean score,0.5,0.8256124181421295
+drought,temporal_medium,median rank,0.667,0.9143827310211011
+drought,temporal_medium,median rank,0.333,0.0
+drought,temporal_medium,median rank,0.333,0.0
+drought,temporal_medium,median rank,0.667,0.9187484841135096
+drought,temporal_medium,median rank,0.667,0.9114722289594955
+drought,temporal_medium,median rank,0.667,0.9109871452825612
+drought,temporal_medium,median rank,1.0,0.9219015280135824
+drought,temporal_medium,median rank,0.333,0.0
+drought,temporal_medium,median rank,0.667,0.9155954402134369
+drought,temporal_medium,median rank,0.667,0.9163230657288383
+drought,temporal_medium,median rank,0.333,0.0
+drought,temporal_medium,median rank,0.333,0.0
+drought,temporal_medium,median rank,0.667,0.9131700218287655
+drought,temporal_medium,median rank,0.0,0.0
+drought,temporal_medium,median rank,0.333,0.0
+drought,temporal_medium,median rank,0.333,0.0
+drought,temporal_medium,median rank,0.333,0.0
+drought,temporal_medium,median rank,0.667,0.9097744360902256
+drought,temporal_medium,median rank,0.667,0.9100169779286927
+drought,temporal_medium,median rank,0.333,0.0
+drought,temporal_medium,median rank,0.5,0.001212709192335678
+drought,temporal_medium,median rank,0.5,0.00048508367693427115
+drought,temporal_medium,median rank,0.75,0.919476109628911
+drought,temporal_medium,median rank,0.25,0.0
+drought,temporal_medium,median rank,0.5,0.0026679602231384912
+drought,temporal_medium,median rank,0.5,0.00048508367693427115
+drought,temporal_medium,median rank,0.5,0.0007276255154014067
+drought,temporal_medium,median rank,0.75,0.9172932330827067
+drought,temporal_medium,median rank,0.75,0.9182634004365753
+drought,temporal_medium,median rank,0.5,0.0009701673538685423
+drought,temporal_medium,median rank,0.25,0.0
+drought,temporal_medium,median rank,0.5,0.00218287654620422
+drought,temporal_medium,median rank,0.5,0.0
+drought,temporal_medium,median rank,0.25,0.0
+drought,temporal_medium,median rank,0.5,0.0007276255154014067
+drought,temporal_medium,median rank,0.4,0.0
+drought,temporal_medium,median rank,0.6,0.9080766432209556
+drought,temporal_medium,median rank,0.6,0.9078341013824884
+drought,temporal_medium,median rank,0.4,0.0
+drought,temporal_medium,median rank,0.6,0.9044385156439486
+drought,temporal_medium,median rank,0.4,0.0
+drought,temporal_medium,median rank,0.5,0.0009701673538685423
+drought,temporal_medium,top-k votes,0.667,0.849624060150376
+drought,temporal_medium,top-k votes,0.333,0.0
+drought,temporal_medium,top-k votes,0.333,0.0
+drought,temporal_medium,top-k votes,0.667,0.8593257336890614
+drought,temporal_medium,top-k votes,0.667,0.8137278680572398
+drought,temporal_medium,top-k votes,0.667,0.8159107446034441
+drought,temporal_medium,top-k votes,1.0,0.9269949066213922
+drought,temporal_medium,top-k votes,0.333,0.0
+drought,temporal_medium,top-k votes,0.667,0.8263400436575309
+drought,temporal_medium,top-k votes,0.667,0.8290080038806694
+drought,temporal_medium,top-k votes,0.333,0.0
+drought,temporal_medium,top-k votes,0.333,0.0
+drought,temporal_medium,top-k votes,0.667,0.8503516856657773
+drought,temporal_medium,top-k votes,0.0,0.0
+drought,temporal_medium,top-k votes,0.333,0.0
+drought,temporal_medium,top-k votes,0.333,0.0
+drought,temporal_medium,top-k votes,0.333,0.0
+drought,temporal_medium,top-k votes,0.667,0.8130002425418384
+drought,temporal_medium,top-k votes,0.667,0.8185787048265826
+drought,temporal_medium,top-k votes,0.333,0.0
+drought,temporal_medium,top-k votes,0.5,0.32088285229202035
+drought,temporal_medium,top-k votes,0.5,0.2876546204220228
+drought,temporal_medium,top-k votes,0.75,0.9163230657288383
+drought,temporal_medium,top-k votes,0.25,0.0
+drought,temporal_medium,top-k votes,0.5,0.33713315546931844
+drought,temporal_medium,top-k votes,0.5,0.30341983992238664
+drought,temporal_medium,top-k votes,0.5,0.23065728838224595
+drought,temporal_medium,top-k votes,0.75,0.9138976473441669
+drought,temporal_medium,top-k votes,0.75,0.9117147707979627
+drought,temporal_medium,top-k votes,0.5,0.2527285956827553
+drought,temporal_medium,top-k votes,0.25,0.0
+drought,temporal_medium,top-k votes,0.5,0.3373756973077856
+drought,temporal_medium,top-k votes,0.5,0.29735629396070823
+drought,temporal_medium,top-k votes,0.25,0.0
+drought,temporal_medium,top-k votes,0.5,0.2352655833131215
+drought,temporal_medium,top-k votes,0.4,0.04608294930875576
+drought,temporal_medium,top-k votes,0.6,0.794324520979869
+drought,temporal_medium,top-k votes,0.6,0.7972350230414746
+drought,temporal_medium,top-k votes,0.4,0.050933786078098474
+drought,temporal_medium,top-k votes,0.6,0.7593984962406015
+drought,temporal_medium,top-k votes,0.4,0.04826582585495998
+drought,temporal_medium,top-k votes,0.5,0.4588891583798205
+drought,temporal_medium,unanimity,0.667,0.0
+drought,temporal_medium,unanimity,0.333,0.0
+drought,temporal_medium,unanimity,0.333,0.0
+drought,temporal_medium,unanimity,0.667,0.0
+drought,temporal_medium,unanimity,0.667,0.0
+drought,temporal_medium,unanimity,0.667,0.0
+drought,temporal_medium,unanimity,1.0,0.9092893524132913
+drought,temporal_medium,unanimity,0.333,0.0
+drought,temporal_medium,unanimity,0.667,0.0
+drought,temporal_medium,unanimity,0.667,0.0
+drought,temporal_medium,unanimity,0.333,0.0
+drought,temporal_medium,unanimity,0.333,0.0
+drought,temporal_medium,unanimity,0.667,0.0
+drought,temporal_medium,unanimity,0.0,0.0
+drought,temporal_medium,unanimity,0.333,0.0
+drought,temporal_medium,unanimity,0.333,0.0
+drought,temporal_medium,unanimity,0.333,0.0
+drought,temporal_medium,unanimity,0.667,0.0
+drought,temporal_medium,unanimity,0.667,0.0
+drought,temporal_medium,unanimity,0.333,0.0
+drought,temporal_medium,unanimity,0.5,0.0
+drought,temporal_medium,unanimity,0.5,0.0
+drought,temporal_medium,unanimity,0.75,0.0
+drought,temporal_medium,unanimity,0.25,0.0
+drought,temporal_medium,unanimity,0.5,0.0
+drought,temporal_medium,unanimity,0.5,0.0
+drought,temporal_medium,unanimity,0.5,0.0
+drought,temporal_medium,unanimity,0.75,0.0
+drought,temporal_medium,unanimity,0.75,0.0
+drought,temporal_medium,unanimity,0.5,0.0
+drought,temporal_medium,unanimity,0.25,0.0
+drought,temporal_medium,unanimity,0.5,0.0
+drought,temporal_medium,unanimity,0.5,0.0
+drought,temporal_medium,unanimity,0.25,0.0
+drought,temporal_medium,unanimity,0.5,0.0
+drought,temporal_medium,unanimity,0.4,0.0
+drought,temporal_medium,unanimity,0.6,0.0
+drought,temporal_medium,unanimity,0.6,0.0
+drought,temporal_medium,unanimity,0.4,0.0
+drought,temporal_medium,unanimity,0.6,0.0
+drought,temporal_medium,unanimity,0.4,0.0
+drought,temporal_medium,unanimity,0.5,0.0
+drought,temporal_strong,mean rank,0.667,0.6143584768372544
+drought,temporal_strong,mean rank,0.333,0.0
+drought,temporal_strong,mean rank,0.333,0.0
+drought,temporal_strong,mean rank,0.667,0.6352170749454281
+drought,temporal_strong,mean rank,0.667,0.695852534562212
+drought,temporal_strong,mean rank,0.667,0.6286684453068154
+drought,temporal_strong,mean rank,1.0,0.9924812030075187
+drought,temporal_strong,mean rank,0.333,0.0
+drought,temporal_strong,mean rank,0.667,0.6900315304390007
+drought,temporal_strong,mean rank,0.667,0.5728838224593742
+drought,temporal_strong,mean rank,0.333,0.0
+drought,temporal_strong,mean rank,0.333,0.0
+drought,temporal_strong,mean rank,0.667,0.6116905166141159
+drought,temporal_strong,mean rank,0.0,0.0
+drought,temporal_strong,mean rank,0.333,0.0
+drought,temporal_strong,mean rank,0.333,0.0
+drought,temporal_strong,mean rank,0.333,0.0
+drought,temporal_strong,mean rank,0.667,0.710162503031773
+drought,temporal_strong,mean rank,0.667,0.6192093136065971
+drought,temporal_strong,mean rank,0.333,0.0
+drought,temporal_strong,mean rank,0.5,0.002425418384671356
+drought,temporal_strong,mean rank,0.5,0.00024254183846713557
+drought,temporal_strong,mean rank,0.75,0.9801115692456949
+drought,temporal_strong,mean rank,0.25,0.0
+drought,temporal_strong,mean rank,0.5,0.002425418384671356
+drought,temporal_strong,mean rank,0.5,0.0009701673538685423
+drought,temporal_strong,mean rank,0.5,0.003880669415474169
+drought,temporal_strong,mean rank,0.75,0.980354111084162
+drought,temporal_strong,mean rank,0.75,0.9786563182148921
+drought,temporal_strong,mean rank,0.5,0.004608294930875576
+drought,temporal_strong,mean rank,0.25,0.0
+drought,temporal_strong,mean rank,0.5,0.003395585738539898
+drought,temporal_strong,mean rank,0.5,0.00048508367693427115
+drought,temporal_strong,mean rank,0.25,0.0
+drought,temporal_strong,mean rank,0.5,0.002425418384671356
+drought,temporal_strong,mean rank,0.4,0.0
+drought,temporal_strong,mean rank,0.6,0.2752849866601989
+drought,temporal_strong,mean rank,0.6,0.22144069852049478
+drought,temporal_strong,mean rank,0.4,0.0
+drought,temporal_strong,mean rank,0.6,0.28716953674508855
+drought,temporal_strong,mean rank,0.4,0.0
+drought,temporal_strong,mean rank,0.5,0.001697792869269949
+drought,temporal_strong,mean score,0.667,0.9847198641765704
+drought,temporal_strong,mean score,0.333,0.9628910987145283
+drought,temporal_strong,mean score,0.333,0.9641038079068639
+drought,temporal_strong,mean score,0.667,0.9859325733689062
+drought,temporal_strong,mean score,0.667,0.9854474896919718
+drought,temporal_strong,mean score,0.667,0.985690031530439
+drought,temporal_strong,mean score,1.0,0.9919961193305845
+drought,temporal_strong,mean score,0.333,0.966044142614601
+drought,temporal_strong,mean score,0.667,0.9864176570458404
+drought,temporal_strong,mean score,0.667,0.9878729080766432
+drought,temporal_strong,mean score,0.333,0.9582828037836527
+drought,temporal_strong,mean score,0.333,0.9575551782682513
+drought,temporal_strong,mean score,0.667,0.9849624060150376
+drought,temporal_strong,mean score,0.0,0.0
+drought,temporal_strong,mean score,0.333,0.9691971865146738
+drought,temporal_strong,mean score,0.333,0.967984477322338
+drought,temporal_strong,mean score,0.333,0.9616783895221925
+drought,temporal_strong,mean score,0.667,0.9866601988843076
+drought,temporal_strong,mean score,0.667,0.987387824399709
+drought,temporal_strong,mean score,0.333,0.9689546446762066
+drought,temporal_strong,mean score,0.5,0.9788988600533592
+drought,temporal_strong,mean score,0.5,0.9781712345379578
+drought,temporal_strong,mean score,0.75,0.9871452825612418
+drought,temporal_strong,mean score,0.25,0.9483385884065001
+drought,temporal_strong,mean score,0.5,0.9810817365995634
+drought,temporal_strong,mean score,0.5,0.9822944457918991
+drought,temporal_strong,mean score,0.5,0.9791414018918263
+drought,temporal_strong,mean score,0.75,0.9881154499151104
+drought,temporal_strong,mean score,0.75,0.9888430754305118
+drought,temporal_strong,mean score,0.5,0.9815668202764977
+drought,temporal_strong,mean score,0.25,0.9376667475139462
+drought,temporal_strong,mean score,0.5,0.9788988600533592
+drought,temporal_strong,mean score,0.5,0.9791414018918263
+drought,temporal_strong,mean score,0.25,0.9531894251758428
+drought,temporal_strong,mean score,0.5,0.9801115692456949
+drought,temporal_strong,mean score,0.4,0.9682270191608052
+drought,temporal_strong,mean score,0.6,0.9835071549842348
+drought,temporal_strong,mean score,0.6,0.9847198641765704
+drought,temporal_strong,mean score,0.4,0.9755032743148193
+drought,temporal_strong,mean score,0.6,0.9849624060150376
+drought,temporal_strong,mean score,0.4,0.973077855930148
+drought,temporal_strong,mean score,0.5,0.9798690274072277
+drought,temporal_strong,median rank,0.667,0.9890856172689789
+drought,temporal_strong,median rank,0.333,0.0
+drought,temporal_strong,median rank,0.333,0.0
+drought,temporal_strong,median rank,0.667,0.9917535774921173
+drought,temporal_strong,median rank,0.667,0.9890856172689789
+drought,temporal_strong,median rank,0.667,0.9878729080766432
+drought,temporal_strong,median rank,1.0,0.9915110356536503
+drought,temporal_strong,median rank,0.333,0.0
+drought,temporal_strong,median rank,0.667,0.9912684938151831
+drought,temporal_strong,median rank,0.667,0.9907834101382489
+drought,temporal_strong,median rank,0.333,0.0
+drought,temporal_strong,median rank,0.333,0.0
+drought,temporal_strong,median rank,0.667,0.9895707009459132
+drought,temporal_strong,median rank,0.0,0.0
+drought,temporal_strong,median rank,0.333,0.0
+drought,temporal_strong,median rank,0.333,0.0
+drought,temporal_strong,median rank,0.333,0.0
+drought,temporal_strong,median rank,0.667,0.9895707009459132
+drought,temporal_strong,median rank,0.667,0.989328159107446
+drought,temporal_strong,median rank,0.333,0.0
+drought,temporal_strong,median rank,0.5,0.002910502061605627
+drought,temporal_strong,median rank,0.5,0.00024254183846713557
+drought,temporal_strong,median rank,0.75,0.9907834101382489
+drought,temporal_strong,median rank,0.25,0.0
+drought,temporal_strong,median rank,0.5,0.003638127577007034
+drought,temporal_strong,median rank,0.5,0.00024254183846713557
+drought,temporal_strong,median rank,0.5,0.001212709192335678
+drought,temporal_strong,median rank,0.75,0.9907834101382489
+drought,temporal_strong,median rank,0.75,0.991025951976716
+drought,temporal_strong,median rank,0.5,0.002425418384671356
+drought,temporal_strong,median rank,0.25,0.0
+drought,temporal_strong,median rank,0.5,0.0026679602231384912
+drought,temporal_strong,median rank,0.5,0.0
+drought,temporal_strong,median rank,0.25,0.0
+drought,temporal_strong,median rank,0.5,0.00218287654620422
+drought,temporal_strong,median rank,0.4,0.0
+drought,temporal_strong,median rank,0.6,0.9888430754305118
+drought,temporal_strong,median rank,0.6,0.9886005335920446
+drought,temporal_strong,median rank,0.4,0.0
+drought,temporal_strong,median rank,0.6,0.9886005335920446
+drought,temporal_strong,median rank,0.4,0.0
+drought,temporal_strong,median rank,0.5,0.003638127577007034
+drought,temporal_strong,top-k votes,0.667,0.9240844045597866
+drought,temporal_strong,top-k votes,0.333,0.0
+drought,temporal_strong,top-k votes,0.333,0.0
+drought,temporal_strong,top-k votes,0.667,0.9129274799902983
+drought,temporal_strong,top-k votes,0.667,0.8991025951976716
+drought,temporal_strong,top-k votes,0.667,0.8940092165898618
+drought,temporal_strong,top-k votes,1.0,0.9922386611690517
+drought,temporal_strong,top-k votes,0.333,0.0
+drought,temporal_strong,top-k votes,0.667,0.8988600533592045
+drought,temporal_strong,top-k votes,0.667,0.8910987145282562
+drought,temporal_strong,top-k votes,0.333,0.0
+drought,temporal_strong,top-k votes,0.333,0.0
+drought,temporal_strong,top-k votes,0.667,0.9189910259519767
+drought,temporal_strong,top-k votes,0.0,0.0
+drought,temporal_strong,top-k votes,0.333,0.0
+drought,temporal_strong,top-k votes,0.333,0.0
+drought,temporal_strong,top-k votes,0.333,0.0
+drought,temporal_strong,top-k votes,0.667,0.9158379820519039
+drought,temporal_strong,top-k votes,0.667,0.9078341013824884
+drought,temporal_strong,top-k votes,0.333,0.0
+drought,temporal_strong,top-k votes,0.5,0.3000242541838467
+drought,temporal_strong,top-k votes,0.5,0.3014795052146495
+drought,temporal_strong,top-k votes,0.75,0.9890856172689789
+drought,temporal_strong,top-k votes,0.25,0.0
+drought,temporal_strong,top-k votes,0.5,0.26606839679844774
+drought,temporal_strong,top-k votes,0.5,0.27843803056027167
+drought,temporal_strong,top-k votes,0.5,0.22726170264370604
+drought,temporal_strong,top-k votes,0.75,0.987387824399709
+drought,temporal_strong,top-k votes,0.75,0.987387824399709
+drought,temporal_strong,top-k votes,0.5,0.23938879456706283
+drought,temporal_strong,top-k votes,0.25,0.0
+drought,temporal_strong,top-k votes,0.5,0.28062090710647586
+drought,temporal_strong,top-k votes,0.5,0.2842590346834829
+drought,temporal_strong,top-k votes,0.25,0.0
+drought,temporal_strong,top-k votes,0.5,0.24011642008246423
+drought,temporal_strong,top-k votes,0.4,0.03807906863934028
+drought,temporal_strong,top-k votes,0.6,0.8612660683967984
+drought,temporal_strong,top-k votes,0.6,0.8670870725200097
+drought,temporal_strong,top-k votes,0.4,0.03322823186999758
+drought,temporal_strong,top-k votes,0.6,0.8287654620422023
+drought,temporal_strong,top-k votes,0.4,0.03395585738539898
+drought,temporal_strong,top-k votes,0.5,0.4613145767644919
+drought,temporal_strong,unanimity,0.667,0.0
+drought,temporal_strong,unanimity,0.333,0.0
+drought,temporal_strong,unanimity,0.333,0.0
+drought,temporal_strong,unanimity,0.667,0.0
+drought,temporal_strong,unanimity,0.667,0.0
+drought,temporal_strong,unanimity,0.667,0.0
+drought,temporal_strong,unanimity,1.0,0.9890856172689789
+drought,temporal_strong,unanimity,0.333,0.0
+drought,temporal_strong,unanimity,0.667,0.0
+drought,temporal_strong,unanimity,0.667,0.0
+drought,temporal_strong,unanimity,0.333,0.0
+drought,temporal_strong,unanimity,0.333,0.0
+drought,temporal_strong,unanimity,0.667,0.0
+drought,temporal_strong,unanimity,0.0,0.0
+drought,temporal_strong,unanimity,0.333,0.0
+drought,temporal_strong,unanimity,0.333,0.0
+drought,temporal_strong,unanimity,0.333,0.0
+drought,temporal_strong,unanimity,0.667,0.0
+drought,temporal_strong,unanimity,0.667,0.0
+drought,temporal_strong,unanimity,0.333,0.0
+drought,temporal_strong,unanimity,0.5,0.0
+drought,temporal_strong,unanimity,0.5,0.0
+drought,temporal_strong,unanimity,0.75,0.0
+drought,temporal_strong,unanimity,0.25,0.0
+drought,temporal_strong,unanimity,0.5,0.0
+drought,temporal_strong,unanimity,0.5,0.0
+drought,temporal_strong,unanimity,0.5,0.0
+drought,temporal_strong,unanimity,0.75,0.0
+drought,temporal_strong,unanimity,0.75,0.0
+drought,temporal_strong,unanimity,0.5,0.0
+drought,temporal_strong,unanimity,0.25,0.0
+drought,temporal_strong,unanimity,0.5,0.0
+drought,temporal_strong,unanimity,0.5,0.0
+drought,temporal_strong,unanimity,0.25,0.0
+drought,temporal_strong,unanimity,0.5,0.0
+drought,temporal_strong,unanimity,0.4,0.0
+drought,temporal_strong,unanimity,0.6,0.0
+drought,temporal_strong,unanimity,0.6,0.0
+drought,temporal_strong,unanimity,0.4,0.0
+drought,temporal_strong,unanimity,0.6,0.0
+drought,temporal_strong,unanimity,0.4,0.0
+drought,temporal_strong,unanimity,0.5,0.0

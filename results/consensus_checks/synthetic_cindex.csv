@@ -1,0 +1,91 @@
+dataset,model,world,cindex
+adni,mamba,clean,0.7921520118200873
+adni,mamba,universal strong,0.9506236470466962
+adni,mamba,high-order strong,0.7981135965364395
+adni,mamba,temporal strong,0.8716798955434147
+adni,mamba,gap driver,0.7198303134886397
+adni,rsf,clean,0.6900834965467477
+adni,rsf,universal strong,0.9031543139882486
+adni,rsf,high-order strong,0.6908050716420987
+adni,rsf,temporal strong,0.6900319554685084
+adni,rsf,gap driver,0.5699022145527753
+adni,neural_ode,clean,0.7300106518228361
+adni,neural_ode,universal strong,0.9464831804281345
+adni,neural_ode,high-order strong,0.7342542005978765
+adni,neural_ode,temporal strong,0.8846854276191458
+adni,neural_ode,gap driver,0.7520851308599368
+adni,xgb,clean,0.7632374669278081
+adni,xgb,universal strong,0.9544548671958217
+adni,xgb,high-order strong,0.8358073050888225
+adni,xgb,temporal strong,0.7604370683434697
+adni,xgb,gap driver,0.612668967500719
+adni,additive,clean,0.7420712641308456
+adni,additive,universal strong,0.9536817510222314
+adni,additive,high-order strong,0.7421056248496719
+adni,additive,temporal strong,0.741341098855788
+adni,additive,gap driver,0.6267400057520851
+adni,transformer,clean,0.744717039480466
+adni,transformer,universal strong,0.9481840360100333
+adni,transformer,high-order strong,0.7428959213826754
+adni,transformer,temporal strong,0.8760093461155207
+adni,transformer,gap driver,0.7263301696865113
+sepsis,mamba,clean,0.8310382179103775
+sepsis,mamba,universal strong,0.9913509313113712
+sepsis,mamba,high-order strong,0.8831916546965879
+sepsis,mamba,temporal strong,0.990232415758118
+sepsis,mamba,gap driver,0.8091970072491593
+sepsis,rsf,clean,0.7186733228153626
+sepsis,rsf,universal strong,0.9905573739609579
+sepsis,rsf,high-order strong,0.7389949843407823
+sepsis,rsf,temporal strong,0.7167377022158382
+sepsis,rsf,gap driver,0.5937282554310516
+sepsis,neural_ode,clean,0.8690065227117526
+sepsis,neural_ode,universal strong,0.9913838980855724
+sepsis,neural_ode,high-order strong,0.9003673440553842
+sepsis,neural_ode,temporal strong,0.9861162785221466
+sepsis,neural_ode,gap driver,0.8207770447167243
+sepsis,xgb,clean,0.7588103704052559
+sepsis,xgb,universal strong,0.9918289495372877
+sepsis,xgb,high-order strong,0.8624602632632397
+sepsis,xgb,temporal strong,0.7591447476864389
+sepsis,xgb,gap driver,0.6661639962299717
+sepsis,additive,clean,0.7349141686485977
+sepsis,additive,universal strong,0.9915204747215485
+sepsis,additive,high-order strong,0.7353662844090706
+sepsis,additive,temporal strong,0.7352179339251654
+sepsis,additive,gap driver,0.637209248205164
+sepsis,transformer,clean,0.7637177102220548
+sepsis,transformer,universal strong,0.9914098005510161
+sepsis,transformer,high-order strong,0.8442649586737938
+sepsis,transformer,temporal strong,0.9904796665646266
+sepsis,transformer,gap driver,0.8298600202464481
+drought,mamba,clean,0.7315111002476168
+drought,mamba,universal strong,0.9209674539018664
+drought,mamba,high-order strong,0.8515465997019763
+drought,mamba,temporal strong,0.9196373704481421
+drought,mamba,gap driver,0.7446389980584077
+drought,rsf,clean,0.6656770745749016
+drought,rsf,universal strong,0.9082169484263943
+drought,rsf,high-order strong,0.6904233366194709
+drought,rsf,temporal strong,0.6659726602523428
+drought,rsf,gap driver,0.5992168353473427
+drought,neural_ode,clean,0.7309805671952618
+drought,neural_ode,universal strong,0.9212592887564709
+drought,neural_ode,high-order strong,0.8488824735926443
+drought,neural_ode,temporal strong,0.9193304281126672
+drought,neural_ode,gap driver,0.7433822056472226
+drought,xgb,clean,0.6746104926768309
+drought,xgb,universal strong,0.9213700422196786
+drought,xgb,high-order strong,0.8589359290694396
+drought,xgb,temporal strong,0.6741162175785647
+drought,xgb,gap driver,0.6049600156012795
+drought,additive,clean,0.6494814383238656
+drought,additive,universal strong,0.9186857033428375
+drought,additive,high-order strong,0.6493845420672494
+drought,additive,temporal strong,0.6504341473244026
+drought,additive,gap driver,0.5943572448238145
+drought,transformer,clean,0.723129886618877
+drought,transformer,universal strong,0.9204329616476281
+drought,transformer,high-order strong,0.8487051430240843
+drought,transformer,temporal strong,0.9184418998584482
+drought,transformer,gap driver,0.7382799670839112
