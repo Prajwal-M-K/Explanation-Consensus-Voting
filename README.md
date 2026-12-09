@@ -214,3 +214,8 @@ can differ in the last bit between runs.
   keeps an existing calibration, and `analyze` refuses to mix runs scored on different outcomes.
 - **Static models are not saved.** A fitted RSF is hundreds of MB, so only the static models'
   predictions and attributions are stored. Those are all the analyses need.
+
+## License
+
+The code is released under the MIT License (see `LICENSE`). The license covers the code and the
+aggregate result tables only, not the datasets, which keep their own terms.
