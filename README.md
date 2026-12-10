@@ -1,7 +1,9 @@
-# Explanation consensus across a survival model zoo
+# Explanation consensus as voting
 
-Code for the paper on when explanation consensus across model architectures separates a true
-driver from a shortcut.
+Code for the paper *Explanation Consensus as Voting: Agreement Rewards What Models Can Read*
+(Kashyap, Reddy, Aithal, Rishikesh and Das; submitted to *Machine Learning*). The paper treats a
+consensus of feature explanations across models as a vote, and tests on a planted-truth benchmark
+which features each voting rule admits.
 
 Six survival models predict a time-to-event outcome at similar accuracy by different mechanisms:
 
@@ -175,15 +177,15 @@ fresh run instead, pass `--runs-root runs`.
 | Table B2 (shortcut users) | `run_cohort.py` stage `analyze` | `analysis/usage_test.csv` |
 | Table B3 (synthetic test C-index) | `consensus_checks.py --checks 6` | `results/consensus_checks/synthetic_cindex.csv` |
 | Table C1 (temporal sub-zoo admission) | `aggregator_check.py` | `results/aggregator_check/subzoo_temporal.csv` |
-| Table C2 (simulated voters) | `voting_sim.py`, `consensus_checks.py --checks 4` | `results/voting_sim/`, `results/consensus_checks/voters.csv` |
-| Tables C3, C4 (driver readers) | `driver_readability.py` | `analysis/driver_usage.csv`, `driver_consensus.csv` |
+| Tables C2, C3 (simulated voters) | `voting_sim.py`, `consensus_checks.py --checks 4` | `results/voting_sim/`, `results/consensus_checks/voters.csv` |
+| Table C4 (driver readers) | `driver_readability.py` | `analysis/driver_usage.csv`, `driver_consensus.csv` |
 | Tables C5, C6 (gap-driver usage and sub-zoos) | `gap_driver.py`, `consensus_checks.py --checks 2` | `analysis/gapdriver/usage.csv`, `results/consensus_checks/matched_*.csv` |
 | Table C7 (agreement against correctness) | `run_cohort.py` stage `analyze`, `trust_signal_checks.py` | `analysis/c3_by_model.csv`, `results/trust_signal_checks/output.txt` |
 | Tables C8, C9 (driver recovery) | `run_cohort.py` stage `analyze`, `split_audit.py` | `analysis/driver_recovery.csv`, `results/split_audit/driver_recovery_ci.csv` |
 | Table C10 (displaced groups) | `consensus_checks.py --checks 1` | `results/consensus_checks/displacement_*.csv` |
 | Formula baseline, tie-breaking, top-k sensitivity (text) | `consensus_checks.py --checks 3 7`, `topk_sensitivity.py` | `results/consensus_checks/formula_baseline.csv`, `tie_breaking.csv`, `results/topk_sensitivity/` |
 | Validation-split checks (text) | `split_audit.py` | `results/split_audit/` |
-| 95% cluster-bootstrap intervals for Tables 4, 6 and 8 and Appendix C.6 | `admission_ci.py` | `results/admission_ci/` |
+| Table C11, Appendix C.10 (95% cluster-bootstrap intervals for Tables 4, 6 and 8) | `admission_ci.py` | `results/admission_ci/` |
 
 The folder `results/` holds the tables from the paper's runs. Each script that writes there
 reproduces its table from the stored runs.
